@@ -1,7 +1,7 @@
 import { MessageCircle } from "lucide-react";
 import { CAPABILITIES } from "@/lib/site";
 
-const RIDER_WHATSAPP = "https://wa.me/918082024787?text=" + encodeURIComponent("Hi Pan Eventz, I need a technical rider for an event. Venue and date:");
+const RIDER_WHATSAPP = "https://wa.me/919821337523?text=" + encodeURIComponent("Hi Pan Eventz, I need a technical rider for an event. Venue and date:");
 import { landscape, byCategory } from "@/lib/archive";
 import Photo from "@/components/site/Photo";
 import Curtain from "@/components/site/Curtain";

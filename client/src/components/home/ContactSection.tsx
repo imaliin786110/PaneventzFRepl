@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Phone, Mail, MapPin, MessageCircle, Check } from "lucide-react";
+import { Phone, Mail, MessageCircle, Check } from "lucide-react";
 import { CONTACT, whatsappLink } from "@/lib/site";
 import { eventServices, findService } from "@/lib/archive";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
@@ -114,7 +114,7 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <a href="tel:+918082024787" className="btn-primary is-live">
+            <a href="tel:+919821337523" className="btn-primary is-live">
               <Phone className="h-4 w-4" aria-hidden="true" /> Call now
             </a>
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
@@ -133,6 +133,11 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
                 </a>
               </li>
             ))}
+            <li className="flex flex-wrap gap-2 pl-[60px]">
+              <a href={`https://wa.me/${CONTACT.second.whatsapp}`} target="_blank" rel="noopener noreferrer" className="chip px-3 py-1.5 text-xs">
+                <WhatsAppGlyph className="h-3.5 w-3.5 text-[#3ddc74]" /> WhatsApp {CONTACT.second.label}
+              </a>
+            </li>
             <li>
               <a href={`mailto:${CONTACT.email}`} className="group flex items-center gap-4">
                 <span className="glass-icon h-11 w-11 text-tungsten">
@@ -140,16 +145,6 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
                 </span>
                 <span className="text-lg text-spot group-hover:text-tungsten">{CONTACT.email}</span>
               </a>
-            </li>
-            <li className="flex items-start gap-4">
-              <span className="glass-icon h-11 w-11 text-tungsten">
-                <MapPin className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <address className="pt-2 text-[0.98rem] not-italic leading-relaxed text-haze">
-                {CONTACT.address.line1}
-                <br />
-                {CONTACT.address.line2}
-              </address>
             </li>
           </ul>
         </div>

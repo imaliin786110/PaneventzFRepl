@@ -83,7 +83,7 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
           <Mail className="h-4 w-4 text-tungsten" aria-hidden="true" /> {CONTACT.email}
         </a>
         <div className="mt-2 grid grid-cols-2 gap-3">
-          <a href="tel:+918082024787" tabIndex={t} className="btn-primary">
+          <a href="tel:+919821337523" tabIndex={t} className="btn-primary">
             <Phone className="h-4 w-4" aria-hidden="true" /> Call
           </a>
           <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" tabIndex={t} className="btn wa-glass">

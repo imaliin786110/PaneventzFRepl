@@ -10,13 +10,12 @@ export const CONTACT = {
     { label: "+91 98213 37523", tel: "+919821337523" },
     { label: "+91 80820 24787", tel: "+918082024787" },
   ],
-  whatsappNumber: "918082024787",
-  whatsappLabel: "+91 80820 24787",
+  /** default line for both WhatsApp and calls */
+  whatsappNumber: "919821337523",
+  whatsappLabel: "+91 98213 37523",
+  /** second line (Ali Mirza), also on WhatsApp */
+  second: { label: "+91 80820 24787", tel: "+918082024787", whatsapp: "918082024787" },
   email: "info@paneventz.com",
-  address: {
-    line1: "101, First Floor, Skyline Building",
-    line2: "Kurla (W), Mumbai, Maharashtra 400070",
-  },
   regions: "Mumbai, Delhi NCR and across India",
   socials: [
     { label: "Instagram", href: "https://instagram.com/paneventz" },

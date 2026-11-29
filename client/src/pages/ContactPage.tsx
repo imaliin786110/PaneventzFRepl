@@ -23,19 +23,6 @@ export default function ContactPage() {
       <div className="max-w-none px-0 sm:px-0">
         <ContactSection heading={false} />
       </div>
-      <section className="bg-ink py-16" aria-label="Office location">
-        <div className="wrap">
-          <div className="overflow-hidden rounded-[18px] border border-spot/10">
-            <iframe
-              title="Pan Eventz office on Google Maps"
-              src={`https://www.google.com/maps?q=${encodeURIComponent(`${CONTACT.address.line1}, ${CONTACT.address.line2}`)}&output=embed`}
-              className="h-[380px] w-full grayscale invert-[0.92] contrast-[0.9]"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-          </div>
-        </div>
-      </section>
     </PageLayout>
   );
 }

@@ -1,8 +1,8 @@
 import { useLocation } from "wouter";
 import { Phone } from "lucide-react";
 
-const PHONE = "+918082024787";
-const WHATSAPP_URL = "https://wa.me/918082024787?text=" + encodeURIComponent("Hi Pan Eventz, I would like to discuss an upcoming event.");
+const PHONE = "+919821337523";
+const WHATSAPP_URL = "https://wa.me/919821337523?text=" + encodeURIComponent("Hi Pan Eventz, I would like to discuss an upcoming event.");
 
 export function WhatsAppGlyph({ className = "h-6 w-6" }: { className?: string }) {
   return (
@@ -13,7 +13,7 @@ export function WhatsAppGlyph({ className = "h-6 w-6" }: { className?: string })
 }
 
 /**
- * Always-on contact dock: WhatsApp (+91 80820 24787) and a direct call button,
+ * Always-on contact dock: WhatsApp (+91 98213 37523) and a direct call button,
  * fixed to the corner of every public page.
  */
 export default function FloatingWhatsApp() {
@@ -22,7 +22,7 @@ export default function FloatingWhatsApp() {
 
   return (
     <div className="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-7 sm:right-7" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
-      <a href={`tel:${PHONE}`} aria-label="Call Pan Eventz, +91 80820 24787" className="glass-icon h-12 w-12 text-tungsten">
+      <a href={`tel:${PHONE}`} aria-label="Call Pan Eventz, +91 98213 37523" className="glass-icon h-12 w-12 text-tungsten">
         <Phone className="h-5 w-5" aria-hidden="true" />
       </a>
       <div className="relative rounded-full">
@@ -31,7 +31,7 @@ export default function FloatingWhatsApp() {
         href={WHATSAPP_URL}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Pan Eventz, +91 80820 24787"
+        aria-label="WhatsApp Pan Eventz, +91 98213 37523"
         className="btn wa-glass h-14 min-h-[56px] w-14 px-0 sm:w-auto sm:px-5"
       >
         <WhatsAppGlyph className="h-7 w-7 sm:h-6 sm:w-6" />

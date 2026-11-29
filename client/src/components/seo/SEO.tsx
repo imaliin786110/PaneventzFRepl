@@ -39,10 +39,8 @@ export const PAN_EVENTZ_ORGANIZATION_SCHEMA = {
   email: "info@paneventz.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "101, First Floor, Skyline Building",
-    addressLocality: "Kurla (W)",
-    addressRegion: "Mumbai, Maharashtra",
-    postalCode: "400070",
+    addressLocality: "Mumbai",
+    addressRegion: "Maharashtra",
     addressCountry: "IN"
   },
   geo: {

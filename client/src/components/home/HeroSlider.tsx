@@ -5,7 +5,7 @@ import { eventPhotos, featuredEventPhotos, photoTitle, photoCaption } from "@/li
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 
 const SLIDE_MS = 6500;
-const WA = "https://wa.me/918082024787?text=" + encodeURIComponent("Hi Pan Eventz, I would like to discuss an event.");
+const WA = "https://wa.me/919821337523?text=" + encodeURIComponent("Hi Pan Eventz, I would like to discuss an event.");
 
 // three.js loads in its own chunk so the headline paints first
 const StageWall = lazy(() => import("@/components/site/StageWall"));

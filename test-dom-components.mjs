@@ -163,8 +163,8 @@ async function auditFrontendComponents() {
   // 10. Audit Interactive Features & WhatsApp Integration
   console.log('\n--- 10. Auditing WhatsApp & Interactive Features ---');
   const floatingWhatsAppContent = fs.readFileSync(path.join(clientDir, 'components', 'layout', 'FloatingWhatsApp.tsx'), 'utf-8');
-  if (floatingWhatsAppContent.includes('8082024787') && floatingWhatsAppContent.includes('wa.me')) {
-    recordPass('FloatingWhatsApp includes active WhatsApp concierge link to +91 80820 24787');
+  if (floatingWhatsAppContent.includes('9821337523') && floatingWhatsAppContent.includes('wa.me')) {
+    recordPass('FloatingWhatsApp includes active WhatsApp concierge link to the default line +91 98213 37523');
   } else {
     recordIssue('Floating WhatsApp', 'Missing phone number or link');
   }
