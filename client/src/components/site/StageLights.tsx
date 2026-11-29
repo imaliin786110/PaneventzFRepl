@@ -7,6 +7,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
  *  - "followspot":   a spot that tracks across the section as you scroll
  *  - "wash":         colour pools bleeding up from the stage floor
  *  - "finale":       a full fan of beams from both corners
+ * Every rig also rolls in stage smoke a moment after the lights come on.
  * The rig "powers up" with a short flicker when the section enters the viewport
  * and pauses its animation when it leaves. Purely decorative (aria-hidden).
  */
@@ -30,6 +31,8 @@ type Props = {
   from?: "top" | "bottom";
   /** overall brightness, 0 to 1 */
   intensity?: number;
+  /** roll in stage smoke after the lights power up (default true) */
+  smoke?: boolean;
   className?: string;
 };
 
@@ -61,7 +64,7 @@ function useStageState<T extends HTMLElement>() {
   return { ref, on, running };
 }
 
-export default function StageLights({ rig, gels, from = "top", intensity = 1, className = "" }: Props) {
+export default function StageLights({ rig, gels, from = "top", intensity = 1, smoke = true, className = "" }: Props) {
   const { ref, on, running } = useStageState<HTMLDivElement>();
   const colours = gels ?? DEFAULT_GELS[rig];
   const spot = useRef<HTMLDivElement>(null);
@@ -97,6 +100,7 @@ export default function StageLights({ rig, gels, from = "top", intensity = 1, cl
   if (rig === "followspot") {
     return (
       <div ref={ref} aria-hidden="true" className={`stage-lights rig-followspot ${state} ${className}`} style={style}>
+        {smoke && <span className="smoke" />}
         <div ref={spot} className="followspot" style={{ "--rgb": GELS[colours[0]] } as CSSProperties} />
       </div>
     );
@@ -105,6 +109,7 @@ export default function StageLights({ rig, gels, from = "top", intensity = 1, cl
   if (rig === "wash") {
     return (
       <div ref={ref} aria-hidden="true" className={`stage-lights rig-wash ${state} ${className}`} style={style}>
+        {smoke && <span className="smoke" />}
         {colours.map((g, i) => (
           <span
             key={i}
@@ -126,6 +131,7 @@ export default function StageLights({ rig, gels, from = "top", intensity = 1, cl
   const isFinale = rig === "finale";
   return (
     <div ref={ref} aria-hidden="true" className={`stage-lights rig-${rig} from-${from} ${state} ${className}`} style={style}>
+      {smoke && <span className="smoke" />}
       {colours.map((g, i) => {
         const n = colours.length;
         // fixtures spread across the truss; finale splits them between both corners

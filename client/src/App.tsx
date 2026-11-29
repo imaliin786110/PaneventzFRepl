@@ -3,6 +3,7 @@ import { Switch, Route } from "wouter";
 import FloatingWhatsApp from "@/components/layout/FloatingWhatsApp";
 import SmoothScroll from "@/components/site/SmoothScroll";
 import LiveUI from "@/components/site/LiveUI";
+import ContentSpot from "@/components/site/ContentSpot";
 
 // Public pages
 const HomePage = lazy(() => import("@/pages/HomePage"));
@@ -78,6 +79,7 @@ export default function App() {
       <SmoothScroll />
       <LiveUI />
       <Router />
+      <ContentSpot />
       <FloatingWhatsApp />
     </>
   );
