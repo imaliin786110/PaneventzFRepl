@@ -24,9 +24,11 @@ export default function FeaturedTechnologies() {
             <p className="t-lede mt-6 text-spot/70">
               Sound, light, screens and structures come from one production desk, so the cues line up and nobody passes the blame.
             </p>
-            <Curtain className="mt-10 hidden overflow-hidden rounded-[18px] lg:block">
+            <div className="mt-10 hidden lg:block" data-parallax="0.05">
+            <Curtain className="overflow-hidden rounded-[18px]">
               {photo && <Photo src={photo.url} ratio={4 / 3} sizes="40vw" alt="Pan Eventz live production on stage" className="w-full object-cover" />}
             </Curtain>
+            </div>
           </div>
 
           <div className="lg:col-span-7">

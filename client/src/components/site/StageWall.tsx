@@ -297,7 +297,7 @@ export default function StageWall({ photos, onCenter, speed = 0.07, className = 
       camX += (mouseX * 0.55 - camX) * Math.min(1, dt * 2.5);
       camY += (0.2 - mouseY * 0.35 - camY) * Math.min(1, dt * 2.5);
       camera.position.set(camX, camY, R * (0.55 - scrollEased * 0.42));
-      camera.lookAt(camX * 0.25, isSmall ? -0.6 : -1.15, -R);
+      camera.lookAt(camX * 0.25, isSmall ? -2.6 : -1.7, -R);
 
       // which middle-row panel is closest to centre stage right now
       let center = middleRow[0];

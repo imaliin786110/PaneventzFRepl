@@ -3,7 +3,8 @@ import { useEffect } from "react";
 const SELECTOR = ".btn, .glass-icon, .chip";
 
 /**
- * Makes every glass control feel alive with one set of delegated listeners:
+ * Keeps the whole site in motion: content rises in as it scrolls into view,
+ * marked photos drift with gentle parallax, and every glass control feels alive with one set of delegated listeners:
  * the specular highlight follows the pointer, buttons lean toward the cursor
  * (fine pointers only) and every press sends a ripple through the glass.
  */
@@ -58,10 +59,84 @@ export default function LiveUI() {
       window.setTimeout(() => dot.remove(), 750);
     };
 
+    // ---- site-wide entrance: headings, copy, cards and list items rise in as they scroll into view
+    const REVEAL = [
+      "main section .cue",
+      "main section h2",
+      "main section h3",
+      "main section .t-lede",
+      "main section p.measure",
+      "main section dl > div",
+      "main section ul > li",
+      "main section ol > li:not(.process-step)",
+      "main section figure",
+      "main section form",
+    ].join(",");
+    const seen = new WeakSet<Element>();
+    const io = reduced
+      ? null
+      : new IntersectionObserver(
+          (entries) => {
+            for (const e of entries) {
+              if (e.isIntersecting) {
+                e.target.classList.add("is-in");
+                io?.unobserve(e.target);
+              }
+            }
+          },
+          { rootMargin: "0px 0px -8% 0px" }
+        );
+    const scan = () => {
+      if (!io) return;
+      document.querySelectorAll(REVEAL).forEach((el) => {
+        if (seen.has(el) || el.closest("[data-no-reveal], [role=dialog], #mobile-menu")) return;
+        seen.add(el);
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight * 0.92) return; // already on screen: never hide it
+        const siblings = el.parentElement ? Array.from(el.parentElement.children) : [];
+        const idx = Math.min(5, Math.max(0, siblings.indexOf(el)));
+        (el as HTMLElement).style.transitionDelay = `${idx * 70}ms`;
+        el.classList.add("reveal");
+        io.observe(el);
+      });
+    };
+    let scanQueued = 0;
+    const mo = new MutationObserver(() => {
+      if (!scanQueued) scanQueued = window.setTimeout(() => ((scanQueued = 0), scan()), 60);
+    });
+    scan();
+    mo.observe(document.body, { childList: true, subtree: true });
+
+    // ---- gentle parallax on marked photo blocks
+    let praf = 0;
+    const parallax = () => {
+      praf = 0;
+      const vh = window.innerHeight;
+      document.querySelectorAll<HTMLElement>("[data-parallax]").forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        const k = parseFloat(el.dataset.parallax || "0.05");
+        const offset = (r.top + r.height / 2 - vh / 2) * -k;
+        el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+      });
+    };
+    const onScrollP = () => {
+      if (!praf) praf = requestAnimationFrame(parallax);
+    };
+    if (!reduced) {
+      window.addEventListener("scroll", onScrollP, { passive: true });
+      parallax();
+    }
+
     document.addEventListener("pointermove", onMove, { passive: true });
     document.addEventListener("pointerleave", onLeave);
     document.addEventListener("pointerdown", onDown, { passive: true });
     return () => {
+      io?.disconnect();
+      mo.disconnect();
+      window.clearTimeout(scanQueued);
+      window.removeEventListener("scroll", onScrollP);
+      cancelAnimationFrame(praf);
       document.removeEventListener("pointermove", onMove);
       document.removeEventListener("pointerleave", onLeave);
       document.removeEventListener("pointerdown", onDown);

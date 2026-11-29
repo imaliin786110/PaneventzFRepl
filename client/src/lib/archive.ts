@@ -5,7 +5,9 @@ export { eventPhotos, featuredEventPhotos, eventServices };
 
 export type Service = (typeof eventServices)[number];
 
-/** Insert Cloudinary delivery transforms into an untransformed upload URL. */
+const GRADE = "e_improve:indoor:60/e_vibrance:25/e_sharpen:60";
+
+/** Insert Cloudinary delivery transforms (with the house colour grade) into an upload URL. */
 export function cld(url: string, opts: { w?: number; h?: number; crop?: "limit" | "fill" | "pad"; q?: "good" | "best" | "eco" } = {}) {
   if (!url || !url.includes("res.cloudinary.com")) return url;
   const marker = "/image/upload/";
@@ -21,7 +23,9 @@ export function cld(url: string, opts: { w?: number; h?: number; crop?: "limit" 
   if (opts.w || opts.h) t.push(`c_${opts.crop ?? "limit"}`);
   if (opts.crop === "fill") t.push("g_auto");
   if (opts.crop === "pad") t.push("b_rgb:050505");
-  return `${head}${t.join(",")}/${rest}`;
+  // house grade, applied at delivery so the originals stay untouched:
+  // auto exposure/white balance for indoor event light, a little colour, crisper detail
+  return `${head}${GRADE}/${t.join(",")}/${rest}`;
 }
 
 export function srcSet(url: string, widths = [480, 800, 1200, 1800], crop?: { ratio: number }) {
