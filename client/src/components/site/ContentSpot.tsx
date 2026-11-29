@@ -3,12 +3,14 @@ import { useLocation } from "wouter";
 
 /**
  * A follow spot operated from the lighting gallery: as the page scrolls, a
- * cone of warm light glides onto whichever section heading is closest to the
- * reading line, settles on it, and flares briefly when it lands on a new one.
+ * cone of warm light glides onto whichever content title (section heading,
+ * card or step title, quote) is closest to the reading line, settles on it,
+ * lights the title itself and flares briefly when it lands on a new one.
  * Fixed, decorative, pointer-events: none; hidden while the home hero
  * (which has its own rig) fills the screen.
  */
-const TARGETS = "main h1, main section h2";
+// every content title: section headings, card and step titles, quotes, closing call
+const TARGETS = ["main h1", "main section h2", "main section h3", "main section blockquote", "footer h2"].join(",");
 
 export default function ContentSpot() {
   const [location] = useLocation();
@@ -32,6 +34,7 @@ export default function ContentSpot() {
     let target: Element | null = null;
     let raf = 0;
     let lastMove = performance.now();
+    const range = document.createRange();
 
     const pick = () => {
       const vh = window.innerHeight;
@@ -55,7 +58,11 @@ export default function ContentSpot() {
       raf = 0;
       const t = pick();
       if (t !== target) {
-        if (t) flare = 1;
+        target?.classList.remove("in-spot");
+        if (t) {
+          flare = 1;
+          t.classList.add("spot-target", "in-spot");
+        }
         target = t;
       }
       let tx = x;
@@ -64,13 +71,14 @@ export default function ContentSpot() {
       let th = h;
       let ta = 0;
       if (target) {
-        const r = target.getBoundingClientRect();
-        // light the heading block plus a little of what follows it
-        const textW = Math.min(r.width, (target as HTMLElement).scrollWidth || r.width);
-        tx = r.left + Math.min(textW, window.innerWidth * 0.8) / 2;
+        // aim at the words themselves, not the whole block
+        range.selectNodeContents(target);
+        const r = range.getBoundingClientRect();
+        const textW = r.width || target.getBoundingClientRect().width;
+        tx = r.left + textW / 2;
         ty = r.top + r.height / 2;
-        tw = Math.max(320, Math.min(window.innerWidth * 0.95, textW * 1.35));
-        th = Math.max(150, r.height * 1.9);
+        tw = Math.max(260, Math.min(window.innerWidth * 0.98, textW * 1.3));
+        th = Math.max(120, r.height * 2.1);
         ta = 1;
       }
       const k = 0.09;
@@ -112,6 +120,7 @@ export default function ContentSpot() {
       window.removeEventListener("resize", kick);
       p.style.opacity = "0";
       c.style.opacity = "0";
+      target?.classList.remove("in-spot");
     };
   }, [location]);
 

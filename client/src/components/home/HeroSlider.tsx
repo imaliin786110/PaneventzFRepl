@@ -34,7 +34,6 @@ export default function HeroSlider() {
       <Suspense fallback={null}>
         <StageWall photos={wallPhotos} onCenter={setCurrent} onReady={() => setReady(true)} className="absolute inset-0" />
       </Suspense>
-      <span aria-hidden="true" className="smoke hero-smoke is-on" />
 
       {/* stage light falloff so type always reads */}
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#050505_30%,rgba(5,5,5,0.72)_50%,rgba(5,5,5,0)_64%)] sm:bg-[linear-gradient(to_top,#050505_3%,rgba(5,5,5,0.62)_26%,rgba(5,5,5,0)_48%)]" />
