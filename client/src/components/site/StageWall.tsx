@@ -5,14 +5,16 @@ import { cld, type EventPhoto } from "@/lib/archive";
 /**
  * StageWall: the archive rendered as a curved LED stage screen.
  * Every tile is a real Pan Eventz photograph. Moving-head beams sweep above,
- * haze drifts through the light, and the ring turns to bring the focused
- * production to centre stage.
+ * haze drifts through the light, and the ring turns on its own, slowly and
+ * continuously, reporting whichever production is at centre stage.
  */
 
 type Props = {
   photos: EventPhoto[];
-  /** index into `photos` that should be brought to centre stage */
-  focus: number;
+  /** called when a different photo (index into `photos`) reaches centre stage */
+  onCenter?: (index: number) => void;
+  /** radians per second; one full turn of the 18-panel ring takes about 90 s at 0.07 */
+  speed?: number;
   className?: string;
   onReady?: () => void;
 };
@@ -87,12 +89,12 @@ function webglAvailable() {
   }
 }
 
-export default function StageWall({ photos, focus, className = "relative", onReady }: Props) {
+export default function StageWall({ photos, onCenter, speed = 0.07, className = "relative", onReady }: Props) {
   const host = useRef<HTMLDivElement>(null);
-  const focusRef = useRef(focus);
+  const centerCb = useRef(onCenter);
   const [mode, setMode] = useState<"pending" | "webgl" | "static">("pending");
 
-  focusRef.current = focus;
+  centerCb.current = onCenter;
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -226,8 +228,9 @@ export default function StageWall({ photos, focus, className = "relative", onRea
 
     // Interaction state
     let angle = 0;
-    let target = 0;
-    let lastFocus = -1;
+    let velocity = 0; // eases up to `speed` so the first turn starts without a jolt
+    let lastCenter = -1;
+    let scrollEased = 0;
     let mouseX = 0;
     let mouseY = 0;
     let camX = 0;
@@ -237,10 +240,7 @@ export default function StageWall({ photos, focus, className = "relative", onRea
     let raf = 0;
     const clock = new THREE.Clock();
 
-    const thetaForPhoto = (idx: number) => {
-      const t = tiles.find((tl) => tl.photoIndex === idx && Math.abs(tl.mesh.position.y) < 0.01);
-      return t ? t.theta : 0;
-    };
+    const middleRow = tiles.filter((tl) => Math.abs(tl.mesh.position.y) < 0.01);
 
     const onMove = (e: PointerEvent) => {
       const r = el.getBoundingClientRect();
@@ -288,31 +288,38 @@ export default function StageWall({ photos, focus, className = "relative", onRea
       const dt = Math.min(clock.getDelta(), 0.05);
       const t = clock.elapsedTime;
 
-      const f = focusRef.current;
-      if (f !== lastFocus) {
-        lastFocus = f;
-        const th = thetaForPhoto(f);
-        // nearest equivalent of th to current target
-        target = target + wrap(th - target);
-      }
-      // slow idle drift keeps the wall alive between cues
-      target += dt * 0.012;
-      angle += (target - angle) * Math.min(1, dt * 2.2);
-      ring.rotation.y = angle + scrollP * 0.5;
+      // constant, continuous turn: no cues, no snapping
+      velocity += (speed - velocity) * Math.min(1, dt * 0.8);
+      angle += velocity * dt;
+      scrollEased += (scrollP - scrollEased) * Math.min(1, dt * 4);
+      ring.rotation.y = angle + scrollEased * 0.5;
 
       camX += (mouseX * 0.55 - camX) * Math.min(1, dt * 2.5);
       camY += (0.2 - mouseY * 0.35 - camY) * Math.min(1, dt * 2.5);
-      camera.position.set(camX, camY, R * (0.55 - scrollP * 0.42));
+      camera.position.set(camX, camY, R * (0.55 - scrollEased * 0.42));
       camera.lookAt(camX * 0.25, isSmall ? -0.6 : -1.15, -R);
 
-      const focusTheta = thetaForPhoto(f);
+      // which middle-row panel is closest to centre stage right now
+      let center = middleRow[0];
+      let best = Infinity;
+      for (const tl of middleRow) {
+        const a = Math.abs(wrap(tl.theta - ring.rotation.y));
+        if (a < best) {
+          best = a;
+          center = tl;
+        }
+      }
+      if (center && center.photoIndex !== lastCenter) {
+        lastCenter = center.photoIndex;
+        centerCb.current?.(center.photoIndex);
+      }
+
       for (const tl of tiles) {
         const a = Math.abs(wrap(tl.theta - ring.rotation.y));
         const lit = Math.max(0, 1 - a / 0.95);
         const u = tl.mat.uniforms;
         u.uLit.value = lit * lit;
-        const isFocus = tl.theta === focusTheta && Math.abs(tl.mesh.position.y) < 0.01;
-        u.uFocus.value += ((isFocus ? 1 : 0) - u.uFocus.value) * Math.min(1, dt * 3);
+        u.uFocus.value += ((tl === center ? 1 : 0) - u.uFocus.value) * Math.min(1, dt * 1.5);
         if (u.map.value) u.uLoaded.value = Math.min(1, u.uLoaded.value + dt * 1.6);
         u.uTime.value = t;
       }
@@ -360,7 +367,7 @@ export default function StageWall({ photos, focus, className = "relative", onRea
   }, [mode, photos]);
 
   if (mode === "static") {
-    const p = photos[focus] ?? photos[0];
+    const p = photos[0];
     return (
       <div className={`overflow-hidden ${className}`}>
         <img

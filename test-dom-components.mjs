@@ -47,10 +47,11 @@ async function auditFrontendComponents() {
   // 2. Audit HeroSlider.tsx
   console.log('\n--- 2. Auditing Hero Slider ---');
   const heroContent = fs.readFileSync(path.join(clientDir, 'components', 'home', 'HeroSlider.tsx'), 'utf-8');
-  if (heroContent.includes('prevSlide') && heroContent.includes('nextSlide')) {
-    recordPass('HeroSlider has interactive previous/next slide handlers');
+  // Owner's brief (Nov 2026): the hero wall turns on its own, smoothly, with no prev/next buttons.
+  if (heroContent.includes('autoRotate') && heroContent.includes('onCenter') && !heroContent.includes('nextSlide')) {
+    recordPass('HeroSlider auto-rotates the 3D stage wall continuously (no manual prev/next buttons)');
   } else {
-    recordIssue('HeroSlider controls', 'Missing slide handlers');
+    recordIssue('HeroSlider motion', 'Expected continuous auto-rotation with a centre-stage caption');
   }
   if (heroContent.includes('min-h-') || heroContent.includes('h-screen') || heroContent.includes('relative')) {
     recordPass('HeroSlider has responsive container bounds preventing layout shifts');
