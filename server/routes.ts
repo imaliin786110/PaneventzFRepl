@@ -199,7 +199,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           slug: "corporate",
           description: "Professional corporate event planning and execution services for conferences, product launches, and business celebrations.",
           fullDescription: "Our corporate event management services encompass every aspect of business event planning, from initial concept development to post-event analysis. We specialize in creating impactful experiences that align with your brand objectives and deliver measurable results.",
-          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1735122000/corporate-events_sample.jpg",
+          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749973053/DSC_1317_dmjga7.jpg",
           features: [
             { text: "Conference and seminar planning" },
             { text: "Product launch events" },
@@ -222,7 +222,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           slug: "wedding",
           description: "Complete wedding planning services from intimate ceremonies to grand celebrations.",
           fullDescription: "Transform your dream wedding into reality with our comprehensive wedding planning services. We handle every detail from venue selection to vendor coordination, ensuring your special day is absolutely perfect.",
-          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1735122000/wedding-planning_sample.jpg",
+          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1752585576/5_sga7d9_a_90_lyxiir.jpg",
           features: [
             { text: "Venue selection and booking" },
             { text: "Vendor coordination" },
@@ -245,7 +245,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           slug: "sports",
           description: "Dynamic sports event management for tournaments, competitions, and sporting celebrations.",
           fullDescription: "Bring excitement and professionalism to your sporting events with our specialized sports event management services. From local tournaments to major competitions, we ensure seamless organization and unforgettable experiences.",
-          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1735122000/sports-events_sample.jpg",
+          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749973247/DSCN6132_volru9.jpg",
           features: [
             { text: "Tournament organization" },
             { text: "Venue management" },
@@ -268,7 +268,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           slug: "education",
           description: "Engaging educational event planning for schools, colleges, and training institutions.",
           fullDescription: "Create impactful learning experiences with our educational event management services. We specialize in academic conferences, graduation ceremonies, workshops, and institutional celebrations.",
-          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1735122000/educational-events_sample.jpg",
+          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972997/IMG_7207_denx8g.jpg",
           features: [
             { text: "Academic conferences" },
             { text: "Graduation ceremonies" },
@@ -291,7 +291,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           slug: "cultural",
           description: "Celebrating traditions and culture through expertly planned cultural events and festivals.",
           fullDescription: "Honor traditions and celebrate culture with our specialized cultural event management services. We bring authenticity and grandeur to festivals, cultural programs, and community celebrations.",
-          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1735122000/cultural-events_sample.jpg",
+          image: "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972996/IMG_7172_lt7l3d.jpg",
           features: [
             { text: "Festival planning" },
             { text: "Cultural program coordination" },
@@ -534,39 +534,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.json(events);
     } catch (error) {
       console.error('Error fetching events:', error);
-      // Return fallback events data when database connection fails
-      res.json([
-        {
-          id: 1,
-          title: "Corporate Annual Gala",
-          slug: "corporate-annual-gala",
-          description: "Elegant corporate event celebrating company achievements with awards ceremony, dinner, and entertainment.",
-          date: "2024-12-15",
-          location: "Grand Hyatt Mumbai",
-          category: "corporate",
-          status: "completed",
-          bannerImage: "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-          clientName: "Tech Solutions Inc.",
-          attendees: 350,
-          createdAt: new Date(),
-          updatedAt: new Date()
-        },
-        {
-          id: 2,
-          title: "Sharma-Kapoor Wedding",
-          slug: "sharmakapoor-wedding",
-          description: "Luxurious traditional Indian wedding with modern touches, featuring elaborate ceremonies and reception.",
-          date: "2024-11-20",
-          location: "Taj Lands End, Mumbai",
-          category: "wedding",
-          status: "upcoming",
-          bannerImage: "https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-          clientName: "Sharma & Kapoor Families",
-          attendees: 500,
-          createdAt: new Date(),
-          updatedAt: new Date()
-        }
-      ]);
+      // Database unavailable: serve the admin-managed file store, never invented events
+      res.json(fileStorage.getEvents());
     }
   });
   
@@ -579,98 +548,12 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.json(event);
     } catch (error) {
       console.error('Error fetching event:', error);
-      // Return fallback event data based on requested slug
-      if (req.params.slug === 'sharmakapoor-wedding') {
-        return res.json({
-          id: 2,
-          title: "Sharma-Kapoor Wedding",
-          slug: "sharmakapoor-wedding",
-          description: "Luxurious traditional Indian wedding with modern touches, featuring elaborate ceremonies and reception. The event included traditional ceremonies like Sangeet, Mehendi, and a grand reception with over 500 guests. The venue was beautifully decorated with flowers and lights, creating a magical atmosphere for the celebration.",
-          date: "2024-11-20",
-          location: "Taj Lands End, Mumbai",
-          category: "wedding",
-          status: "upcoming",
-          bannerImage: "https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-          clientName: "Sharma & Kapoor Families",
-          attendees: 500,
-          keyHighlights: [
-            "Traditional ceremonies with modern elements",
-            "Custom-designed mandap and decor",
-            "5-star catering with international cuisine",
-            "Live musical performances"
-          ],
-          services: [
-            "Complete wedding planning",
-            "Venue selection and management",
-            "Decor and floral arrangements",
-            "Catering coordination",
-            "Entertainment and music"
-          ],
-          gallery: [
-            { id: 1, imageUrl: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80", alt: "Wedding ceremony", type: "image" },
-            { id: 2, imageUrl: "https://images.unsplash.com/photo-1519741347686-c1e30c4ace2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80", alt: "Reception decor", type: "image" },
-            { id: 3, imageUrl: "https://images.unsplash.com/photo-1460364157752-926555421a7e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80", alt: "Wedding dinner", type: "image" }
-          ],
-          testimonial: {
-            content: "Pan Eventz made our wedding day absolutely perfect! Their attention to detail and creative ideas transformed our vision into reality. Every moment was magical and stress-free thanks to their excellent team.",
-            author: {
-              name: "Priya & Rahul Sharma",
-              title: "Newlyweds",
-              avatar: "https://images.unsplash.com/photo-1604072366595-e75dc92d6bdc?ixlib=rb-1.2.1&auto=format&fit=crop&w=120&q=80"
-            },
-            rating: 5
-          },
-          createdAt: new Date(),
-          updatedAt: new Date()
-        });
-      } else {
-        return res.json({
-          id: 1,
-          title: "Corporate Annual Gala",
-          slug: "corporate-annual-gala",
-          description: "Elegant corporate event celebrating company achievements with awards ceremony, dinner, and entertainment. The gala featured a red carpet entrance, professional photography, and a specially curated menu that impressed all attendees.",
-          date: "2024-12-15",
-          location: "Grand Hyatt Mumbai",
-          category: "corporate",
-          status: "completed",
-          bannerImage: "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-          clientName: "Tech Solutions Inc.",
-          attendees: 350,
-          keyHighlights: [
-            "Awards ceremony for top performers",
-            "Gourmet dinner service",
-            "Live entertainment and dance floor",
-            "Professional photography and videography"
-          ],
-          services: [
-            "Venue selection and management",
-            "Custom branding and decor",
-            "Catering and beverage service",
-            "Entertainment coordination",
-            "Technical production"
-          ],
-          gallery: [
-            { id: 1, imageUrl: "https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80", alt: "Gala setup", type: "image" },
-            { id: 2, imageUrl: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80", alt: "Award ceremony", type: "image" },
-            { id: 3, imageUrl: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80", alt: "Gala dinner", type: "image" }
-          ],
-          testimonial: {
-            content: "Pan Eventz delivered an exceptional corporate gala that exceeded our expectations. The attention to detail, from branding to entertainment, created a memorable experience for our team and clients.",
-            author: {
-              name: "Vikram Mehta",
-              title: "CEO, Tech Solutions Inc.",
-              avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=120&q=80"
-            },
-            rating: 5
-          },
-          createdAt: new Date(),
-          updatedAt: new Date()
-        });
-      }
+      const fromFile = (fileStorage.getEvents() as any[]).find((ev) => ev.slug === req.params.slug);
+      if (fromFile) return res.json(fromFile);
+      res.status(404).json({ message: 'Event not found' });
     }
   });
 
-  // Blog - NOW ACTUALLY WORKING!
   app.get(`${apiPrefix}/blog`, async (req, res) => {
     try {
       const posts = fileStorage.getBlogPosts();
@@ -795,78 +678,87 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Cloudinary folder proxy endpoint for Media gallery
+  // Cloudinary archive, grouped by the owner's real folders.
+  // Credentials come only from environment variables (CLOUDINARY_CLOUD_NAME,
+  // CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET). Without them the endpoints return
+  // nothing and the site uses its curated archive list. Never serve stock photos
+  // under real production names.
+  type CldImage = { url: string; width?: number; height?: number; publicId?: string };
+  const cldCache = new Map<string, { at: number; data: unknown }>();
+  const CLD_TTL = 10 * 60 * 1000;
+  const cldConfig = () => {
+    const cloud = process.env.CLOUDINARY_CLOUD_NAME;
+    const key = process.env.CLOUDINARY_API_KEY;
+    const secret = process.env.CLOUDINARY_API_SECRET;
+    return cloud && key && secret ? { cloud, auth: "Basic " + Buffer.from(`${key}:${secret}`).toString("base64") } : null;
+  };
+  const cldGet = async (path: string) => {
+    const cfg = cldConfig();
+    if (!cfg) return null;
+    const hit = cldCache.get(path);
+    if (hit && Date.now() - hit.at < CLD_TTL) return hit.data as any;
+    const r = await fetch(`https://api.cloudinary.com/v1_1/${cfg.cloud}/${path}`, { headers: { Authorization: cfg.auth } });
+    if (!r.ok) throw new Error(`Cloudinary ${r.status}`);
+    const data = await r.json();
+    cldCache.set(path, { at: Date.now(), data });
+    return data;
+  };
+  const cldFolderImages = async (folder: string): Promise<CldImage[]> => {
+    const toImages = (res: any): CldImage[] =>
+      (res?.resources ?? []).map((x: any) => ({ url: x.secure_url, width: x.width, height: x.height, publicId: x.public_id }));
+    // dynamic-folder accounts
+    try {
+      const a = await cldGet(`resources/by_asset_folder?asset_folder=${encodeURIComponent(folder)}&max_results=200`);
+      const imgs = toImages(a).filter((i) => i.url && !/\.(mp4|mov|webm)$/i.test(i.url));
+      if (imgs.length) return imgs;
+    } catch { /* fall through to prefix lookup */ }
+    // fixed-folder accounts
+    const b = await cldGet(`resources/image/upload?prefix=${encodeURIComponent(folder + "/")}&max_results=200`);
+    return toImages(b);
+  };
+
+  app.get(`${apiPrefix}/cloudinary/folders`, async (_req, res) => {
+    if (!cldConfig()) return res.json({ configured: false, folders: [] });
+    try {
+      const list = await cldGet("folders");
+      const names: string[] = (list?.folders ?? []).map((f: any) => f.name).filter(Boolean);
+      const folders = await Promise.all(
+        names.map(async (name) => {
+          try {
+            const images = await cldFolderImages(name);
+            return { name, count: images.length, images };
+          } catch {
+            return { name, count: 0, images: [] as CldImage[] };
+          }
+        })
+      );
+      res.json({ configured: true, folders: folders.filter((f) => f.count > 0).sort((a, b) => b.count - a.count) });
+    } catch (error) {
+      console.error("Cloudinary folders error:", error);
+      res.json({ configured: true, folders: [] });
+    }
+  });
+
   app.get(`${apiPrefix}/cloudinary/:folder`, async (req, res) => {
     try {
       const folderName = decodeURIComponent(req.params.folder);
-
-      const folderImageMap: Record<string, string[]> = {
-        "Topspin Spinnathon": [
-          "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=80"
-        ],
-        "College event": [
-          "https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80"
-        ],
-        "Imran (CEO) with Celebs": [
-          "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972657/11_imp_cover_page_umrvw4.jpg",
-          "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972673/DSC_0634_l5nc6v.jpg",
-          "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972656/16_pi03mq.jpg",
-          "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972672/DSC_0632_lvbvde.jpg"
-        ],
-        "LEAP Event 1": [
-          "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80"
-        ],
-        "LEAP Event 2": [
-          "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80"
-        ],
-        "Reliance 40 years anniversary": [
-          "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80"
-        ],
-        "Reliance Jio Launch": [
-          "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
-          "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80"
-        ],
-        "Richa Housing event": [
-          "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80"
-        ],
-        "Rotary event": [
-          "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80"
-        ]
-      };
-
-      const defaultImages = [
-        "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80"
-      ];
-
-      const imgUrls = folderImageMap[folderName] || defaultImages;
-
-      const results = imgUrls.map((url, i) => ({
-        public_id: `${folderName.replace(/\s+/g, '_').toLowerCase()}_${i + 1}`,
-        url,
-        secure_url: url,
-        width: 1200,
-        height: 800,
-        format: "jpg",
-        created_at: new Date().toISOString(),
-        folder: folderName
-      }));
-
-      res.json(results);
+      const images = await cldFolderImages(folderName);
+      res.json(
+        images.map((img) => ({
+          public_id: img.publicId,
+          url: img.url,
+          secure_url: img.url,
+          width: img.width,
+          height: img.height,
+          folder: folderName,
+        }))
+      );
     } catch (error) {
-      console.error('Error serving cloudinary proxy:', error);
+      console.error("Error serving cloudinary folder:", error);
       res.json([]);
     }
   });
-  
+
   // Contact form submission
   app.post(`${apiPrefix}/contact`, async (req, res) => {
     try {

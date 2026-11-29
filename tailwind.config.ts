@@ -6,15 +6,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        'sans': ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-        'italiana': ['Italiana', 'Cinzel', 'serif'],
-        'marcellus': ['Marcellus', 'serif'],
-        'cinzel': ['Cinzel', 'serif'],
-        'cinzel-dec': ['Cinzel Decorative', 'Cinzel', 'serif'],
-        'cormorant': ['Cormorant Garamond', 'serif'],
-        'syne': ['Syne', 'sans-serif'],
-        'montserrat': ['Montserrat', 'sans-serif'],
-        'jakarta': ['Plus Jakarta Sans', 'sans-serif'],
+        'sans': ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+        'display': ['"Big Shoulders Display"', 'Impact', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -22,6 +15,12 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       colors: {
+        ink: "#050505",
+        stage: "#101014",
+        tungsten: { DEFAULT: "#D4AF37", soft: "#E7CB73", deep: "#9C7C1E" },
+        spot: "#F2E8D5",
+        haze: "#9A958A",
+        gel: "#C41E3A",
         onyx: {
           DEFAULT: "#050505",
           card: "#0D0D0E",
