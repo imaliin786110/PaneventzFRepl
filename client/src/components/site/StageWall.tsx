@@ -108,7 +108,7 @@ export default function StageWall({ photos, focus, className = "relative", onRea
     const ROWS = 3;
     const R = 8;
     const tileW = ((Math.PI * 2 * R) / COLS) * 0.94;
-    const tileH = tileW * 0.62;
+    const tileH = tileW / 1.5; // 3:2, the archive's native frame
     const rowGap = tileH * 1.08;
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: "high-performance" });
@@ -169,7 +169,8 @@ export default function StageWall({ photos, focus, className = "relative", onRea
         tiles.push({ mesh, mat, theta, photoIndex });
 
         loader.load(
-          cld(photo.url, { w: texSize, h: Math.round(texSize * 0.62), crop: "fill", q: "eco" }),
+          // padded, never cropped: portraits sit inside the panel on stage black
+          cld(photo.url, { w: texSize, h: Math.round(texSize / 1.5), crop: "pad", q: "eco" }),
           (tex) => {
             tex.colorSpace = THREE.NoColorSpace;
             tex.minFilter = THREE.LinearMipmapLinearFilter;
@@ -365,7 +366,7 @@ export default function StageWall({ photos, focus, className = "relative", onRea
         <img
           src={cld(p.url, { w: 1800 })}
           alt=""
-          className="absolute inset-0 h-full w-full object-cover opacity-70"
+          className="absolute inset-0 h-full w-full object-contain opacity-70 md:object-cover"
         />
       </div>
     );

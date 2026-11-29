@@ -47,7 +47,7 @@ export default function PremiumServices() {
                     aria-selected={on}
                     aria-controls="service-panel"
                     onClick={() => setActiveCategory(s.slug)}
-                    className={`group flex shrink-0 items-center justify-between gap-6 whitespace-nowrap rounded-[3px] border px-4 py-3 text-left transition-colors lg:w-full lg:border-0 lg:border-b lg:border-spot/10 lg:px-0 lg:py-5 ${
+                    className={`group flex shrink-0 items-center justify-between gap-6 whitespace-nowrap rounded-full border px-4 py-3 lg:rounded-none text-left transition-colors lg:w-full lg:border-0 lg:border-b lg:border-spot/10 lg:px-0 lg:py-5 ${
                       on ? "border-tungsten text-tungsten" : "border-spot/15 text-spot/70 hover:text-spot"
                     }`}
                   >
@@ -68,15 +68,21 @@ export default function PremiumServices() {
                 ref={card}
                 onPointerMove={onMove}
                 onPointerLeave={onLeave}
-                className="relative aspect-[4/3] overflow-hidden rounded-[4px] bg-stage transition-transform duration-500 ease-out will-change-transform"
+                className="relative overflow-hidden rounded-[22px] bg-stage md:aspect-[4/3] transition-transform duration-500 ease-out will-change-transform"
               >
-                {eventServices.map((s) => (
-                  <div key={s.slug} className={`absolute inset-0 transition-opacity duration-700 ${s.slug === activeCategory ? "opacity-100" : "opacity-0"}`}>
-                    <Photo src={serviceCover(s.slug).url} ratio={4 / 3} sizes="(min-width:1024px) 55vw, 100vw" alt={s.title} className="h-full w-full object-cover" />
-                  </div>
-                ))}
+                {eventServices.map((s) => {
+                  const on = s.slug === activeCategory;
+                  return (
+                    <div
+                      key={s.slug}
+                      className={`transition-opacity duration-700 md:absolute md:inset-0 md:block ${on ? "relative opacity-100" : "hidden opacity-0"}`}
+                    >
+                      <Photo src={serviceCover(s.slug).url} ratio={4 / 3} sizes="(min-width:1024px) 55vw, 100vw" alt={s.title} className="h-auto w-full md:h-full md:object-cover" />
+                    </div>
+                  );
+                })}
                 <div className="stage-vignette pointer-events-none absolute inset-0" />
-                <p className="absolute bottom-5 left-5 right-5 font-display text-[clamp(2rem,4vw,3.4rem)] font-extrabold leading-none text-spot">{active.subtitle}</p>
+                <p className="absolute bottom-4 left-5 right-5 font-display text-[clamp(1.7rem,4vw,3.4rem)] font-extrabold leading-none text-spot drop-shadow-[0_2px_12px_rgba(0,0,0,0.7)]">{active.subtitle}</p>
               </div>
 
               <div className="mt-8 grid gap-6 sm:grid-cols-5">

@@ -16,12 +16,13 @@ export default function PageHero({ cue, title, lede, photo, crumbs, children }: 
   return (
     <section className="relative overflow-hidden bg-ink pt-[72px]">
       {photo && (
-        <div className="absolute inset-0" aria-hidden="true">
-          <Photo src={photo} priority sizes="100vw" alt="" className="h-full w-full object-cover opacity-45" />
-          <div className="absolute inset-0 bg-[linear-gradient(to_top,#050505_8%,rgba(5,5,5,0.6)_55%,rgba(5,5,5,0.85))]" />
+        // phones: the full photo, uncropped, above the title; larger screens: a lit backdrop
+        <div className="relative md:absolute md:inset-0" aria-hidden="true">
+          <Photo src={photo} priority sizes="100vw" alt="" className="h-auto w-full opacity-80 md:h-full md:object-cover md:opacity-45" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(5,5,5,0.25),rgba(5,5,5,0)_40%,#050505)] md:bg-[linear-gradient(to_top,#050505_8%,rgba(5,5,5,0.6)_55%,rgba(5,5,5,0.85))]" />
         </div>
       )}
-      <div className="wrap relative pb-16 pt-20 sm:pb-24 sm:pt-28 lg:pt-36">
+      <div className={`wrap relative pb-16 sm:pb-24 lg:pt-36 ${photo ? "-mt-10 pt-0 md:mt-0 md:pt-28" : "pt-20 sm:pt-28"}`}>
         {crumbs && (
           <nav aria-label="Breadcrumb" className="mb-8">
             <ol className="flex flex-wrap items-center gap-2 text-sm text-haze">

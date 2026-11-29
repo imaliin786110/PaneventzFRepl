@@ -6,7 +6,7 @@ export { eventPhotos, featuredEventPhotos, eventServices };
 export type Service = (typeof eventServices)[number];
 
 /** Insert Cloudinary delivery transforms into an untransformed upload URL. */
-export function cld(url: string, opts: { w?: number; h?: number; crop?: "limit" | "fill"; q?: "good" | "best" | "eco" } = {}) {
+export function cld(url: string, opts: { w?: number; h?: number; crop?: "limit" | "fill" | "pad"; q?: "good" | "best" | "eco" } = {}) {
   if (!url || !url.includes("res.cloudinary.com")) return url;
   const marker = "/image/upload/";
   const i = url.indexOf(marker);
@@ -20,6 +20,7 @@ export function cld(url: string, opts: { w?: number; h?: number; crop?: "limit" 
   if (opts.h) t.push(`h_${Math.round(opts.h)}`);
   if (opts.w || opts.h) t.push(`c_${opts.crop ?? "limit"}`);
   if (opts.crop === "fill") t.push("g_auto");
+  if (opts.crop === "pad") t.push("b_rgb:050505");
   return `${head}${t.join(",")}/${rest}`;
 }
 

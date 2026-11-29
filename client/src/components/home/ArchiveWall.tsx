@@ -6,7 +6,7 @@ import Lightbox from "@/components/site/Lightbox";
 
 // phones: one wide frame then a 2-column sheet; tablet and up: a bento layout
 const LAYOUT = [
-  "col-span-2 sm:row-span-2",
+  "sm:col-span-2 sm:row-span-2",
   "sm:col-span-1",
   "sm:col-span-1",
   "sm:col-span-1 sm:row-span-2",
@@ -45,9 +45,7 @@ export default function ArchiveWall() {
                 key={c}
                 onClick={() => setCategory(c)}
                 aria-pressed={c === category}
-                className={`shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
-                  c === category ? "border-tungsten bg-tungsten text-ink" : "border-spot/20 text-spot/80 hover:border-spot/50"
-                }`}
+                className={`chip ${c === category ? "chip-on" : ""}`}
               >
                 {c}
               </button>
@@ -55,19 +53,19 @@ export default function ArchiveWall() {
           </div>
         </div>
 
-        <div className="mt-12 grid auto-rows-[38vw] grid-cols-2 gap-3 sm:auto-rows-[200px] sm:grid-cols-4 sm:gap-4 lg:auto-rows-[230px]">
+        <div className="mt-12 columns-2 gap-3 sm:grid sm:auto-rows-[200px] sm:grid-cols-4 sm:gap-4 lg:auto-rows-[230px]">
           {photos.map((p, i) => (
             <button
               key={p.id}
               onClick={() => setOpen(i)}
-              className={`group relative overflow-hidden rounded-[4px] bg-stage ${LAYOUT[i]}`}
+              className={`group relative mb-3 block w-full overflow-hidden rounded-[18px] bg-stage break-inside-avoid sm:mb-0 ${LAYOUT[i]}`}
               aria-label={`Open photo ${i + 1}: ${photoTitle(p)}`}
             >
               <Photo
                 src={p.url}
                 sizes="(min-width:1024px) 33vw, 50vw"
                 alt={`${photoTitle(p)}: ${photoCaption(p)}`}
-                className="h-full w-full object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.05]"
+                className="h-auto w-full transition-transform duration-[1.4s] ease-out group-hover:scale-[1.05] sm:h-full sm:object-cover"
               />
             </button>
           ))}

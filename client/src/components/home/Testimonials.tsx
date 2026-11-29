@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useApiOrBundled, bundledTestimonials } from "@/lib/content";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 
 type Testimonial = {
@@ -14,7 +14,7 @@ type Testimonial = {
 
 /** Client words, managed from the admin panel. Duplicate entries are shown once. */
 export default function Testimonials() {
-  const { data = [] } = useQuery<Testimonial[]>({ queryKey: ["/api/testimonials"] });
+  const { data = [] } = useApiOrBundled<Testimonial[]>("/api/testimonials", bundledTestimonials as Testimonial[]);
 
   const list = useMemo(() => {
     const seen = new Set<string>();
@@ -50,14 +50,14 @@ export default function Testimonials() {
             <div className="mt-10 flex items-center gap-3">
               <button
                 onClick={prevSlide}
-                className="flex h-12 w-12 items-center justify-center rounded-full border border-spot/20 text-spot hover:border-tungsten hover:text-tungsten"
+                className="glass-icon h-12 w-12"
                 aria-label="Previous testimonial"
               >
                 <ChevronLeft className="h-5 w-5" />
               </button>
               <button
                 onClick={nextSlide}
-                className="flex h-12 w-12 items-center justify-center rounded-full border border-spot/20 text-spot hover:border-tungsten hover:text-tungsten"
+                className="glass-icon h-12 w-12"
                 aria-label="Next testimonial"
               >
                 <ChevronRight className="h-5 w-5" />

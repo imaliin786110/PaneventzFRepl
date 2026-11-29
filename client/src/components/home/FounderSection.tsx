@@ -8,10 +8,10 @@ import Curtain from "@/components/site/Curtain";
 export default function FounderSection() {
   const portrait = featuredEventPhotos[0];
   return (
-    <section aria-labelledby="founder-title" className="bg-stage py-24 sm:py-32">
+    <section aria-labelledby="founder-title" className="glow overflow-hidden bg-stage py-24 sm:py-32">
       <div className="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5">
-          <Curtain className="overflow-hidden rounded-[4px]">
+          <Curtain className="overflow-hidden rounded-[18px]">
             <Photo src={portrait.url} ratio={4 / 5} sizes="(min-width:1024px) 40vw, 100vw" alt="Imran Mirza with guests and industry dignitaries" className="w-full object-cover" />
           </Curtain>
           <p className="mt-3 text-sm text-haze">Imran Mirza with guests and industry dignitaries.</p>

@@ -2,8 +2,10 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react
 import { Link } from "wouter";
 import { ChevronLeft, ChevronRight, ArrowDown } from "lucide-react";
 import { eventPhotos, featuredEventPhotos, photoTitle, photoCaption } from "@/lib/archive";
+import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 
 const SLIDE_MS = 6500;
+const WA = "https://wa.me/918082024787?text=" + encodeURIComponent("Hi Pan Eventz, I would like to discuss an event.");
 
 // three.js loads in its own chunk so the headline paints first
 const StageWall = lazy(() => import("@/components/site/StageWall"));
@@ -52,7 +54,7 @@ export default function HeroSlider() {
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#050505_18%,rgba(5,5,5,0.78)_52%,rgba(5,5,5,0.1)_78%)] sm:bg-[linear-gradient(to_top,#050505_6%,rgba(5,5,5,0.55)_38%,rgba(5,5,5,0)_62%)]" />
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(5,5,5,0.75),rgba(5,5,5,0)_55%)]" />
 
-      <div className="wrap relative z-10 flex h-full flex-col justify-end pb-10 sm:pb-14">
+      <div className="wrap relative z-10 flex h-full flex-col justify-end pb-32 sm:pb-14">
         <div className="grid items-end gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8 xl:col-span-9">
             <p className={`mb-6 flex items-center gap-3 text-sm font-medium text-spot/80 transition-opacity duration-1000 ${ready ? "opacity-100" : "opacity-60"}`}>
@@ -60,16 +62,19 @@ export default function HeroSlider() {
               Live from 30 years of the Pan Eventz archive
             </p>
             <h1 className="t-hero text-spot">
-              We stage the nights <span className="text-tungsten">India remembers.</span>
+              We stage the nights <span className="text-foil">India remembers.</span>
             </h1>
             <p className="t-lede measure mt-7 text-spot/75">
               Corporate summits, weddings, concerts and award galas, produced end to end by Imran Mirza's team, from the first sketch to the final applause.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Link href="/contact" className="btn-primary">
+              <Link href="/contact" className="btn-primary is-live">
                 Plan your event
               </Link>
-              <Link href="/media" className="btn-ghost">
+              <a href={WA} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
+                <WhatsAppGlyph className="h-5 w-5" /> WhatsApp
+              </a>
+              <Link href="/media" className="btn-ghost hidden sm:inline-flex">
                 See the work
               </Link>
             </div>
@@ -84,14 +89,14 @@ export default function HeroSlider() {
                 <div className="flex gap-2">
                   <button
                     onClick={prevSlide}
-                    className="flex h-11 w-11 items-center justify-center rounded-full border border-spot/20 text-spot transition-colors hover:border-tungsten hover:text-tungsten"
+                    className="glass-icon h-11 w-11"
                     aria-label="Previous featured production"
                   >
                     <ChevronLeft className="h-5 w-5" />
                   </button>
                   <button
                     onClick={nextSlide}
-                    className="flex h-11 w-11 items-center justify-center rounded-full border border-spot/20 text-spot transition-colors hover:border-tungsten hover:text-tungsten"
+                    className="glass-icon h-11 w-11"
                     aria-label="Next featured production"
                   >
                     <ChevronRight className="h-5 w-5" />

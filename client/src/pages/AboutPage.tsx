@@ -1,4 +1,4 @@
-import { useQuery } from "@tanstack/react-query";
+import { useApiOrBundled } from "@/lib/content";
 import { Link } from "wouter";
 import PageLayout from "@/components/layout/PageLayout";
 import SEO from "@/components/seo/SEO";
@@ -12,7 +12,7 @@ import { byCategory, featuredEventPhotos, landscape } from "@/lib/archive";
 type TeamMember = { id: string | number; name: string; position: string; bio?: string; order?: string | number };
 
 export default function AboutPage() {
-  const { data: team = [] } = useQuery<TeamMember[]>({ queryKey: ["/api/team"] });
+  const { data: team = [] } = useApiOrBundled<TeamMember[]>("/api/team", []); // team data holds personal contacts, so it is never bundled into the public build
   const crew = team
     .filter((m) => m.name && !/imran mirza/i.test(m.name))
     .sort((a, b) => Number(a.order ?? 99) - Number(b.order ?? 99));
@@ -37,7 +37,7 @@ export default function AboutPage() {
       <section className="bg-ink py-20 sm:py-28" aria-labelledby="founder-title">
         <div className="wrap grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <Curtain className="overflow-hidden rounded-[4px]">
+            <Curtain className="overflow-hidden rounded-[18px]">
               <Photo src={featuredEventPhotos[0].url} ratio={4 / 5} sizes="(min-width:1024px) 40vw, 100vw" alt="Imran Mirza with guests and industry dignitaries" className="w-full object-cover" />
             </Curtain>
           </div>
@@ -63,7 +63,7 @@ export default function AboutPage() {
 
       <section className="bg-stage py-20 sm:py-28" aria-label="Mission and vision">
         <div className="wrap">
-        <div className="grid gap-px overflow-hidden rounded-[4px] bg-spot/10 md:grid-cols-2">
+        <div className="grid gap-px overflow-hidden rounded-[18px] bg-spot/10 md:grid-cols-2">
           <div className="bg-stage p-8 sm:p-12">
             <h2 className="t-3 text-tungsten">Our mission</h2>
             <p className="mt-5 text-[1.1rem] leading-relaxed text-spot/85">{FOUNDER.mission}</p>
@@ -97,8 +97,8 @@ export default function AboutPage() {
 
       {wide && (
         <Curtain>
-          <div className="relative h-[60vh] min-h-[360px] overflow-hidden">
-            <Photo src={wide.url} sizes="100vw" alt="A Pan Eventz production from the archive" className="h-full w-full object-cover" />
+          <div className="relative overflow-hidden md:h-[60vh] md:min-h-[360px]">
+            <Photo src={wide.url} sizes="100vw" alt="A Pan Eventz production from the archive" className="h-auto w-full md:h-full md:object-cover" />
             <div className="stage-vignette absolute inset-0" />
           </div>
         </Curtain>
@@ -130,7 +130,7 @@ export default function AboutPage() {
             <h2 id="team-title" className="t-2 mt-5 text-spot">
               The people on the headsets.
             </h2>
-            <ul className="mt-12 grid gap-px overflow-hidden rounded-[4px] bg-spot/10 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-12 grid gap-px overflow-hidden rounded-[18px] bg-spot/10 sm:grid-cols-2 lg:grid-cols-3">
               {crew.map((m) => (
                 <li key={m.id} className="bg-stage p-8">
                   <p className="font-display text-3xl font-bold text-spot">{m.name}</p>

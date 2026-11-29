@@ -1,5 +1,6 @@
 import { Link } from "wouter";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Phone } from "lucide-react";
+import { WhatsAppGlyph } from "./FloatingWhatsApp";
 import { CONTACT, NAV, whatsappLink } from "@/lib/site";
 import { eventServices } from "@/lib/archive";
 
@@ -17,8 +18,11 @@ export default function Footer() {
               starts with one call.
             </h2>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn-primary">
-                <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp us
+              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
+                <WhatsAppGlyph className="h-5 w-5" /> WhatsApp us
+              </a>
+              <a href="tel:+918082024787" className="btn-primary is-live">
+                <Phone className="h-4 w-4" aria-hidden="true" /> Call +91 80820 24787
               </a>
               <Link href="/contact" className="btn-ghost">
                 Send an enquiry
@@ -34,6 +38,14 @@ export default function Footer() {
                   <a href="tel:+918082024787" className="text-spot hover:text-tungsten">
                     +91 80820 24787
                   </a>
+                  <span className="mt-2 flex gap-2">
+                    <a href="tel:+918082024787" className="chip px-3 py-1.5 text-xs">
+                      <Phone className="h-3.5 w-3.5 text-tungsten" aria-hidden="true" /> Call
+                    </a>
+                    <a href="https://wa.me/918082024787" target="_blank" rel="noopener noreferrer" className="chip px-3 py-1.5 text-xs">
+                      <WhatsAppGlyph className="h-3.5 w-3.5 text-[#3ddc74]" /> WhatsApp
+                    </a>
+                  </span>
                 </li>
                 <li>
                   <a href="tel:+919821337523" className="text-spot hover:text-tungsten">

@@ -142,14 +142,251 @@
     background: #d4af37;
   }
 
-  .btn {
-    @apply inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-[3px] px-6 text-[0.95rem] font-semibold transition-colors duration-300;
+  /* ---------- Liquid glass ---------- */
+  .btn,
+  .glass-icon,
+  .chip {
+    --tx: 0px;
+    --ty: 0px;
+    --s: 1;
+    --mx: 50%;
+    --my: 0%;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transform: translate3d(var(--tx), var(--ty), 0) scale(var(--s));
+    transition:
+      transform 0.45s var(--ease-cue),
+      box-shadow 0.4s ease,
+      color 0.3s ease,
+      background-color 0.3s ease;
+    -webkit-tap-highlight-color: transparent;
   }
+  .btn:active,
+  .glass-icon:active,
+  .chip:active {
+    --s: 0.96;
+    transition-duration: 0.12s;
+  }
+  /* specular light that follows the pointer */
+  .btn::before,
+  .glass-icon::before,
+  .chip::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(90px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.42), transparent 65%);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+  }
+  .btn:hover::before,
+  .glass-icon:hover::before,
+  .chip:hover::before {
+    opacity: 1;
+  }
+  /* caustic sheen that sweeps across on hover */
+  .btn::after {
+    content: "";
+    position: absolute;
+    top: -20%;
+    bottom: -20%;
+    width: 45%;
+    left: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+    transform: translateX(-160%) skewX(-18deg);
+  }
+  .btn:hover::after {
+    transition: transform 0.9s var(--ease-cue);
+    transform: translateX(320%) skewX(-18deg);
+  }
+
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full px-6 text-[0.95rem] font-semibold;
+  }
+
+  /* liquid gold */
   .btn-primary {
-    @apply btn bg-tungsten text-ink hover:bg-tungsten-soft;
+    @apply btn;
+    color: #170f00;
+    background:
+      radial-gradient(130% 110% at 30% -10%, rgba(255, 251, 230, 0.85), rgba(255, 251, 230, 0) 46%),
+      linear-gradient(160deg, #f8e6a8 0%, #e5c25a 36%, #c99b2f 68%, #9f781d 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.85),
+      inset 0 -3px 8px rgba(110, 70, 0, 0.45),
+      inset 0 0 0 1px rgba(255, 238, 178, 0.6),
+      0 12px 32px -12px rgba(212, 175, 55, 0.65),
+      0 2px 6px rgba(0, 0, 0, 0.45);
+  }
+  .btn-primary:hover {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      inset 0 -3px 8px rgba(110, 70, 0, 0.4),
+      inset 0 0 0 1px rgba(255, 240, 190, 0.75),
+      0 18px 44px -14px rgba(231, 194, 90, 0.85),
+      0 2px 6px rgba(0, 0, 0, 0.45);
+  }
+  /* a slow idle glint keeps the main calls to action alive */
+  .btn-primary.is-live::after {
+    animation: glint 7s var(--ease-cue) 2.5s infinite;
+  }
+
+  /* clear liquid glass */
+  .btn-ghost,
+  .glass-icon,
+  .chip {
+    color: #f2e8d5;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.035));
+    -webkit-backdrop-filter: blur(18px) saturate(180%);
+    backdrop-filter: blur(18px) saturate(180%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.42),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.07),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.13),
+      inset 0 -10px 20px -12px rgba(231, 194, 90, 0.18),
+      0 10px 28px -14px rgba(0, 0, 0, 0.8);
   }
   .btn-ghost {
-    @apply btn border border-spot/25 text-spot hover:border-tungsten hover:text-tungsten;
+    @apply btn;
+  }
+  .btn-ghost:hover,
+  .glass-icon:hover,
+  .chip:hover {
+    color: #fff6dc;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.55),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 0 0 1px rgba(231, 194, 90, 0.45),
+      inset 0 -12px 22px -12px rgba(231, 194, 90, 0.3),
+      0 14px 34px -14px rgba(0, 0, 0, 0.85);
+  }
+
+  .glass-icon {
+    @apply inline-flex shrink-0 items-center justify-center rounded-full;
+  }
+
+  .chip {
+    @apply inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-medium;
+  }
+  .chip-on,
+  .chip-on:hover {
+    color: #170f00;
+    background:
+      radial-gradient(130% 110% at 30% -10%, rgba(255, 251, 230, 0.8), rgba(255, 251, 230, 0) 46%),
+      linear-gradient(160deg, #f8e6a8 0%, #e5c25a 40%, #c99b2f 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.85),
+      inset 0 -2px 6px rgba(110, 70, 0, 0.35),
+      0 8px 22px -10px rgba(212, 175, 55, 0.6);
+  }
+
+  /* liquid green for WhatsApp */
+  .wa-glass {
+    color: #fff;
+    background:
+      radial-gradient(130% 110% at 30% -10%, rgba(230, 255, 238, 0.7), rgba(230, 255, 238, 0) 46%),
+      linear-gradient(160deg, #4be37f 0%, #22b856 45%, #128c3e 100%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.75),
+      inset 0 -3px 8px rgba(0, 70, 25, 0.45),
+      inset 0 0 0 1px rgba(200, 255, 215, 0.45),
+      0 14px 34px -12px rgba(34, 184, 86, 0.75),
+      0 2px 6px rgba(0, 0, 0, 0.45);
+  }
+  .wa-pulse {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    box-shadow: 0 0 0 0 rgba(34, 184, 86, 0.55);
+    animation: waPulse 2.8s ease-out infinite;
+  }
+
+  .glass-panel {
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.015) 60%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    backdrop-filter: blur(22px) saturate(160%);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.2),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+      0 30px 60px -30px rgba(0, 0, 0, 0.9);
+  }
+
+  .glass-bar {
+    background: linear-gradient(180deg, rgba(14, 12, 10, 0.72), rgba(8, 7, 6, 0.6));
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+    backdrop-filter: blur(22px) saturate(170%);
+    box-shadow:
+      inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+      0 10px 30px -20px rgba(0, 0, 0, 0.9);
+  }
+
+  .field {
+    @apply mt-2 block w-full rounded-[12px] px-4 py-3.5 text-[1rem] text-spot placeholder:text-haze/60 focus:outline-none;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    box-shadow:
+      inset 0 1px 2px rgba(0, 0, 0, 0.5),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+    transition: box-shadow 0.3s ease;
+  }
+  .field:focus {
+    box-shadow:
+      inset 0 1px 2px rgba(0, 0, 0, 0.5),
+      inset 0 0 0 1px rgba(231, 194, 90, 0.75),
+      0 0 0 4px rgba(212, 175, 55, 0.14);
+  }
+  .field[aria-invalid="true"] {
+    box-shadow:
+      inset 0 1px 2px rgba(0, 0, 0, 0.5),
+      inset 0 0 0 1px rgba(240, 122, 140, 0.8);
+  }
+
+  .ripple {
+    position: absolute;
+    z-index: -1;
+    border-radius: 9999px;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 70%);
+    transform: translate(-50%, -50%) scale(0);
+    animation: ripple 0.7s var(--ease-cue) forwards;
+  }
+
+  /* metallic champagne foil for the few words that carry the brand gold */
+  .text-foil {
+    background: linear-gradient(100deg, #f8e6a8 0%, #d4af37 30%, #fff1c4 48%, #c99b2f 66%, #f3d98b 100%);
+    background-size: 220% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: foil 9s linear infinite;
+  }
+
+  /* soft champagne glow behind a section */
+  .glow {
+    position: relative;
+    isolation: isolate;
+  }
+  .glow::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    width: min(70vw, 900px);
+    aspect-ratio: 1;
+    right: -18%;
+    top: -10%;
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.11), rgba(212, 175, 55, 0) 65%);
+    animation: drift 18s ease-in-out infinite alternate;
+  }
+  .glow-left::before {
+    right: auto;
+    left: -20%;
   }
 
   .rule {
@@ -217,6 +454,45 @@
   }
   to {
     transform: translateX(-50%);
+  }
+}
+
+@keyframes glint {
+  0%,
+  78% {
+    transform: translateX(-160%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(320%) skewX(-18deg);
+  }
+}
+
+@keyframes ripple {
+  to {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes foil {
+  to {
+    background-position: -220% 0;
+  }
+}
+
+@keyframes drift {
+  to {
+    transform: translate3d(-6%, 8%, 0) scale(1.08);
+  }
+}
+
+@keyframes waPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 184, 86, 0.5);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 16px rgba(34, 184, 86, 0);
   }
 }
 

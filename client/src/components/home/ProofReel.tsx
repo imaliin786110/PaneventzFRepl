@@ -5,7 +5,7 @@ import Counter from "@/components/site/Counter";
 export default function ProofReel() {
   const names = [...PRODUCTIONS, ...PRODUCTIONS];
   return (
-    <section id="archive-proof" aria-labelledby="proof-title" className="relative border-y border-spot/10 bg-ink py-20 sm:py-28">
+    <section id="archive-proof" aria-labelledby="proof-title" className="glow relative overflow-hidden border-y border-spot/10 bg-ink py-20 sm:py-28">
       <div className="wrap">
         <p className="cue">Productions in our archive</p>
         <h2 id="proof-title" className="t-2 mt-5 max-w-4xl text-spot">
@@ -37,7 +37,7 @@ export default function ProofReel() {
             <div key={s.label}>
               <dt className="sr-only">{s.label}</dt>
               <dd>
-                <Counter value={s.value} suffix={s.suffix} className="block font-display text-[clamp(3rem,6vw,5.25rem)] font-black leading-none text-tungsten" />
+                <Counter value={s.value} suffix={s.suffix} className="text-foil block font-display text-[clamp(3rem,6vw,5.25rem)] font-black leading-none" />
                 <span className="mt-3 block text-base font-semibold text-spot">{s.label}</span>
                 <span className="mt-1 block text-sm text-haze">{s.note}</span>
               </dd>

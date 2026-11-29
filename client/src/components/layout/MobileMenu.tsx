@@ -39,7 +39,7 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
           ref={closeRef}
           onClick={onClose}
           tabIndex={t}
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-spot/20 text-spot"
+          className="glass-icon h-11 w-11"
           aria-label="Close menu"
         >
           <X className="h-5 w-5" />
@@ -82,9 +82,14 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
         <a href={`mailto:${CONTACT.email}`} tabIndex={t} className="flex items-center gap-3 text-spot">
           <Mail className="h-4 w-4 text-tungsten" aria-hidden="true" /> {CONTACT.email}
         </a>
-        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" tabIndex={t} className="btn-primary mt-2 w-full">
-          <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp {CONTACT.whatsappLabel}
-        </a>
+        <div className="mt-2 grid grid-cols-2 gap-3">
+          <a href="tel:+918082024787" tabIndex={t} className="btn-primary">
+            <Phone className="h-4 w-4" aria-hidden="true" /> Call
+          </a>
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" tabIndex={t} className="btn wa-glass">
+            <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp
+          </a>
+        </div>
         <Link href="/contact" tabIndex={t} onClick={onClose} className="btn-ghost w-full">
           Plan an event with us
         </Link>

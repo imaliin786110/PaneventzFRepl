@@ -123,7 +123,7 @@ export default function EventDetailPage() {
 
             <TabsContent value="highlights" className="mt-12">
               {event.keyHighlights?.length ? (
-                <ul className="grid gap-px overflow-hidden rounded-[4px] bg-spot/10 sm:grid-cols-2">
+                <ul className="grid gap-px overflow-hidden rounded-[18px] bg-spot/10 sm:grid-cols-2">
                   {event.keyHighlights.map((h) => (
                     <li key={h} className="bg-ink p-7 font-display text-2xl font-bold text-spot">
                       {h}
@@ -138,7 +138,7 @@ export default function EventDetailPage() {
             <TabsContent value="gallery" className="mt-12">
               <div className="columns-2 gap-3 sm:gap-4 lg:columns-3">
                 {gallery.map((g, i) => (
-                  <button key={g.url + i} onClick={() => setSelectedPhoto(i)} className="mb-3 block w-full overflow-hidden rounded-[4px] sm:mb-4" aria-label={`Open photo ${i + 1}`}>
+                  <button key={g.url + i} onClick={() => setSelectedPhoto(i)} className="mb-3 block w-full overflow-hidden rounded-[18px] sm:mb-4" aria-label={`Open photo ${i + 1}`}>
                     <Photo src={g.url} sizes="33vw" alt={g.title} className="h-auto w-full" />
                   </button>
                 ))}

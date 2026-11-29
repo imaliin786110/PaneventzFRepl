@@ -9,7 +9,7 @@ export default function ProcessSection() {
         <h2 id="process-title" className="t-1 mt-5 max-w-3xl text-spot">
           From first call to final cue.
         </h2>
-        <ol className="mt-14 grid gap-px overflow-hidden rounded-[4px] bg-spot/10 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-14 grid gap-px overflow-hidden rounded-[18px] bg-spot/10 sm:grid-cols-2 lg:grid-cols-4">
           {PROCESS.map((step, i) => (
             <li key={step.title} className="relative bg-ink p-7 sm:p-8">
               <span className="font-display text-6xl font-black leading-none text-tungsten/90">{i + 1}</span>

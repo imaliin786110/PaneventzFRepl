@@ -1,8 +1,8 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { Phone, Mail, MapPin, MessageCircle, Check } from "lucide-react";
-import { apiRequest } from "@/lib/queryClient";
 import { CONTACT, whatsappLink } from "@/lib/site";
 import { eventServices, findService } from "@/lib/archive";
+import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 
 type Fields = { name: string; phone: string; email: string; eventType: string; date: string; guests: string; message: string };
 type Errors = Partial<Record<keyof Fields, string>>;
@@ -24,7 +24,7 @@ function validate(f: Fields): Errors {
 export default function ContactSection({ heading = true }: { heading?: boolean }) {
   const [fields, setFields] = useState<Fields>(EMPTY);
   const [errors, setErrors] = useState<Errors>({});
-  const [state, setState] = useState<"idle" | "sending" | "sent" | "failed">("idle");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "handoff">("idle");
 
   useEffect(() => {
     const slug = new URLSearchParams(window.location.search).get("service") ?? undefined;
@@ -49,23 +49,40 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
     setState("sending");
     const extra = [fields.date && `Preferred date: ${fields.date}`, fields.guests && `Guests: ${fields.guests}`].filter(Boolean).join("\n");
     try {
-      await apiRequest("POST", "/api/contact", {
-        name: fields.name.trim(),
-        email: fields.email.trim(),
-        phone: fields.phone.trim(),
-        eventType: fields.eventType,
-        message: extra ? `${fields.message.trim()}\n\n${extra}` : fields.message.trim(),
+      const r = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: fields.name.trim(),
+          email: fields.email.trim(),
+          phone: fields.phone.trim(),
+          eventType: fields.eventType,
+          message: extra ? `${fields.message.trim()}\n\n${extra}` : fields.message.trim(),
+        }),
       });
-      setState("sent");
+      // the static live host answers with HTML; only a JSON reply means the enquiry was stored
+      const stored = r.ok && (r.headers.get("content-type") ?? "").includes("application/json");
+      setState(stored ? "sent" : "handoff");
     } catch {
-      setState("failed");
+      setState("handoff");
     }
   };
 
-  const waText = `Hi Pan Eventz, I'm ${fields.name || "planning an event"}. ${fields.eventType ? `Event: ${fields.eventType}. ` : ""}${fields.date ? `Date: ${fields.date}. ` : ""}${fields.message}`;
+  const waText = [
+    "Hi Pan Eventz, I'd like to plan an event.",
+    `Name: ${fields.name}`,
+    `Phone: ${fields.phone}`,
+    `Email: ${fields.email}`,
+    fields.eventType && `Event: ${fields.eventType}`,
+    fields.date && `Date: ${fields.date}`,
+    fields.guests && `Guests: ${fields.guests}`,
+    fields.message && `Details: ${fields.message}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
+  const mailto = `mailto:${CONTACT.email}?subject=${encodeURIComponent(`Event enquiry: ${fields.eventType || "new event"}`)}&body=${encodeURIComponent(waText)}`;
 
-  const input =
-    "mt-2 block w-full rounded-[3px] border bg-ink/60 px-4 py-3.5 text-[1rem] text-spot placeholder:text-haze/60 transition-colors focus:border-tungsten focus:outline-none";
+
   const label = "text-sm font-medium text-spot/90";
   const err = (k: keyof Fields) =>
     errors[k] ? (
@@ -77,11 +94,11 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
     id: `f-${k}`,
     "aria-invalid": !!errors[k],
     "aria-describedby": errors[k] ? `e-${k}` : undefined,
-    className: `${input} ${errors[k] ? "border-[#F07A8C]" : "border-spot/15"}`,
+    className: "field",
   });
 
   return (
-    <section id="enquire" aria-labelledby={heading ? "contact-title" : undefined} className="bg-stage py-24 sm:py-32">
+    <section id="enquire" aria-labelledby={heading ? "contact-title" : undefined} className="glow glow-left overflow-hidden bg-stage py-24 sm:py-32">
       <div className="wrap grid gap-14 lg:grid-cols-12">
         <div className="lg:col-span-5">
           {heading && (
@@ -96,11 +113,20 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
             Share a few details and Imran Mirza's team will call you back, usually the same working day.
           </p>
 
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a href="tel:+918082024787" className="btn-primary is-live">
+              <Phone className="h-4 w-4" aria-hidden="true" /> Call now
+            </a>
+            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
+              <WhatsAppGlyph className="h-5 w-5" /> WhatsApp {CONTACT.whatsappLabel}
+            </a>
+          </div>
+
           <ul className="mt-10 space-y-5">
             {CONTACT.phones.map((p) => (
               <li key={p.tel}>
                 <a href={`tel:${p.tel}`} className="group flex items-center gap-4">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-spot/15 text-tungsten group-hover:border-tungsten">
+                  <span className="glass-icon h-11 w-11 text-tungsten">
                     <Phone className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <span className="font-display text-2xl font-bold text-spot group-hover:text-tungsten">{p.label}</span>
@@ -109,14 +135,14 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
             ))}
             <li>
               <a href={`mailto:${CONTACT.email}`} className="group flex items-center gap-4">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-spot/15 text-tungsten group-hover:border-tungsten">
+                <span className="glass-icon h-11 w-11 text-tungsten">
                   <Mail className="h-4 w-4" aria-hidden="true" />
                 </span>
                 <span className="text-lg text-spot group-hover:text-tungsten">{CONTACT.email}</span>
               </a>
             </li>
             <li className="flex items-start gap-4">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-spot/15 text-tungsten">
+              <span className="glass-icon h-11 w-11 text-tungsten">
                 <MapPin className="h-4 w-4" aria-hidden="true" />
               </span>
               <address className="pt-2 text-[0.98rem] not-italic leading-relaxed text-haze">
@@ -126,15 +152,33 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
               </address>
             </li>
           </ul>
-          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn-ghost mt-10">
-            <MessageCircle className="h-4 w-4" aria-hidden="true" /> Prefer WhatsApp? {CONTACT.whatsappLabel}
-          </a>
         </div>
 
         <div className="lg:col-span-7">
-          {state === "sent" ? (
-            <div role="status" className="rounded-[4px] border border-tungsten/40 bg-ink/60 p-8 sm:p-12">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-tungsten text-ink">
+          {state === "handoff" ? (
+            <div role="status" className="glass-panel rounded-[22px] p-8 sm:p-12">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#1FAF52] text-white">
+                <MessageCircle className="h-6 w-6" aria-hidden="true" />
+              </span>
+              <h3 className="mt-6 font-display text-4xl font-bold text-spot">One tap to send.</h3>
+              <p className="mt-3 text-spot/75">
+                Your details are ready. Send them on WhatsApp to {CONTACT.whatsappLabel} and the team will reply there, or email them if you prefer.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href={whatsappLink(waText)} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                  <MessageCircle className="h-4 w-4" aria-hidden="true" /> Send on WhatsApp
+                </a>
+                <a href={mailto} className="btn-ghost">
+                  <Mail className="h-4 w-4" aria-hidden="true" /> Send by email
+                </a>
+                <button onClick={() => setState("idle")} className="btn-ghost">
+                  Edit details
+                </button>
+              </div>
+            </div>
+          ) : state === "sent" ? (
+            <div role="status" className="glass-panel rounded-[22px] p-8 sm:p-12">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-b from-[#F8E6A8] to-[#C99B2F] text-ink">
                 <Check className="h-6 w-6" aria-hidden="true" />
               </span>
               <h3 className="mt-6 font-display text-4xl font-bold text-spot">Enquiry sent.</h3>
@@ -157,7 +201,7 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
               </div>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} noValidate className="rounded-[4px] border border-spot/10 bg-ink/40 p-6 sm:p-10">
+            <form onSubmit={handleSubmit} noValidate className="glass-panel rounded-[22px] p-6 sm:p-10">
               <div className="grid gap-6 sm:grid-cols-2">
                 <div>
                   <label htmlFor="f-name" className={label}>
@@ -221,15 +265,9 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
                 </div>
               </div>
 
-              {state === "failed" && (
-                <p role="alert" className="mt-6 rounded-[3px] border border-[#F07A8C]/40 p-4 text-sm text-spot">
-                  The enquiry didn't go through. Check your connection and send it again, or call {CONTACT.phones[0].label}.
-                </p>
-              )}
-
               <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-sm text-haze">We only use these details to reply to you.</p>
-                <button type="submit" disabled={state === "sending"} className="btn-primary min-w-[200px] disabled:opacity-60">
+                <button type="submit" disabled={state === "sending"} className="btn-primary is-live min-w-[200px] disabled:opacity-60">
                   {state === "sending" ? "Sending…" : "Send enquiry"}
                 </button>
               </div>

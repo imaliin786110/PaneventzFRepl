@@ -22,7 +22,7 @@ export default function CelebritySection() {
   if (!lead) return null;
 
   return (
-    <section aria-labelledby="celeb-title" className="relative bg-stage py-24 sm:py-32">
+    <section aria-labelledby="celeb-title" className="glow glow-left relative overflow-hidden bg-stage py-24 sm:py-32">
       <div className="wrap">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
@@ -39,16 +39,16 @@ export default function CelebritySection() {
         <div className="mt-14 grid gap-3 sm:gap-4 lg:grid-cols-12">
           <button
             onClick={() => setSelectedImage(0)}
-            className="group relative overflow-hidden rounded-[4px] text-left lg:col-span-5 lg:row-span-2"
+            className="group relative overflow-hidden rounded-[18px] text-left lg:col-span-5 lg:row-span-2"
             aria-label={`Open photo: ${photoTitle(lead)}`}
           >
-            <Curtain className="h-full">
+            <Curtain className="lg:h-full">
               <Photo
                 src={lead.url}
                 ratio={lead.orientation === "portrait" ? 3 / 4 : 4 / 3}
                 sizes="(min-width:1024px) 40vw, 100vw"
                 alt={`${photoTitle(lead)}: ${photoCaption(lead)}`}
-                className="h-full w-full object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.04]"
+                className="h-auto w-full transition-transform duration-[1.4s] ease-out group-hover:scale-[1.04] lg:h-full lg:object-cover"
               />
             </Curtain>
             <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 to-transparent p-5 pt-20">
@@ -57,21 +57,21 @@ export default function CelebritySection() {
             </span>
           </button>
 
-          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-7 lg:grid-cols-3">
+          <div className="columns-2 gap-3 sm:gap-4 lg:col-span-7 lg:grid lg:grid-cols-3">
             {grid.map((p, i) => (
               <button
                 key={p.id}
                 onClick={() => setSelectedImage(i + 1)}
-                className="group relative aspect-[4/5] overflow-hidden rounded-[4px]"
+                className="group relative mb-3 block w-full overflow-hidden rounded-[18px] break-inside-avoid sm:mb-4 lg:mb-0 lg:aspect-[4/5]"
                 aria-label={`Open photo: ${photoTitle(p)}`}
               >
-                <Curtain className="h-full" delay={i * 70}>
+                <Curtain className="lg:h-full" delay={i * 70}>
                   <Photo
                     src={p.url}
                     ratio={4 / 5}
                     sizes="(min-width:1024px) 20vw, 50vw"
                     alt={`${photoTitle(p)}: ${photoCaption(p)}`}
-                    className="h-full w-full object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-[1.06]"
+                    className="h-auto w-full transition-transform duration-[1.4s] ease-out group-hover:scale-[1.06] lg:h-full lg:object-cover"
                   />
                 </Curtain>
               </button>

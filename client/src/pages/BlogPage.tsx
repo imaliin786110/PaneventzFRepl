@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "wouter";
-import { useQuery } from "@tanstack/react-query";
+import { useApiOrBundled, bundledBlog } from "@/lib/content";
 import { Search } from "lucide-react";
 import PageLayout from "@/components/layout/PageLayout";
 import SEO from "@/components/seo/SEO";
@@ -11,7 +11,7 @@ import { postCover, readingTime, type BlogPost } from "@/lib/blog";
 import { whatsappLink } from "@/lib/site";
 
 export default function BlogPage() {
-  const { data = [], isLoading, isError } = useQuery<BlogPost[]>({ queryKey: ["/api/blog"] });
+  const { data = [], isLoading, isError } = useApiOrBundled<BlogPost[]>("/api/blog", bundledBlog as BlogPost[]);
   const [searchTerm, setSearchTerm] = useState("");
   const [filterCategory, setFilterCategory] = useState("All");
 
@@ -48,9 +48,7 @@ export default function BlogPage() {
                   key={c}
                   onClick={() => setFilterCategory(c)}
                   aria-pressed={c === filterCategory}
-                  className={`shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
-                    c === filterCategory ? "border-tungsten bg-tungsten text-ink" : "border-spot/20 text-spot/80 hover:border-spot/50"
-                  }`}
+                  className={`chip ${c === filterCategory ? "chip-on" : ""}`}
                 >
                   {c}
                 </button>
@@ -88,7 +86,7 @@ export default function BlogPage() {
 
           {lead && (
             <Link href={`/blog/${lead.slug}`} className="group mt-12 grid items-center gap-8 lg:grid-cols-12">
-              <div className="overflow-hidden rounded-[4px] lg:col-span-7">
+              <div className="overflow-hidden rounded-[18px] lg:col-span-7">
                 <Photo src={postCover(lead).url} ratio={16 / 10} sizes="(min-width:1024px) 58vw, 100vw" alt="" className="w-full object-cover transition-transform duration-[1.4s] group-hover:scale-[1.03]" />
               </div>
               <div className="lg:col-span-5">
@@ -107,7 +105,7 @@ export default function BlogPage() {
               {rest.map((p) => (
                 <li key={p.id}>
                   <Link href={`/blog/${p.slug}`} className="group block">
-                    <div className="overflow-hidden rounded-[4px]">
+                    <div className="overflow-hidden rounded-[18px]">
                       <Photo src={postCover(p).url} ratio={16 / 10} sizes="(min-width:1024px) 30vw, 50vw" alt="" className="w-full object-cover transition-transform duration-[1.4s] group-hover:scale-[1.04]" />
                     </div>
                     <p className="mt-5 text-sm text-haze">
@@ -121,7 +119,7 @@ export default function BlogPage() {
             </ul>
           )}
 
-          <div className="mt-24 flex flex-col gap-6 rounded-[4px] border border-spot/10 bg-stage p-8 sm:p-12 lg:flex-row lg:items-center lg:justify-between">
+          <div className="mt-24 flex flex-col gap-6 glass-panel rounded-[22px] p-8 sm:p-12 lg:flex-row lg:items-center lg:justify-between">
             <div>
               <h2 className="t-3 text-spot">Planning something and stuck on a detail?</h2>
               <p className="mt-2 text-haze">Ask the team directly. We answer on WhatsApp.</p>

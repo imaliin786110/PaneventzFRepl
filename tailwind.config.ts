@@ -16,7 +16,7 @@ export default {
       },
       colors: {
         ink: "#050505",
-        stage: "#101014",
+        stage: "#0D0B09",
         tungsten: { DEFAULT: "#D4AF37", soft: "#E7CB73", deep: "#9C7C1E" },
         spot: "#F2E8D5",
         haze: "#9A958A",

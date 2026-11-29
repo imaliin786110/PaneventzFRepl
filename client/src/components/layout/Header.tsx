@@ -39,7 +39,7 @@ export default function Header() {
       </a>
       <header
         className={`fixed top-0 inset-x-0 z-50 transition-[background-color,border-color] duration-500 ${
-          scrolled ? "border-b border-spot/10 bg-ink/75 backdrop-blur-xl" : "border-b border-transparent bg-gradient-to-b from-ink/70 to-transparent backdrop-blur-0"
+          scrolled ? "glass-bar backdrop-blur-xl" : "bg-gradient-to-b from-ink/80 to-transparent"
         }`}
       >
         <div className="wrap flex h-[72px] items-center justify-between gap-6">
@@ -48,18 +48,19 @@ export default function Header() {
           </Link>
 
           <nav aria-label="Main" className="hidden lg:block">
-            <ul className="flex items-center gap-1">
+            <ul className="glass-panel flex items-center gap-0.5 rounded-full p-1.5">
               {NAV.filter((n) => n.href !== "/").map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
-                    className={`relative px-4 py-2 text-[0.95rem] font-medium transition-colors ${
-                      isActive(item.href) ? "text-tungsten" : "text-spot/80 hover:text-spot"
-                    }`}
+                    className={
+                      isActive(item.href)
+                        ? "chip chip-on px-4 py-2 text-[0.92rem]"
+                        : "inline-flex rounded-full px-4 py-2 text-[0.92rem] font-medium text-spot/80 transition-colors hover:bg-white/[0.07] hover:text-spot"
+                    }
                   >
                     {item.label}
-                    {isActive(item.href) && <span className="absolute inset-x-4 -bottom-0.5 h-px bg-tungsten" />}
                   </Link>
                 </li>
               ))}
@@ -67,16 +68,16 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <a href={`tel:${CONTACT.phones[0].tel}`} className="hidden items-center gap-2 text-sm font-medium text-spot/80 hover:text-tungsten xl:flex">
-              <Phone className="h-4 w-4" aria-hidden="true" />
+            <a href={`tel:${CONTACT.phones[0].tel}`} className="btn-ghost hidden min-h-[44px] px-4 text-sm xl:inline-flex">
+              <Phone className="h-4 w-4 text-tungsten" aria-hidden="true" />
               {CONTACT.phones[0].label}
             </a>
-            <Link href="/contact" className="btn-primary hidden min-h-[42px] px-5 text-sm sm:inline-flex">
+            <Link href="/contact" className="btn-primary is-live hidden min-h-[44px] px-5 text-sm sm:inline-flex">
               Plan an event
             </Link>
             <button
               onClick={() => setOpen(true)}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-spot/20 text-spot hover:border-tungsten hover:text-tungsten lg:hidden"
+              className="glass-icon h-11 w-11 lg:hidden"
               aria-label="Open menu"
               aria-expanded={open}
               aria-controls="mobile-menu"

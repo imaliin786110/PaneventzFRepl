@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Link, useParams } from "wouter";
-import { useQuery } from "@tanstack/react-query";
+import { useApiOrBundled, bundledBlog } from "@/lib/content";
 import { Link2, Check } from "lucide-react";
 import PageLayout from "@/components/layout/PageLayout";
 import SEO from "@/components/seo/SEO";
@@ -35,7 +35,7 @@ function formatContent(text: string): ReactNode[] {
 
 export default function BlogDetailPage() {
   const { slug } = useParams<{ slug: string }>();
-  const { data = [], isLoading } = useQuery<BlogPost[]>({ queryKey: ["/api/blog"] });
+  const { data = [], isLoading } = useApiOrBundled<BlogPost[]>("/api/blog", bundledBlog as BlogPost[]);
   const [copied, setCopied] = useState(false);
   const post = data.find((p) => p.slug === slug);
   const more = data.filter((p) => p.slug !== slug).slice(0, 2);
@@ -121,7 +121,7 @@ export default function BlogDetailPage() {
         </header>
 
         <div className="wrap mt-12">
-          <div className="overflow-hidden rounded-[4px]">
+          <div className="overflow-hidden rounded-[18px]">
             <Photo src={cover.url} ratio={21 / 9} priority sizes="100vw" alt="" className="w-full object-cover" />
           </div>
         </div>
@@ -149,7 +149,7 @@ export default function BlogDetailPage() {
               {more.map((p) => (
                 <li key={p.id}>
                   <Link href={`/blog/${p.slug}`} className="group block">
-                    <Photo src={postCover(p).url} ratio={16 / 10} sizes="30vw" alt="" className="w-full rounded-[4px] object-cover" />
+                    <Photo src={postCover(p).url} ratio={16 / 10} sizes="30vw" alt="" className="w-full rounded-[18px] object-cover" />
                     <h3 className="mt-4 font-display text-2xl font-bold text-spot group-hover:text-tungsten">{p.title}</h3>
                   </Link>
                 </li>

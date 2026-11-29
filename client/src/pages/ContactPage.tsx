@@ -25,7 +25,7 @@ export default function ContactPage() {
       </div>
       <section className="bg-ink py-16" aria-label="Office location">
         <div className="wrap">
-          <div className="overflow-hidden rounded-[4px] border border-spot/10">
+          <div className="overflow-hidden rounded-[18px] border border-spot/10">
             <iframe
               title="Pan Eventz office on Google Maps"
               src={`https://www.google.com/maps?q=${encodeURIComponent(`${CONTACT.address.line1}, ${CONTACT.address.line2}`)}&output=embed`}

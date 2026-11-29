@@ -13,7 +13,7 @@ import Curtain from "@/components/site/Curtain";
 export default function FeaturedTechnologies() {
   const photo = landscape(byCategory("Live production"))[2] ?? byCategory("Live production")[0];
   return (
-    <section aria-labelledby="tech-title" className="relative overflow-hidden bg-stage py-24 sm:py-32">
+    <section aria-labelledby="tech-title" className="glow relative overflow-hidden bg-stage py-24 sm:py-32">
       <div className="wrap">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -24,7 +24,7 @@ export default function FeaturedTechnologies() {
             <p className="t-lede mt-6 text-spot/70">
               Sound, light, screens and structures come from one production desk, so the cues line up and nobody passes the blame.
             </p>
-            <Curtain className="mt-10 hidden overflow-hidden rounded-[4px] lg:block">
+            <Curtain className="mt-10 hidden overflow-hidden rounded-[18px] lg:block">
               {photo && <Photo src={photo.url} ratio={4 / 3} sizes="40vw" alt="Pan Eventz live production on stage" className="w-full object-cover" />}
             </Curtain>
           </div>
@@ -38,7 +38,7 @@ export default function FeaturedTechnologies() {
                 </li>
               ))}
             </ul>
-            <div className="mt-10 flex flex-col gap-4 rounded-[4px] border border-tungsten/30 bg-ink/60 p-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-10 flex flex-col gap-4 glass-panel rounded-[22px] p-6 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-spot">
                 Need a technical rider or a venue recce?
                 <span className="block text-sm text-haze">Send us the venue and date on WhatsApp.</span>
@@ -47,7 +47,7 @@ export default function FeaturedTechnologies() {
                 href={RIDER_WHATSAPP}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary shrink-0"
+                className="btn wa-glass shrink-0"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" /> Ask on WhatsApp
               </a>

@@ -96,7 +96,7 @@ export default function Lightbox({ items, index, onChange }: Props) {
         <button
           ref={closeRef}
           onClick={() => onChange(null)}
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-spot/20 text-spot hover:border-tungsten hover:text-tungsten"
+          className="glass-icon h-11 w-11"
           aria-label="Close photo viewer"
         >
           <X className="h-5 w-5" />
@@ -114,14 +114,14 @@ export default function Lightbox({ items, index, onChange }: Props) {
         />
         <button
           onClick={() => go(-1)}
-          className="absolute left-2 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-ink/60 text-spot hover:text-tungsten sm:left-5"
+          className="glass-icon absolute left-2 top-[calc(50%-24px)] h-12 w-12 sm:left-5"
           aria-label="Previous photo"
         >
           <ChevronLeft className="h-6 w-6" />
         </button>
         <button
           onClick={() => go(1)}
-          className="absolute right-2 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-ink/60 text-spot hover:text-tungsten sm:right-5"
+          className="glass-icon absolute right-2 top-[calc(50%-24px)] h-12 w-12 sm:right-5"
           aria-label="Next photo"
         >
           <ChevronRight className="h-6 w-6" />

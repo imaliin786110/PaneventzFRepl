@@ -72,17 +72,17 @@ export default function MediaPage() {
       />
 
       <section className="bg-ink pb-24 sm:pb-32" aria-label="Photo archive">
-        <div className="sticky top-[72px] z-30 border-b border-spot/10 bg-ink/85 backdrop-blur-xl">
+        <div className="glass-bar sticky top-[72px] z-30">
           <div className="wrap flex flex-col gap-3 py-4 lg:flex-row lg:items-center lg:justify-between">
             {folders.length > 0 && (
-              <div role="tablist" aria-label="Archive view" className="flex gap-1 rounded-full border border-spot/15 p-1 text-sm">
+              <div role="tablist" aria-label="Archive view" className="glass-panel flex gap-1 self-start rounded-full p-1 text-sm">
                 {(["moments", "productions"] as const).map((v) => (
                   <button
                     key={v}
                     role="tab"
                     aria-selected={view === v}
                     onClick={() => setView(v)}
-                    className={`rounded-full px-4 py-1.5 font-medium transition-colors ${view === v ? "bg-spot text-ink" : "text-spot/75 hover:text-spot"}`}
+                    className={view === v ? "chip chip-on py-1.5" : "inline-flex rounded-full px-4 py-1.5 font-medium text-spot/75 hover:text-spot"}
                   >
                     {v === "moments" ? "By moment" : "By production"}
                   </button>
@@ -96,9 +96,7 @@ export default function MediaPage() {
                     key={c}
                     onClick={() => setCategory(c)}
                     aria-pressed={c === category}
-                    className={`shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
-                      c === category ? "border-tungsten bg-tungsten text-ink" : "border-spot/20 text-spot/80 hover:border-spot/50"
-                    }`}
+                    className={`chip ${c === category ? "chip-on" : ""}`}
                   >
                     {c} <span className={c === category ? "text-ink/80" : "text-haze"}>{counts[c] ?? 0}</span>
                   </button>
@@ -115,7 +113,7 @@ export default function MediaPage() {
                 <button
                   key={p.id}
                   onClick={() => openMoment(i)}
-                  className="group relative mb-3 block w-full overflow-hidden rounded-[4px] bg-stage sm:mb-4"
+                  className="group relative mb-3 block w-full overflow-hidden rounded-[14px] bg-stage break-inside-avoid sm:mb-4"
                   aria-label={`Open photo ${i + 1} of ${filtered.length}: ${photoTitle(p)}`}
                 >
                   <Photo
@@ -159,10 +157,10 @@ export default function MediaPage() {
                     <button
                       key={img.url}
                       onClick={() => openFolder(f, i)}
-                      className="group aspect-[4/3] overflow-hidden rounded-[4px] bg-stage"
+                      className="group overflow-hidden rounded-[14px] bg-stage md:aspect-[4/3]"
                       aria-label={`Open photo ${i + 1} from ${f.name}`}
                     >
-                      <Photo src={img.url} ratio={4 / 3} widths={[400, 700]} sizes="25vw" alt={`${f.name}, photo ${i + 1}`} className="h-full w-full object-cover transition-transform duration-[1.4s] group-hover:scale-[1.05]" />
+                      <Photo src={img.url} ratio={4 / 3} widths={[400, 700]} sizes="25vw" alt={`${f.name}, photo ${i + 1}`} className="h-auto w-full transition-transform duration-[1.4s] group-hover:scale-[1.05] md:h-full md:object-cover" />
                     </button>
                   ))}
                 </div>

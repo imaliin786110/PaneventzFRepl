@@ -10,6 +10,7 @@ import FeaturedTechnologies from "@/components/home/FeaturedTechnologies";
 import ProcessSection from "@/components/home/ProcessSection";
 import { eventServices, findService, photosForService, serviceCover, photoTitle, photoCaption, type Service } from "@/lib/archive";
 import { whatsappLink } from "@/lib/site";
+import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 
 function ServiceIndex() {
   return (
@@ -33,7 +34,7 @@ function ServiceIndex() {
             {eventServices.map((s, i) => (
               <li key={s.slug}>
                 <Link href={`/services/${s.slug}`} className="group grid items-center gap-6 py-10 sm:py-14 md:grid-cols-12">
-                  <div className={`overflow-hidden rounded-[4px] md:col-span-5 ${i % 2 ? "md:order-2" : ""}`}>
+                  <div className={`overflow-hidden rounded-[18px] md:col-span-5 ${i % 2 ? "md:order-2" : ""}`}>
                     <Curtain>
                       <Photo
                         src={serviceCover(s.slug).url}
@@ -84,8 +85,8 @@ function ServiceDetail({ service }: { service: Service }) {
           <Link href={`/contact?service=${service.slug}`} className="btn-primary">
             Enquire about {service.title.toLowerCase()}
           </Link>
-          <a href={whatsappLink(`Hi Pan Eventz, I'd like to discuss ${service.title.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" className="btn-ghost">
-            WhatsApp us
+          <a href={whatsappLink(`Hi Pan Eventz, I'd like to discuss ${service.title.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
+            <WhatsAppGlyph className="h-5 w-5" /> WhatsApp us
           </a>
         </div>
       </PageHero>
@@ -98,7 +99,7 @@ function ServiceDetail({ service }: { service: Service }) {
               The scope
             </h2>
           </div>
-          <ul className="grid gap-px overflow-hidden rounded-[4px] bg-spot/10 sm:grid-cols-3 lg:col-span-8">
+          <ul className="grid gap-px overflow-hidden rounded-[18px] bg-spot/10 sm:grid-cols-3 lg:col-span-8">
             {service.details.split("/").map((d) => (
               <li key={d} className="bg-ink p-7">
                 <span className="block h-2 w-2 rotate-45 bg-tungsten" aria-hidden="true" />
@@ -121,7 +122,7 @@ function ServiceDetail({ service }: { service: Service }) {
                 <button
                   key={p.id}
                   onClick={() => setOpen(i)}
-                  className="group mb-3 block w-full overflow-hidden rounded-[4px] sm:mb-4"
+                  className="group mb-3 block w-full overflow-hidden rounded-[18px] sm:mb-4"
                   aria-label={`Open photo ${i + 1}: ${photoTitle(p)}`}
                 >
                   <Photo
@@ -153,7 +154,7 @@ function ServiceDetail({ service }: { service: Service }) {
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {others.map((s) => (
               <li key={s.slug}>
-                <Link href={`/services/${s.slug}`} className="group block overflow-hidden rounded-[4px] border border-spot/10">
+                <Link href={`/services/${s.slug}`} className="group block overflow-hidden rounded-[18px] border border-spot/10">
                   <Photo src={serviceCover(s.slug).url} ratio={16 / 10} sizes="25vw" alt="" className="w-full object-cover opacity-80 transition-opacity group-hover:opacity-100" />
                   <span className="block p-5 font-display text-2xl font-bold text-spot group-hover:text-tungsten">{s.title}</span>
                 </Link>
