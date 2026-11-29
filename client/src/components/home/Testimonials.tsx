@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useApiOrBundled, bundledTestimonials } from "@/lib/content";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
+import StageLights from "@/components/site/StageLights";
 
 type Testimonial = {
   id: string | number;
@@ -39,7 +40,8 @@ export default function Testimonials() {
   const rating = Math.max(0, Math.min(5, Number(t.rating ?? 5)));
 
   return (
-    <section aria-labelledby="words-title" className="bg-ink py-24 sm:py-32">
+    <section aria-labelledby="words-title" className="relative isolate overflow-hidden bg-ink py-24 sm:py-32">
+      <StageLights rig="moving-heads" gels={["violet", "magenta", "violet"]} intensity={0.55} />
       <div className="wrap">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">

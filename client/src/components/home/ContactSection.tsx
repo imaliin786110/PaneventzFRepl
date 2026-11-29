@@ -3,6 +3,7 @@ import { Phone, Mail, MessageCircle, Check } from "lucide-react";
 import { CONTACT, whatsappLink } from "@/lib/site";
 import { eventServices, findService } from "@/lib/archive";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
+import StageLights from "@/components/site/StageLights";
 
 type Fields = { name: string; phone: string; email: string; eventType: string; date: string; guests: string; message: string };
 type Errors = Partial<Record<keyof Fields, string>>;
@@ -98,7 +99,8 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
   });
 
   return (
-    <section id="enquire" aria-labelledby={heading ? "contact-title" : undefined} className="glow glow-left overflow-hidden bg-stage py-24 sm:py-32">
+    <section id="enquire" aria-labelledby={heading ? "contact-title" : undefined} className="glow glow-left relative overflow-hidden bg-stage py-24 sm:py-32">
+      <StageLights rig="wash" gels={["magenta", "amber", "violet"]} intensity={0.6} />
       <div className="wrap grid gap-14 lg:grid-cols-12">
         <div className="lg:col-span-5">
           {heading && (

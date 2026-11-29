@@ -5,6 +5,7 @@ const RIDER_WHATSAPP = "https://wa.me/919821337523?text=" + encodeURIComponent("
 import { landscape, byCategory } from "@/lib/archive";
 import Photo from "@/components/site/Photo";
 import Curtain from "@/components/site/Curtain";
+import StageLights from "@/components/site/StageLights";
 
 /**
  * Event Productions capabilities, laid out like a technical rider:
@@ -14,6 +15,7 @@ export default function FeaturedTechnologies() {
   const photo = landscape(byCategory("Live production"))[2] ?? byCategory("Live production")[0];
   return (
     <section aria-labelledby="tech-title" className="glow relative overflow-hidden bg-stage py-24 sm:py-32">
+      <StageLights rig="sharpy" gels={["cyan", "violet", "white", "cyan", "magenta", "violet"]} intensity={0.75} />
       <div className="wrap">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">

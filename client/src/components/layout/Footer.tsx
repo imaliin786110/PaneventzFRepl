@@ -3,12 +3,14 @@ import { MessageCircle, Phone } from "lucide-react";
 import { WhatsAppGlyph } from "./FloatingWhatsApp";
 import { CONTACT, NAV, whatsappLink } from "@/lib/site";
 import { eventServices } from "@/lib/archive";
+import StageLights from "@/components/site/StageLights";
 
 /** Contact roster: +91 98213 37523 (default call and WhatsApp) and +91 80820 24787. */
 export default function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="relative overflow-hidden border-t border-spot/10 bg-ink">
+    <footer className="relative isolate overflow-hidden border-t border-spot/10 bg-ink">
+      <StageLights rig="finale" intensity={0.7} />
       <div className="wrap pb-10 pt-20 sm:pt-28">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">

@@ -1,11 +1,13 @@
 import { PRODUCTIONS, STATS } from "@/lib/site";
 import Counter from "@/components/site/Counter";
+import StageLights from "@/components/site/StageLights";
 
 /** Production names from the archive scroll past like a theatre marquee, then the numbers land. */
 export default function ProofReel() {
   const names = [...PRODUCTIONS, ...PRODUCTIONS];
   return (
     <section id="archive-proof" aria-labelledby="proof-title" className="glow relative overflow-hidden border-y border-spot/10 bg-ink py-20 sm:py-28">
+      <StageLights rig="sharpy" intensity={0.85} />
       <div className="wrap">
         <p className="cue">Productions in our archive</p>
         <h2 id="proof-title" className="t-2 mt-5 max-w-4xl text-spot">

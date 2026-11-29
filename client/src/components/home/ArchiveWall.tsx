@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { CATEGORIES, eventPhotos, landscape, photoCaption, photoTitle } from "@/lib/archive";
 import Photo from "@/components/site/Photo";
 import Lightbox from "@/components/site/Lightbox";
+import StageLights from "@/components/site/StageLights";
 
 // phones: one wide frame then a 2-column sheet; tablet and up: a bento layout
 const LAYOUT = [
@@ -30,7 +31,8 @@ export default function ArchiveWall() {
   const total = eventPhotos.filter((p) => p.category === category).length;
 
   return (
-    <section aria-labelledby="archive-title" className="bg-ink py-24 sm:py-32">
+    <section aria-labelledby="archive-title" className="relative isolate overflow-hidden bg-ink py-24 sm:py-32">
+      <StageLights rig="wash" gels={["violet", "cyan", "magenta", "amber"]} intensity={0.8} />
       <div className="wrap">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>

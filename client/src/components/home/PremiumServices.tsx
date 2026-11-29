@@ -2,6 +2,7 @@ import { useRef, useState, type PointerEvent } from "react";
 import { Link } from "wouter";
 import { eventServices, serviceCover } from "@/lib/archive";
 import Photo from "@/components/site/Photo";
+import StageLights from "@/components/site/StageLights";
 
 /**
  * Services as a stage with five cues. activeCategory selects the service;
@@ -24,7 +25,8 @@ export default function PremiumServices() {
   };
 
   return (
-    <section aria-labelledby="services-title" className="bg-ink py-24 sm:py-32">
+    <section aria-labelledby="services-title" className="relative isolate overflow-hidden bg-ink py-24 sm:py-32">
+      <StageLights rig="followspot" gels={["white"]} />
       <div className="wrap">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">

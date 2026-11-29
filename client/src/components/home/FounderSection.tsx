@@ -3,13 +3,15 @@ import { FOUNDER } from "@/lib/site";
 import { eventPhotos, featuredEventPhotos } from "@/lib/archive";
 import Photo from "@/components/site/Photo";
 import Curtain from "@/components/site/Curtain";
+import StageLights from "@/components/site/StageLights";
 
 /** Founder story: Imran Mirza, with the archive photo of him among guests. */
 export default function FounderSection() {
   // owner's pick for this section (archive photo 15_dsakdb, a Reliance event)
   const portrait = eventPhotos.find((p) => p.publicId === "15_dsakdb") ?? featuredEventPhotos[0];
   return (
-    <section aria-labelledby="founder-title" className="glow overflow-hidden bg-stage py-24 sm:py-32">
+    <section aria-labelledby="founder-title" className="glow relative overflow-hidden bg-stage py-24 sm:py-32">
+      <StageLights rig="followspot" gels={["gold"]} />
       <div className="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-6" data-parallax="0.06">
           <Curtain className="overflow-hidden rounded-[18px]">

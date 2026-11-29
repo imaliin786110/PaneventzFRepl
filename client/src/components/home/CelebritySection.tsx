@@ -4,6 +4,7 @@ import { byCategory, photoCaption, photoTitle } from "@/lib/archive";
 import Photo from "@/components/site/Photo";
 import Curtain from "@/components/site/Curtain";
 import Lightbox from "@/components/site/Lightbox";
+import StageLights from "@/components/site/StageLights";
 
 /** Celebrity Gala & red carpet moments: Imran Mirza with guests from cinema and entertainment. */
 const celebrityImages = (() => {
@@ -23,6 +24,7 @@ export default function CelebritySection() {
 
   return (
     <section aria-labelledby="celeb-title" className="glow glow-left relative overflow-hidden bg-stage py-24 sm:py-32">
+      <StageLights rig="moving-heads" gels={["amber", "white", "magenta", "amber"]} intensity={0.9} />
       <div className="wrap">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-2xl">

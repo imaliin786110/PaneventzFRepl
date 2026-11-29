@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { PROCESS } from "@/lib/site";
+import StageLights from "@/components/site/StageLights";
 
 /**
  * The four steps from first call to show day, played like a cue sequence:
@@ -47,6 +48,7 @@ export default function ProcessSection() {
 
   return (
     <section ref={ref} aria-labelledby="process-title" className="glow glow-left relative overflow-hidden bg-ink py-24 sm:py-32">
+      <StageLights rig="moving-heads" from="bottom" gels={["amber", "violet", "amber"]} intensity={0.55} />
       <div className="wrap">
         <p className="cue">How a production runs</p>
         <h2 id="process-title" className="t-1 mt-5 max-w-3xl text-spot">
