@@ -45,7 +45,6 @@ export default function Testimonials() {
       <div className="wrap">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="cue">In their words</p>
             <h2 id="words-title" className="t-2 mt-5 text-spot">
               What clients say after the lights come up.
             </h2>

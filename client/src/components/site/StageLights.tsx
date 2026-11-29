@@ -124,13 +124,25 @@ export default function StageLights({ rig, gels, from = "top", intensity = 1, cl
   }
 
   const isFinale = rig === "finale";
+  const small = typeof window !== "undefined" && window.matchMedia("(max-width: 640px)").matches;
+  const list = small ? colours.slice(0, isFinale ? 4 : 4) : colours;
+  const n = list.length;
+  const isSharpy = rig === "sharpy" || isFinale;
+  // a programmed look, as a lighting desk would run it: every fixture moves on
+  // the same timeline through fan, parallel, cross and parallel positions, with a
+  // small per-fixture offset so the group ripples like a chase.
+  const spread = isSharpy ? 34 : 24;
   return (
     <div ref={ref} aria-hidden="true" className={`stage-lights rig-${rig} from-${from} ${state} ${className}`} style={style}>
-      {colours.map((g, i) => {
-        const n = colours.length;
-        // fixtures spread across the truss; finale splits them between both corners
-        const x = isFinale ? (i % 2 === 0 ? 4 + (i / n) * 30 : 96 - (i / n) * 30) : 6 + (i / Math.max(1, n - 1)) * 88;
-        const dur = rig === "sharpy" ? 5.5 + ((i * 1.7) % 3.5) : 11 + ((i * 2.3) % 6);
+      {from === "top" && <span className="truss" />}
+      {list.map((g, i) => {
+        const tpos = n > 1 ? i / (n - 1) : 0.5;
+        const x = isFinale ? (i % 2 === 0 ? 3 + (i / n) * 28 : 97 - (i / n) * 28) : 7 + tpos * 86;
+        const side = isFinale ? (i % 2 === 0 ? 1 : -1) : 1;
+        const fan = isFinale ? side * (spread - (i / n) * 18) : spread - tpos * spread * 2;
+        const cross = isFinale ? -side * (spread * 0.55) : -fan * 0.85;
+        const par = isFinale ? side * 12 : 16 + (tpos - 0.5) * 6;
+        const par2 = isFinale ? -side * 8 : -16 + (tpos - 0.5) * 6;
         return (
           <span
             key={i}
@@ -139,15 +151,21 @@ export default function StageLights({ rig, gels, from = "top", intensity = 1, cl
               {
                 left: `${x}%`,
                 "--rgb": GELS[g],
-                "--dur": `${dur}s`,
-                "--delay": `${-i * 1.3}s`,
-                "--swing": `${rig === "sharpy" ? 34 : 22}deg`,
-                "--tilt": isFinale ? `${i % 2 === 0 ? 18 : -18}deg` : "0deg",
+                "--fan": `${fan.toFixed(1)}deg`,
+                "--cross": `${cross.toFixed(1)}deg`,
+                "--par": `${par.toFixed(1)}deg`,
+                "--par2": `${par2.toFixed(1)}deg`,
+                "--offset": `${(-i * (isSharpy ? 0.18 : 0.32)).toFixed(2)}s`,
                 "--on-delay": `${i * 110}ms`,
               } as CSSProperties
             }
           >
-            <span className="beam" />
+            <span className="yoke">
+              <span className="beam">
+                <span className="core" />
+              </span>
+              <span className="head" />
+            </span>
             <span className="lens" />
           </span>
         );

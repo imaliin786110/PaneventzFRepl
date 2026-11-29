@@ -19,7 +19,6 @@ export default function FeaturedTechnologies() {
       <div className="wrap">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="cue">Event Productions in-house</p>
             <h2 id="tech-title" className="t-1 mt-5 text-spot">
               Everything the show runs on.
             </h2>

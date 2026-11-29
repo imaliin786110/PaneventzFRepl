@@ -105,7 +105,6 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
         <div className="lg:col-span-5">
           {heading && (
             <>
-              <p className="cue">Start a production</p>
               <h2 id="contact-title" className="t-1 mt-5 text-spot">
                 Tell us the date. We'll handle the rest.
               </h2>
@@ -115,7 +114,7 @@ export default function ContactSection({ heading = true }: { heading?: boolean }
             Share a few details and Imran Mirza's team will call you back, usually the same working day.
           </p>
 
-          <div className="mt-9 flex flex-wrap gap-3">
+          <div className="mt-9 flex flex-wrap gap-3" data-spot-cta>
             <a href="tel:+919821337523" className="btn-primary is-live">
               <Phone className="h-4 w-4" aria-hidden="true" /> Call now
             </a>

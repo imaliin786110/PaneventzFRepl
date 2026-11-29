@@ -42,10 +42,10 @@ export default function AboutPage() {
             </Curtain>
           </div>
           <div className="lg:col-span-7 lg:pt-6">
-            <p className="cue">Founder and Managing Director</p>
-            <h2 id="founder-title" className="t-1 mt-5 text-spot">
+            <h2 id="founder-title" className="t-1 text-spot">
               {FOUNDER.name}
             </h2>
+            <p className="mt-3 font-display text-2xl font-bold text-tungsten">{FOUNDER.role}</p>
             <p className="t-lede mt-8 text-spot/80">{FOUNDER.bio}</p>
             <dl className="mt-12 grid grid-cols-2 gap-8 border-t border-spot/10 pt-10">
               {STATS.map((s) => (
@@ -78,7 +78,6 @@ export default function AboutPage() {
 
       <section className="bg-ink py-20 sm:py-28" aria-labelledby="timeline-title">
         <div className="wrap">
-          <p className="cue">The journey</p>
           <h2 id="timeline-title" className="t-1 mt-5 max-w-3xl text-spot">
             From concert sound desks to 2,500 productions.
           </h2>
@@ -107,7 +106,6 @@ export default function AboutPage() {
       <section className="bg-ink py-20 sm:py-28" aria-labelledby="values-title">
         <div className="wrap grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="cue">How we work</p>
             <h2 id="values-title" className="t-2 mt-5 text-spot">
               Non-negotiables.
             </h2>
@@ -126,7 +124,6 @@ export default function AboutPage() {
       {crew.length > 0 && (
         <section className="bg-stage py-20 sm:py-28" aria-labelledby="team-title">
           <div className="wrap">
-            <p className="cue">The team</p>
             <h2 id="team-title" className="t-2 mt-5 text-spot">
               The people on the headsets.
             </h2>
@@ -145,7 +142,6 @@ export default function AboutPage() {
 
       <section className="bg-ink py-20 sm:py-28" aria-labelledby="productions-title">
         <div className="wrap">
-          <p className="cue">Productions in the archive</p>
           <h2 id="productions-title" className="t-2 mt-5 max-w-3xl text-spot">
             Names you'll recognise.
           </h2>

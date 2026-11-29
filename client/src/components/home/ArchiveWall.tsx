@@ -36,7 +36,6 @@ export default function ArchiveWall() {
       <div className="wrap">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="cue">The archive</p>
             <h2 id="archive-title" className="t-1 mt-5 max-w-3xl text-spot">
               {eventPhotos.length} real frames. No stock photos.
             </h2>

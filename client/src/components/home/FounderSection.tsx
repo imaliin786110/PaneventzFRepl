@@ -20,7 +20,6 @@ export default function FounderSection() {
           <p className="mt-3 text-sm text-haze">From the Pan Eventz archive.</p>
         </div>
         <div className="lg:col-span-6">
-          <p className="cue">The founder</p>
           <h2 id="founder-title" className="t-1 mt-5 text-spot">
             Three decades behind the console, still on site for every show.
           </h2>

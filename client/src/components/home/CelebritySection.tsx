@@ -28,7 +28,6 @@ export default function CelebritySection() {
       <div className="wrap">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <p className="cue">Red carpet</p>
             <h2 id="celeb-title" className="t-1 mt-5 text-spot">
               The guest list speaks for itself.
             </h2>

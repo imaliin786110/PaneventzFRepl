@@ -7,11 +7,10 @@ export default function NotFound() {
     <PageLayout>
       <SEO title="Page not found" noindex />
       <section className="wrap flex min-h-[80vh] flex-col justify-center pt-24">
-        <p className="cue">404</p>
-        <h1 className="t-hero mt-6 text-spot">
+        <h1 className="t-hero text-spot">
           Wrong stage.
         </h1>
-        <p className="t-lede mt-6 max-w-xl text-spot/70">This page doesn't exist or has moved. The show is still on, though.</p>
+        <p className="t-lede mt-6 max-w-xl text-spot/70">Error 404: this page doesn't exist or has moved. The show is still on, though.</p>
         <div className="mt-10 flex flex-wrap gap-3">
           <Link href="/" className="btn-primary">
             Go to the home page

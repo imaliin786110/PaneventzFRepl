@@ -11,7 +11,7 @@ export default function Footer() {
   return (
     <footer className="relative isolate overflow-hidden border-t border-spot/10 bg-ink">
       <StageLights rig="finale" intensity={0.7} />
-      <div className="wrap pb-10 pt-20 sm:pt-28">
+      <div className="wrap pb-40 pt-20 sm:pt-28">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h2 className="t-1 text-spot">
@@ -19,7 +19,7 @@ export default function Footer() {
               <br />
               starts with one call.
             </h2>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3" data-spot-cta>
               <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
                 <WhatsAppGlyph className="h-5 w-5" /> WhatsApp us
               </a>
@@ -102,7 +102,7 @@ export default function Footer() {
         {/* decorative wordmark drawn with CSS content so it isn't read or contrast-checked as text */}
         <div aria-hidden="true" data-mark="Pan.Eventz" className="footer-mark mt-20 select-none overflow-hidden" />
 
-        <div className="mt-6 flex flex-col gap-2 border-t border-spot/10 pt-6 text-sm text-haze sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-6 flex flex-col gap-1.5 border-t border-spot/10 pt-6 text-sm text-haze">
           <p>&copy; {year} Pan Eventz. Founded by Imran Mirza.</p>
           <p>{CONTACT.regions}</p>
         </div>

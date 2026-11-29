@@ -50,7 +50,6 @@ export default function ProcessSection() {
     <section ref={ref} aria-labelledby="process-title" className="glow glow-left relative overflow-hidden bg-ink py-24 sm:py-32">
       <StageLights rig="moving-heads" from="bottom" gels={["amber", "violet", "amber"]} intensity={0.55} />
       <div className="wrap">
-        <p className="cue">How a production runs</p>
         <h2 id="process-title" className="t-1 mt-5 max-w-3xl text-spot">
           From first call to final cue.
         </h2>

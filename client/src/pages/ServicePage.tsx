@@ -75,7 +75,7 @@ function ServiceDetail({ service }: { service: Service }) {
     <>
       <SEO title={service.title} description={service.description} canonical={`/services/${service.slug}`} ogImage={serviceCover(service.slug).url} />
       <PageHero
-        cue={service.subtitle}
+        subtitle={service.subtitle}
         title={service.title}
         lede={service.description}
         photo={serviceCover(service.slug).url}
@@ -94,7 +94,6 @@ function ServiceDetail({ service }: { service: Service }) {
       <section className="bg-ink py-20 sm:py-28" aria-labelledby="scope-title">
         <div className="wrap grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="cue">What's included</p>
             <h2 id="scope-title" className="t-2 mt-5 text-spot">
               The scope
             </h2>
@@ -113,7 +112,6 @@ function ServiceDetail({ service }: { service: Service }) {
       {photos.length > 0 && (
         <section className="bg-stage py-20 sm:py-28" aria-labelledby="gallery-title">
           <div className="wrap">
-            <p className="cue">From the archive</p>
             <h2 id="gallery-title" className="t-2 mt-5 text-spot">
               Real productions, real rooms.
             </h2>

@@ -4,7 +4,10 @@ import Photo from "./Photo";
 import StageLights from "./StageLights";
 
 type Props = {
-  cue: string;
+  /** legacy eyebrow text; no longer rendered (headings carry their own weight) */
+  cue?: string;
+  /** a real subtitle shown under the title */
+  subtitle?: string;
   title: ReactNode;
   lede?: ReactNode;
   photo?: string;
@@ -13,7 +16,7 @@ type Props = {
 };
 
 /** Interior page opener: a lit photo plate with the page title set large over it. */
-export default function PageHero({ cue, title, lede, photo, crumbs, children }: Props) {
+export default function PageHero({ title, subtitle, lede, photo, crumbs, children }: Props) {
   return (
     <section className="relative isolate overflow-hidden bg-ink pt-[72px]">
       <StageLights rig="moving-heads" gels={["violet", "amber", "magenta", "cyan"]} intensity={0.8} className="z-[1]" />
@@ -45,8 +48,8 @@ export default function PageHero({ cue, title, lede, photo, crumbs, children }: 
             </ol>
           </nav>
         )}
-        <p className="cue">{cue}</p>
-        <h1 className="t-1 mt-5 max-w-5xl text-spot">{title}</h1>
+        <h1 className="t-1 max-w-5xl text-spot">{title}</h1>
+        {subtitle && <p className="mt-4 font-display text-[clamp(1.5rem,2.4vw,2.2rem)] font-bold leading-tight text-tungsten">{subtitle}</p>}
         {lede && <p className="t-lede measure mt-7 text-spot/75">{lede}</p>}
         {children}
       </div>

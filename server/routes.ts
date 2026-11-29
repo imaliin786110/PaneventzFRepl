@@ -7,10 +7,12 @@ import jwt from "jsonwebtoken";
 import upload from "./fileUpload";
 import * as path from "path";
 import * as fs from "fs";
+import crypto from "crypto";
 import express from "express";
 
-// JWT secret 
-const JWT_SECRET = process.env.JWT_SECRET || "pan-eventz-secret-key";
+// JWT secret: from the environment only. Without one, a random per-process secret
+// is used, so tokens never verify against a value that is published in the repo.
+const JWT_SECRET = process.env.JWT_SECRET || crypto.randomBytes(32).toString("hex");
 
 // Authentication middleware
 const authenticateToken = (req: Request, res: Response, next: Function) => {
@@ -785,14 +787,19 @@ export async function registerRoutes(app: Express): Promise<Server> {
         return res.status(400).json({ message: 'Username and password are required' });
       }
       
-      // Admin credentials with environment and standard fallback support
-      const envUsername = process.env.ADMIN_USERNAME || "eventninja12@";
-      const envPassword = process.env.ADMIN_PASSWORD || "admin123";
-      
-      const isValid = 
-        (username === envUsername && password === envPassword) ||
-        (username === "admin" && (password === "admin123" || password === "password123")) ||
-        (username === "eventninja12@" && (password === "9323641780" || password === "admin123"));
+      // Admin credentials come only from the environment (.env): ADMIN_USERNAME and
+      // ADMIN_PASSWORD. No built-in fallback passwords, since this repository is public.
+      const envUsername = process.env.ADMIN_USERNAME;
+      const envPassword = process.env.ADMIN_PASSWORD;
+      if (!envUsername || !envPassword) {
+        return res.status(503).json({ message: "Admin login is not configured. Set ADMIN_USERNAME and ADMIN_PASSWORD in .env." });
+      }
+      const safeEqual = (a: string, b: string) => {
+        const x = Buffer.from(String(a));
+        const y = Buffer.from(String(b));
+        return x.length === y.length && crypto.timingSafeEqual(x, y);
+      };
+      const isValid = safeEqual(username, envUsername) && safeEqual(password, envPassword);
       
       if (isValid) {
         // Generate JWT token

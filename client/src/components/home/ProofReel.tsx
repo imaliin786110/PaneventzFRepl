@@ -9,7 +9,6 @@ export default function ProofReel() {
     <section id="archive-proof" aria-labelledby="proof-title" className="glow relative overflow-hidden border-y border-spot/10 bg-ink py-20 sm:py-28">
       <StageLights rig="sharpy" intensity={0.85} />
       <div className="wrap">
-        <p className="cue">Productions in our archive</p>
         <h2 id="proof-title" className="t-2 mt-5 max-w-4xl text-spot">
           Thirty years of stages, launches, anniversaries and full houses.
         </h2>
