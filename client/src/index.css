@@ -854,3 +854,120 @@
     display: none;
   }
 }
+
+/* ---------- Light cue: beams converge on the WhatsApp / Call dock ---------- */
+.light-cue {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  overflow: hidden;
+}
+.cue-beam {
+  position: absolute;
+  width: 120px;
+  margin-left: -60px;
+  transform-origin: 50% 0;
+  background: linear-gradient(to bottom, rgba(var(--rgb), 0.05), rgba(var(--rgb), 0.22) 70%, rgba(var(--rgb), 0.55));
+  clip-path: polygon(46% 0, 54% 0, 62% 100%, 38% 100%);
+  filter: blur(2px);
+  opacity: 0;
+  scale: 1 0;
+  transition:
+    opacity 0.5s ease,
+    scale 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.light-cue.is-live .cue-beam {
+  opacity: 1;
+  scale: 1 1;
+  transition-delay: var(--d, 0ms);
+  animation: cueShimmer 2.4s ease-in-out var(--d, 0ms) infinite alternate;
+}
+.cue-call {
+  width: 90px;
+  margin-left: -45px;
+}
+@keyframes cueShimmer {
+  from {
+    filter: blur(2px) brightness(1);
+  }
+  to {
+    filter: blur(3px) brightness(1.35);
+  }
+}
+
+/* the dock answers the cue */
+.cue-label {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  white-space: nowrap;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  color: #f2e8d5;
+  background: linear-gradient(180deg, rgba(20, 18, 14, 0.85), rgba(10, 9, 7, 0.85));
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 0 0 1px rgba(231, 194, 90, 0.35),
+    0 10px 30px -12px rgba(0, 0, 0, 0.8);
+  opacity: 0;
+  transform: translate(10px, -50%);
+  transition:
+    opacity 0.5s ease,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.cue-label b {
+  color: #4be37f;
+  font-weight: 600;
+}
+html.cue-on .cue-label {
+  opacity: 1;
+  transform: translate(0, -50%);
+  transition-delay: 0.5s;
+}
+html.cue-on .dock-wa .wa-glass {
+  animation: cueBounce 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.6s 2;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -3px 8px rgba(0, 70, 25, 0.45),
+    0 0 0 6px rgba(75, 227, 127, 0.18),
+    0 0 40px 8px rgba(75, 227, 127, 0.55),
+    0 18px 40px -12px rgba(34, 184, 86, 0.9);
+}
+html.cue-on .dock-call {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 0 0 1px rgba(231, 194, 90, 0.7),
+    0 0 28px 4px rgba(231, 194, 90, 0.5);
+}
+@keyframes cueBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-8px);
+  }
+  55% {
+    transform: translateY(0);
+  }
+  70% {
+    transform: translateY(-3px);
+  }
+}
+@media (max-width: 400px) {
+  .cue-label {
+    font-size: 0.75rem;
+    padding: 7px 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.cue-on .dock-wa .wa-glass {
+    animation: none;
+  }
+}

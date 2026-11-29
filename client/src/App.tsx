@@ -4,6 +4,7 @@ import FloatingWhatsApp from "@/components/layout/FloatingWhatsApp";
 import SmoothScroll from "@/components/site/SmoothScroll";
 import LiveUI from "@/components/site/LiveUI";
 import ContentSpot from "@/components/site/ContentSpot";
+import LightCue from "@/components/site/LightCue";
 
 // Public pages
 const HomePage = lazy(() => import("@/pages/HomePage"));
@@ -80,6 +81,7 @@ export default function App() {
       <LiveUI />
       <Router />
       <ContentSpot />
+      <LightCue />
       <FloatingWhatsApp />
     </>
   );

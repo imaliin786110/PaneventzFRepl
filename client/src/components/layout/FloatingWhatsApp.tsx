@@ -22,13 +22,17 @@ export default function FloatingWhatsApp() {
 
   return (
     <div className="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-7 sm:right-7" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
-      <a href={`tel:${PHONE}`} aria-label="Call Pan Eventz, +91 98213 37523" className="glass-icon h-12 w-12 text-tungsten">
+      <a href={`tel:${PHONE}`} data-cue="call" aria-label="Call Pan Eventz, +91 98213 37523" className="dock-call glass-icon h-12 w-12 text-tungsten">
         <Phone className="h-5 w-5" aria-hidden="true" />
       </a>
-      <div className="relative rounded-full">
+      <div className="dock-wa relative rounded-full">
+        <span className="cue-label" aria-hidden="true">
+          Spotlight's yours. <b>WhatsApp us</b>
+        </span>
         <span className="wa-pulse" aria-hidden="true" />
         <a
         href={WHATSAPP_URL}
+        data-cue="whatsapp"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="WhatsApp Pan Eventz, +91 98213 37523"
