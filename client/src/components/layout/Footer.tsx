@@ -85,6 +85,11 @@ export default function Footer() {
                     </Link>
                   </li>
                 ))}
+                <li>
+                  <a href={CONTACT.weddingStudio.href} className="text-spot hover:text-tungsten">
+                    {CONTACT.weddingStudio.label} &middot; paneventz.in
+                  </a>
+                </li>
               </ul>
               <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                 {CONTACT.socials.map((s) => (
@@ -104,6 +109,10 @@ export default function Footer() {
 
         <div className="mt-6 flex flex-col gap-1.5 border-t border-spot/10 pt-6 text-sm text-haze">
           <p>&copy; {year} Pan Eventz. Founded by Imran Mirza.</p>
+          <p>
+            Wedding photography &amp; cinematic films by Pan Eventz:{" "}
+            <a href={CONTACT.weddingStudio.href} className="underline underline-offset-2 hover:text-tungsten">paneventz.in</a>
+          </p>
           <p>{CONTACT.regions}</p>
         </div>
       </div>

@@ -23,8 +23,16 @@ export const PAN_EVENTZ_ORGANIZATION_SCHEMA = {
   "@type": ["EventPlanner", "LocalBusiness", "Organization"],
   "@id": `${BASE_URL}/#organization`,
   name: "Pan Eventz",
-  alternateName: "Pan Events India",
+  alternateName: ["Pan Events", "Paneventz", "PanEventz", "Pan Events India", "Pan Eventz Mumbai"],
   url: BASE_URL,
+  sameAs: ["https://paneventz.in"],
+  subOrganization: {
+    "@type": "ProfessionalService",
+    "@id": "https://paneventz.in/#organization",
+    name: "Pan Eventz Weddings",
+    url: "https://paneventz.in",
+    description: "Luxury wedding photography and cinematic wedding films by Pan Eventz."
+  },
   logo: DEFAULT_IMAGE,
   image: DEFAULT_IMAGE,
   description: DEFAULT_DESCRIPTION,
