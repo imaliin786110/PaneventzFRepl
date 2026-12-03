@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pan Eventz | India's Premier Event Management & Production</title>
     <meta name="description" content="Pan Eventz is India's leading event management company specializing in luxury weddings, corporate conferences, product launches, sports tournaments, and cultural galas." />
-    <meta name="keywords" content="Pan Eventz, luxury event management, corporate event planner, wedding planner Mumbai, sports event production, cultural festivals India, Imran Mirza" />
+    <meta name="keywords" content="Pan Eventz, Pan Events, Paneventz, luxury event management, corporate event planner, wedding planner Mumbai, sports event production, cultural festivals India, Imran Mirza" />
     <meta name="theme-color" content="#050505" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23050505'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Impact,Arial Narrow,sans-serif' font-weight='900' font-size='44' fill='%23F2E8D5'%3EP%3C/text%3E%3Crect x='42' y='44' width='8' height='8' fill='%23D4AF37'/%3E%3C/svg%3E" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="canonical" href="https://paneventz.com/" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     
@@ -32,26 +35,47 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": ["EventPlanner", "LocalBusiness", "Organization"],
-      "@id": "https://paneventz.com/#organization",
-      "name": "Pan Eventz",
-      "alternateName": "Pan Events India",
-      "url": "https://paneventz.com",
-      "logo": "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972657/11_imp_cover_page_umrvw4.jpg",
-      "image": "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972657/11_imp_cover_page_umrvw4.jpg",
-      "description": "Pan Eventz is India's premier luxury event management and production agency specializing in corporate summits, royal weddings, live concerts, and brand launches with 30+ years of founder experience.",
-      "telephone": "+91-9821337523",
-      "email": "info@paneventz.com",
-      "founder": {
-        "@type": "Person",
-        "name": "Imran Mirza",
-        "jobTitle": "Founder & Managing Director"
-      },
-      "foundingDate": "2017",
-      "priceRange": "$$$$",
-      "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
-      "areaServed": [
-        "Mumbai", "Delhi NCR", "Udaipur", "Goa", "Bengaluru", "Across India", "International"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://paneventz.com/#website",
+          "url": "https://paneventz.com/",
+          "name": "Pan Eventz",
+          "alternateName": ["Pan Events", "Paneventz", "PanEventz"],
+          "publisher": { "@id": "https://paneventz.com/#organization" },
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": ["EventPlanner", "LocalBusiness", "Organization"],
+          "@id": "https://paneventz.com/#organization",
+          "name": "Pan Eventz",
+          "alternateName": ["Pan Events", "Paneventz", "PanEventz", "Pan Events India", "Pan Eventz Mumbai"],
+          "url": "https://paneventz.com",
+          "logo": "https://paneventz.com/favicon-192.png",
+          "image": "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972657/11_imp_cover_page_umrvw4.jpg",
+          "description": "Pan Eventz is India's premier luxury event management and production agency specializing in corporate summits, royal weddings, live concerts, and brand launches with 30+ years of founder experience.",
+          "telephone": "+91-9821337523",
+          "email": "info@paneventz.com",
+          "founder": {
+            "@type": "Person",
+            "name": "Imran Mirza",
+            "jobTitle": "Founder & Managing Director"
+          },
+          "foundingDate": "2017",
+          "priceRange": "$$$$",
+          "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+          "areaServed": [
+            "Mumbai", "Delhi NCR", "Udaipur", "Goa", "Bengaluru", "Across India", "International"
+          ],
+          "sameAs": ["https://paneventz.in"],
+          "subOrganization": {
+            "@type": "ProfessionalService",
+            "@id": "https://paneventz.in/#organization",
+            "name": "Pan Eventz Weddings",
+            "url": "https://paneventz.in",
+            "description": "Luxury wedding photography and cinematic wedding films by Pan Eventz."
+          }
+        }
       ]
     }
     </script>
@@ -63,6 +87,19 @@
   </head>
   <body class="bg-ink text-spot font-sans antialiased">
     <div id="root"></div>
+    <noscript>
+      <h1>Pan Eventz (Pan Events) &ndash; Event Management &amp; Production, Mumbai</h1>
+      <p>Pan Eventz, founded by Imran Mirza, plans and produces luxury weddings, corporate conferences, product launches, award galas, concerts and sports events across India.</p>
+      <p>Call or WhatsApp +91 98213 37523 &middot; +91 80820 24787 &middot; info@paneventz.com</p>
+      <ul>
+        <li><a href="/services">Event services</a></li>
+        <li><a href="/about">About Pan Eventz</a></li>
+        <li><a href="/media">Media</a></li>
+        <li><a href="/blog">Journal</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="https://paneventz.in">Pan Eventz Weddings &ndash; wedding photography &amp; films (paneventz.in)</a></li>
+      </ul>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

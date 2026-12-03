@@ -17,6 +17,8 @@ export const CONTACT = {
   second: { label: "+91 80820 24787", tel: "+918082024787", whatsapp: "918082024787" },
   email: "info@paneventz.com",
   regions: "Mumbai, Delhi NCR and across India",
+  /** sister site: Pan Eventz wedding photography & films */
+  weddingStudio: { label: "Wedding Photography & Films", href: "https://paneventz.in" },
   socials: [
     { label: "Instagram", href: "https://instagram.com/paneventz" },
     { label: "Facebook", href: "https://facebook.com/paneventz" },
