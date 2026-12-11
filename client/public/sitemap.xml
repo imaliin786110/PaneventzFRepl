@@ -189,42 +189,48 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://paneventz.com/sound-system-rental-mumbai</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 
-  <!-- Pan-India & UAE City Landing Pages -->
+  <!-- Mumbai Micro-Location Pages -->
   <url>
-    <loc>https://paneventz.com/corporate-event-management-delhi-ncr</loc>
+    <loc>https://paneventz.com/event-management-bkc-mumbai</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://paneventz.com/corporate-event-management-bengaluru</loc>
+    <loc>https://paneventz.com/event-planner-south-mumbai</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://paneventz.com/destination-wedding-planner-udaipur</loc>
+    <loc>https://paneventz.com/event-planner-bandra-worli-mumbai</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://paneventz.com/destination-wedding-planner-goa</loc>
+    <loc>https://paneventz.com/event-planner-juhu-andheri-mumbai</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://paneventz.com/destination-wedding-planner-jaipur</loc>
+    <loc>https://paneventz.com/event-management-goregaon-powai-mumbai</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://paneventz.com/event-management-company-dubai-uae</loc>
+    <loc>https://paneventz.com/event-planner-alibaug-navi-mumbai</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
 </urlset>

@@ -216,52 +216,60 @@ const ROUTES = [
     h1: "Conferences & Dealer Meets in Mumbai",
   },
   {
-    path: "/corporate-event-management-delhi-ncr",
-    title: "Corporate Event Management Company in Delhi NCR | Pan Eventz",
+    path: "/sound-system-rental-mumbai",
+    title: "Sound System Rental in Mumbai Starting ₹15,000 | Pro Mic & Mixer | Pan Eventz",
     description:
-      "Premier corporate event management company in Delhi NCR for summits, conferences, government & enterprise galas at Bharat Mandapam, Yashobhoomi, Aerocity, and Gurugram.",
+      "Professional sound system on rent in Mumbai starting from ₹15,000 with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across BKC, Bandra, Juhu, Andheri, and South Mumbai.",
     type: "Service",
-    h1: "Corporate Event Management in Delhi NCR",
+    h1: "Sound System Rental in Mumbai (Starting ₹15,000)",
   },
   {
-    path: "/corporate-event-management-bengaluru",
-    title: "Corporate Event & Tech Launch Agency in Bengaluru | Pan Eventz",
+    path: "/event-management-bkc-mumbai",
+    title: "Event Management Company in BKC Mumbai | Pan Eventz",
     description:
-      "Corporate event management and tech product launch agency in Bengaluru. Developer conferences, leadership summits, and annual galas at BIEC, Taj West End, and Ritz-Carlton.",
+      "Turnkey event management & production in BKC (Bandra Kurla Complex), Mumbai — Jio World Convention Centre, Jio World Garden, MMRDA Grounds, Trident & Sofitel BKC.",
     type: "Service",
-    h1: "Corporate Event Management in Bengaluru",
+    h1: "Event Management in BKC, Mumbai",
   },
   {
-    path: "/destination-wedding-planner-udaipur",
-    title: "Royal Destination Wedding Planner in Udaipur | Pan Eventz",
+    path: "/event-planner-south-mumbai",
+    title: "Luxury Event & Wedding Planner in South Mumbai | Pan Eventz",
     description:
-      "Luxury destination wedding planner in Udaipur for palatial weddings at Taj Lake Palace, Oberoi Udaivilas, City Palace, and Leela Palace. Bespoke decor, logistics & entertainment.",
+      "Premier luxury event & wedding planner in South Mumbai (Colaba, Nariman Point, Cuffe Parade, Ballard Estate) — Taj Mahal Palace, Oberoi, Trident, and NCPA.",
     type: "Service",
-    h1: "Destination Wedding Planner in Udaipur",
+    h1: "Event & Wedding Planner in South Mumbai",
   },
   {
-    path: "/destination-wedding-planner-goa",
-    title: "Luxury Beach Destination Wedding Planner in Goa | Pan Eventz",
+    path: "/event-planner-bandra-worli-mumbai",
+    title: "Event & Wedding Production in Bandra, Worli & Lower Parel | Pan Eventz",
     description:
-      "Luxury destination wedding planner in Goa for sunset beach mandaps, sundowner pool parties, and resort buyouts at Taj Fort Aguada, W Goa, ITC Grand Goa, and Alila Diwa.",
+      "Full-service event production in Bandra, Worli & Lower Parel — Taj Lands End, Four Seasons Worli, The St. Regis Mumbai, NSCI Dome, and Mahalaxmi Racecourse.",
     type: "Service",
-    h1: "Destination Wedding Planner in Goa",
+    h1: "Event Production in Bandra, Worli & Lower Parel",
   },
   {
-    path: "/destination-wedding-planner-jaipur",
-    title: "Royal Destination Wedding Planner in Jaipur | Pan Eventz",
+    path: "/event-planner-juhu-andheri-mumbai",
+    title: "Event Planner in Juhu & Andheri Mumbai | Pan Eventz",
     description:
-      "Luxury destination wedding planner in Jaipur for fort & palace weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and Samode.",
+      "Top event & wedding planner in Juhu and Andheri, Mumbai — JW Marriott Juhu, Novotel, Sahara Star, The Lalit Sahar, and studio film-city productions.",
     type: "Service",
-    h1: "Destination Wedding Planner in Jaipur",
+    h1: "Event & Wedding Planner in Juhu & Andheri",
   },
   {
-    path: "/event-management-company-dubai-uae",
-    title: "Indian Event Management & Wedding Company in Dubai UAE | Pan Eventz",
+    path: "/event-management-goregaon-powai-mumbai",
+    title: "Exhibition, Conference & Event Management in Goregaon & Powai | Pan Eventz",
     description:
-      "Pan Eventz produces luxury Indian destination weddings, corporate summits, and live shows in Dubai & Abu Dhabi at Atlantis The Palm, Madinat Jumeirah, and Armani Hotel.",
+      "Corporate event, trade exhibition, and conference organizer in Goregaon & Powai, Mumbai — NESCO Bombay Exhibition Centre, The Westin Powai Lake, and Film City.",
     type: "Service",
-    h1: "Event Management & Weddings in Dubai & UAE",
+    h1: "Exhibitions & Events in Goregaon & Powai",
+  },
+  {
+    path: "/event-planner-alibaug-navi-mumbai",
+    title: "Alibaug Villa Wedding & Navi Mumbai Event Planner | Pan Eventz",
+    description:
+      "Luxury private villa wedding planner in Alibaug and large-scale corporate/stadium event management in Navi Mumbai (DY Patil Stadium, CIDCO Vashi, Radisson Blu Alibaug).",
+    type: "Service",
+    h1: "Alibaug Weddings & Navi Mumbai Events",
   },
 ];
 

@@ -396,252 +396,296 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
           "Yes. We handle end-to-end delegate travel desks, airport transfers, hotel rooming lists near BKC/Sahar/Powai, conference sessions, and evening entertainment."
       }
     ]
-  }
-];
-
-export const OTHER_CITY_PAGES: CityLandingConfig[] = [
+  },
   {
-    slug: "corporate-event-management-delhi-ncr",
-    city: "Delhi NCR",
-    serviceSlug: "corporate",
-    cue: "Delhi NCR · Corporate",
-    metaTitle: "Corporate Event Management Company in Delhi NCR | Pan Eventz",
+    slug: "sound-system-rental-mumbai",
+    city: "Mumbai",
+    serviceSlug: "live-entertainment",
+    cue: "Mumbai · Sound & AV Rental (₹15,000+)",
+    metaTitle: "Sound System Rental in Mumbai Starting ₹15,000 | Pro Mic & Mixer | Pan Eventz",
     metaDescription:
-      "Premier corporate event management company in Delhi NCR for summits, conferences, government & enterprise galas at Bharat Mandapam, Yashobhoomi, Aerocity, and Gurugram.",
-    h1: "Corporate Event Management in Delhi NCR",
-    subtitle: "New Delhi · Gurugram · Noida · Aerocity",
-    lede: "Large-scale corporate summits, policy conclaves, dealer meets, and enterprise launches across Bharat Mandapam, Yashobhoomi, Aerocity, and DLF CyberCity.",
+      "Professional sound system on rent in Mumbai starting from ₹15,000 with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across BKC, Bandra, Juhu, Andheri, and South Mumbai.",
+    h1: "Sound System Rental in Mumbai (Starting ₹15,000)",
+    subtitle: "Pro Wireless Mics · Audio Mixer · On-Site Engineer",
+    lede: "Crystal-clear PA sound systems on rent in Mumbai starting at ₹15,000 — complete with professional wireless microphones, multi-channel mixer, and a dedicated sound technician.",
     bodyParagraphs: [
-      "Pan Eventz produces flagship corporate conferences, diplomatic summits, and national dealer meets across New Delhi, Gurugram, and Noida. Our production crews coordinate seamlessly with Bharat Mandapam, Yashobhoomi, and Aerocity hospitality properties.",
-      "From wide-format LED stage engineering and simultaneous interpretation to VIP security protocols and gala entertainment, we deliver zero-friction execution across the NCR."
+      "Whether you are hosting a corporate townhall in BKC, a sangeet or mehendi in Juhu, a product launch in Lower Parel, or a private house party in South Mumbai, Pan Eventz provides reliable, distortion-free sound system rentals starting from ₹15,000.",
+      "Every ₹15,000+ package includes powered top speakers, a professional multi-channel audio mixer, dual wireless handheld/lapel microphones, cabling, and a trained Mumbai sound engineer from setup to wrap — with upgrades available up to arena line-array rigs."
     ],
     venues: [
-      "Bharat Mandapam (Pragati Maidan), New Delhi",
-      "Yashobhoomi (IICC), Dwarka",
-      "JW Marriott & Pullman, Aerocity",
-      "The Taj Palace & ITC Maurya, Chanakyapuri",
-      "The Leela Ambience, Gurugram",
-      "India Expo Mart, Greater Noida"
+      "Corporate Offices & Townhalls in BKC & Lower Parel",
+      "Banquets & Hotels in Bandra, Juhu & Andheri",
+      "South Mumbai Clubs, Colaba & Nariman Point",
+      "Private Bungalows, Penthouses & Alibaug Villas",
+      "NESCO Goregaon & Powai Convention Halls",
+      "Outdoor Lawns, Rooftops & Exhibitions across Mumbai"
     ],
     deliverables: [
-      "Turnkey plenary stage & exhibition fabrication",
-      "Multi-track breakout AV & live broadcast",
-      "VIP, CXO & diplomatic protocol hospitality",
-      "Aerocity & Gurugram hotel room-block logistics",
-      "Gala dinner entertainment & celebrity acts",
-      "Complete show-calling and technical direction"
+      "Packages starting at ₹15,000 (setup & wrap included)",
+      "Professional wireless handheld & lapel microphones",
+      "Multi-channel digital / analog audio mixer",
+      "Powered PA speakers & optional deep subwoofers",
+      "Dedicated on-site Mumbai sound engineer",
+      "Scalable up to German line-array concert rigs"
     ],
     faqs: [
       {
-        question: "Does Pan Eventz produce conferences at Bharat Mandapam and Yashobhoomi?",
+        question: "What is included in the ₹15,000 sound system rental package in Mumbai?",
         answer:
-          "Yes. We execute corporate summits, trade expos, and enterprise conferences at Bharat Mandapam, Yashobhoomi, Aerocity hotels, and Gurugram convention venues."
+          "Our ₹15,000 starter sound package includes 2 powered PA speakers on stands, a professional multi-channel mixer, 2 wireless microphones, all audio cabling, Mumbai delivery/setup, and an on-site sound technician."
       },
       {
-        question: "Do you handle full logistics for multi-city teams flying into Delhi NCR?",
+        question: "Can we add extra wireless mics, subwoofers, or DJ gear?",
         answer:
-          "Yes, including Aerocity/Gurugram hotel blocks, airport transfers, QR badge registration, conference production, and evening galas."
-      }
-    ]
-  },
-  {
-    slug: "corporate-event-management-bengaluru",
-    city: "Bengaluru",
-    serviceSlug: "corporate",
-    cue: "Bengaluru · Tech & Corporate",
-    metaTitle: "Corporate Event & Tech Launch Agency in Bengaluru | Pan Eventz",
-    metaDescription:
-      "Corporate event management and tech product launch agency in Bengaluru. Developer conferences, leadership summits, and annual galas at BIEC, Taj West End, and Ritz-Carlton.",
-    h1: "Corporate Event Management in Bengaluru",
-    subtitle: "Tech Summits · Developer Cons · Launches",
-    lede: "High-precision tech conferences, developer summits, annual kickoffs, and leadership offsites across Bengaluru's premier business districts and convention centres.",
-    bodyParagraphs: [
-      "Bengaluru's technology and enterprise ecosystem demands sharp visual storytelling, rock-solid live streaming, and zero-latency AV. Pan Eventz produces developer conferences, SaaS summits, R&D showcases, and annual townhalls across the city.",
-      "Whether hosting 5,000 attendees at BIEC or an executive board offsite at Taj West End, our technical directors handle staging, lighting, hybrid streaming, and hospitality."
-    ],
-    venues: [
-      "Bangalore International Exhibition Centre (BIEC)",
-      "Taj West End, Race Course Road",
-      "The Ritz-Carlton, Residency Road",
-      "ITC Gardenia & ITC Windsor",
-      "Sheraton Grand Bengaluru Whitefield",
-      "KTPO Trade Centre, Whitefield"
-    ],
-    deliverables: [
-      "Keynote stage engineering & ultra-wide LEDs",
-      "Hybrid live streaming & multi-track breakout AV",
-      "Interactive product demo & developer zones",
-      "Executive offsite & leadership hospitality",
-      "Annual R&R nights, awards & live bands",
-      "Turnkey fabrication & show direction"
-    ],
-    faqs: [
+          "Yes. You can customize the setup with extra Shure/Sennheiser wireless mics, lapel/headset mics for speakers, heavy bass subwoofers, stage monitors, and Pioneer DJ consoles."
+      },
       {
-        question: "What corporate events does Pan Eventz produce in Bengaluru?",
+        question: "Which areas of Mumbai do you deliver sound systems to?",
         answer:
-          "We produce tech summits, developer conferences, product launches, sales kickoffs, and annual R&R award nights across Whitefield, CBD, and BIEC."
-      }
-    ]
-  },
-  {
-    slug: "destination-wedding-planner-udaipur",
-    city: "Udaipur",
-    serviceSlug: "wedding",
-    cue: "Udaipur · Royal Weddings",
-    metaTitle: "Royal Destination Wedding Planner in Udaipur | Pan Eventz",
-    metaDescription:
-      "Luxury destination wedding planner in Udaipur for palatial weddings at Taj Lake Palace, Oberoi Udaivilas, City Palace, and Leela Palace. Bespoke decor, logistics & entertainment.",
-    h1: "Destination Wedding Planner in Udaipur",
-    subtitle: "Palace Weddings · Lake Pichola · Hospitality",
-    lede: "Regal palace weddings, floating lakefront mandaps, folk-to-Bollywood sangeet nights, and seamless Udaipur guest hospitality.",
-    bodyParagraphs: [
-      "Udaipur's heritage palaces require sensitive architectural staging, strict boat and barge logistics, and deep familiarity with Mewar hospitality. Pan Eventz designs multi-day royal weddings across Taj Lake Palace, The Oberoi Udaivilas, The Leela Palace, and City Palace.",
-      "From dabok airport welcomes and vintage car processions to concert-grade sangeet production and royal dining, our Mumbai and Rajasthan teams coordinate every detail."
-    ],
-    venues: [
-      "Taj Lake Palace, Lake Pichola",
-      "The Oberoi Udaivilas",
-      "The Leela Palace Udaipur",
-      "City Palace & Jagmandir Island Palace",
-      "Raffles Udaipur, Udai Sagar Lake",
-      "Chunda Palace & Taj Aravali Resort"
-    ],
-    deliverables: [
-      "Palatial mandap & heritage-safe scenic decor",
-      "Lake barge, boat & vintage baraat logistics",
-      "Sangeet stage, sound, lighting & celebrity artists",
-      "Dabok Airport transfers & 24/7 guest concierge",
-      "Traditional folk troupes & curated royal dining",
-      "Full timeline & vendor production management"
-    ],
-    faqs: [
-      {
-        question: "How does Pan Eventz manage logistics for island palace weddings in Udaipur?",
-        answer:
-          "Our production crew coordinates pre-scheduled boat/barge load-ins for decor and AV gear, heritage venue permissions, and staggered guest ferry schedules."
-      }
-    ]
-  },
-  {
-    slug: "destination-wedding-planner-goa",
-    city: "Goa",
-    serviceSlug: "wedding",
-    cue: "Goa · Beach Weddings",
-    metaTitle: "Luxury Beach Destination Wedding Planner in Goa | Pan Eventz",
-    metaDescription:
-      "Luxury destination wedding planner in Goa for sunset beach mandaps, sundowner pool parties, and resort buyouts at Taj Fort Aguada, W Goa, ITC Grand Goa, and Alila Diwa.",
-    h1: "Destination Wedding Planner in Goa",
-    subtitle: "Sunset Mandaps · Resort Buyouts · Sundowners",
-    lede: "Bespoke coastal mandaps, tropical-luxury sangeet stages, and effortless resort buyouts across North and South Goa.",
-    bodyParagraphs: [
-      "Goa weddings blend laid-back coastal charm with high-energy nightlife. Pan Eventz produces sunset beach pheras, poolside mehendi brunches, and concert-grade sangeet after-parties across Goa's finest luxury resorts.",
-      "We manage weather-backup glasshouse pavilions, coastal wind-rated rigging, Mopa/Dabolim airport transfers, and local sound regulations."
-    ],
-    venues: [
-      "Taj Fort Aguada & Taj Holiday Village, Sinquerim",
-      "W Goa, Vagator",
-      "ITC Grand Goa Resort & Spa, Arossim",
-      "The St. Regis Goa Resort, Cavelossim",
-      "Alila Diwa Goa, Majorda",
-      "Grand Hyatt Goa, Bambolim"
-    ],
-    deliverables: [
-      "Coastal wind-rated mandaps & weather-backup tents",
-      "Sundowner pool party & beach stage production",
-      "Live DJs, percussionists & headline entertainment",
-      "Mopa & Dabolim airport fleet & resort check-ins",
-      "Goa sound compliance & resort coordination",
-      "Curated welcome hampers & guest concierge"
-    ],
-    faqs: [
-      {
-        question: "Do you provide weather-backup structures for Goa beach weddings?",
-        answer:
-          "Yes. We design clear-span glasshouse marquees and wind-rated coastal structures so celebrations stay seamless regardless of sea breeze or unexpected rain."
-      }
-    ]
-  },
-  {
-    slug: "destination-wedding-planner-jaipur",
-    city: "Jaipur",
-    serviceSlug: "wedding",
-    cue: "Jaipur · Heritage Weddings",
-    metaTitle: "Royal Destination Wedding Planner in Jaipur | Pan Eventz",
-    metaDescription:
-      "Luxury destination wedding planner in Jaipur for fort & palace weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and Samode.",
-    h1: "Destination Wedding Planner in Jaipur",
-    subtitle: "Forts · Palaces · Royal Baraats",
-    lede: "Grand Rajputana palace weddings, illuminated fort courtyards, and seamless multi-day celebrations across Jaipur.",
-    bodyParagraphs: [
-      "Jaipur offers unmatched scale for royal baraats, courtyard mehendis, and grand reception galas. Pan Eventz produces luxury weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and heritage forts across the Pink City.",
-      "Our production directors blend traditional Rajasthani craft with contemporary architectural lighting and concert-grade sound."
-    ],
-    venues: [
-      "Rambagh Palace, Jaipur",
-      "Fairmont Jaipur, Kukas",
-      "Jai Mahal Palace",
-      "The Leela Palace Jaipur",
-      "Samode Palace & Chomu Palace",
-      "Raffles Jaipur"
-    ],
-    deliverables: [
-      "Courtyard mandap & fort illumination design",
-      "Royal baraat processions & folk ensembles",
-      "Grand sangeet & reception stage production",
-      "Guest rooming, airport & hospitality desks",
-      "Curated culinary & bar experiences",
-      "End-to-end vendor & timeline direction"
-    ],
-    faqs: [
-      {
-        question: "Which Jaipur palaces and resorts does Pan Eventz work with?",
-        answer:
-          "We plan and produce weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, The Leela Palace Jaipur, Raffles Jaipur, and heritage fort venues."
-      }
-    ]
-  },
-  {
-    slug: "event-management-company-dubai-uae",
-    city: "Dubai & UAE",
-    serviceSlug: "corporate",
-    cue: "Dubai & UAE · International",
-    metaTitle: "Indian Event Management & Wedding Company in Dubai UAE | Pan Eventz",
-    metaDescription:
-      "Pan Eventz produces luxury Indian destination weddings, corporate summits, and live shows in Dubai & Abu Dhabi at Atlantis The Palm, Madinat Jumeirah, and Armani Hotel.",
-    h1: "Event Management & Weddings in Dubai & UAE",
-    subtitle: "Dubai · Abu Dhabi · Ras Al Khaimah",
-    lede: "Cross-border Indian corporate summits, brand launches, and luxury destination weddings across Dubai, Abu Dhabi, and Ras Al Khaimah.",
-    bodyParagraphs: [
-      "For Indian enterprises hosting global dealer meets in Dubai or families celebrating a destination wedding in the UAE, Pan Eventz bridges Mumbai creative direction with vetted UAE technical and hospitality partners.",
-      "From Atlantis The Palm and Madinat Jumeirah to Emirates Palace Abu Dhabi, we deliver full production, artist logistics, and white-glove guest care."
-    ],
-    venues: [
-      "Atlantis The Palm & Atlantis The Royal, Dubai",
-      "Madinat Jumeirah, Dubai",
-      "Armani Hotel, Burj Khalifa",
-      "Dubai World Trade Centre (DWTC)",
-      "Emirates Palace Mandarin Oriental, Abu Dhabi",
-      "Waldorf Astoria Ras Al Khaimah"
-    ],
-    deliverables: [
-      "Cross-border creative direction from Mumbai",
-      "Corporate summits, dealer meets & gala dinners",
-      "Luxury Indian destination weddings in UAE",
-      "Bollywood & international artist bookings",
-      "DTCM / UAE venue compliance & local AV crews",
-      "Airport VIP meet-and-greet & hotel concierge"
-    ],
-    faqs: [
-      {
-        question: "Can Pan Eventz manage both corporate offsites and Indian weddings in Dubai?",
-        answer:
-          "Yes. We handle everything from creative design in Mumbai to on-ground UAE production, artist visas/riders, and luxury hotel coordination."
+          "We deliver and operate across South Mumbai, Colaba, Worli, Lower Parel, Bandra, BKC, Juhu, Andheri, Goregaon, Powai, Thane, and Navi Mumbai."
       }
     ]
   }
 ];
 
-export const ALL_CITY_PAGES: CityLandingConfig[] = [...MUMBAI_CITY_PAGES, ...OTHER_CITY_PAGES];
+export const MUMBAI_LOCATION_PAGES: CityLandingConfig[] = [
+  {
+    slug: "event-management-bkc-mumbai",
+    city: "BKC, Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · BKC Hub",
+    metaTitle: "Event Management Company in BKC Mumbai | Pan Eventz",
+    metaDescription:
+      "Turnkey event management & production in BKC (Bandra Kurla Complex), Mumbai — Jio World Convention Centre, Jio World Garden, MMRDA Grounds, Trident & Sofitel BKC.",
+    h1: "Event Management in BKC, Mumbai",
+    subtitle: "Jio World · MMRDA Grounds · Sofitel & Trident",
+    lede: "Minutes from our Mumbai production hub — rapid load-ins, 3D stage engineering, and enterprise hospitality across Bandra Kurla Complex.",
+    bodyParagraphs: [
+      "Bandra Kurla Complex (BKC) is Mumbai's premier corporate, concert, and luxury launch corridor. Pan Eventz produces shareholder summits, automotive reveals, and arena concerts at Jio World Convention Centre, Jio World Garden, MMRDA Grounds, Trident BKC, and Sofitel.",
+      "Because our fabrication and AV teams know BKC's loading bays, rigging limits, and traffic windows inside out, your show runs on schedule with zero venue friction."
+    ],
+    venues: [
+      "Jio World Convention Centre, BKC",
+      "Jio World Garden & Jio World Drive",
+      "MMRDA Grounds, BKC",
+      "Trident Bandra Kurla",
+      "Sofitel Mumbai BKC",
+      "MCA Recreation Centre, BKC"
+    ],
+    deliverables: [
+      "Jio World & MMRDA compliant stage rigging",
+      "Wide-format LED walls & broadcast AV",
+      "Corporate delegate check-in & VIP lounges",
+      "Arena concert sound, lighting & SFX",
+      "Brand launch kinetic reveals & press bays",
+      "Dedicated BKC traffic, fire & BMC clearances"
+    ],
+    faqs: [
+      {
+        question: "Does Pan Eventz produce events at Jio World Convention Centre and MMRDA Grounds?",
+        answer:
+          "Yes. We regularly handle corporate summits, brand launches, award shows, and live concerts across Jio World Convention Centre, Jio World Garden, and MMRDA Grounds in BKC."
+      }
+    ]
+  },
+  {
+    slug: "event-planner-south-mumbai",
+    city: "South Mumbai",
+    serviceSlug: "wedding",
+    cue: "South Mumbai · Heritage & Luxury",
+    metaTitle: "Luxury Event & Wedding Planner in South Mumbai | Pan Eventz",
+    metaDescription:
+      "Premier luxury event & wedding planner in South Mumbai (Colaba, Nariman Point, Cuffe Parade, Ballard Estate) — Taj Mahal Palace, Oberoi, Trident, and NCPA.",
+    h1: "Event & Wedding Planner in South Mumbai",
+    subtitle: "Colaba · Nariman Point · Cuffe Parade · Ballard Estate",
+    lede: "Heritage-sensitive ballroom decor, CXO summits, and discreet private galas across South Mumbai's most iconic landmarks.",
+    bodyParagraphs: [
+      "Producing in South Mumbai demands respect for heritage architecture, white-glove hospitality, and quiet night-time load-ins. Pan Eventz executes royal weddings, diplomatic dinners, and board-level summits across Colaba, Nariman Point, Cuffe Parade, and Ballard Estate.",
+      "From The Taj Mahal Palace Ballroom and The Oberoi to heritage clubs and private Malabar Hill residences, every detail is tailored to South Mumbai's standards."
+    ],
+    venues: [
+      "The Taj Mahal Palace, Colaba",
+      "The Oberoi & Trident, Nariman Point",
+      "Taj President (President, Mumbai), Cuffe Parade",
+      "NCPA (National Centre for the Performing Arts)",
+      "Royal Bombay Yacht Club & CCI",
+      "Private Residences in Malabar Hill & Altamount Road"
+    ],
+    deliverables: [
+      "Heritage-safe floral & architectural mandaps",
+      "CXO roundtables, galas & diplomatic dinners",
+      "Discreet private residence & yacht soirees",
+      "Acoustic live music & chamber ensembles",
+      "Valet, VIP security & guest concierge",
+      "White-glove venue & club coordination"
+    ],
+    faqs: [
+      {
+        question: "Can Pan Eventz manage heritage venues and private residences in South Mumbai?",
+        answer:
+          "Yes. We specialize in heritage-safe rigging, quiet overnight setups, and discreet hospitality at Taj Colaba, Nariman Point hotels, clubs, and private Malabar Hill homes."
+      }
+    ]
+  },
+  {
+    slug: "event-planner-bandra-worli-mumbai",
+    city: "Bandra & Worli",
+    serviceSlug: "awards-launches",
+    cue: "Mumbai · Bandra, Worli & Lower Parel",
+    metaTitle: "Event & Wedding Production in Bandra, Worli & Lower Parel | Pan Eventz",
+    metaDescription:
+      "Full-service event production in Bandra, Worli & Lower Parel — Taj Lands End, Four Seasons Worli, The St. Regis Mumbai, NSCI Dome, and Mahalaxmi Racecourse.",
+    h1: "Event Production in Bandra, Worli & Lower Parel",
+    subtitle: "Taj Lands End · St. Regis · Four Seasons · NSCI Dome",
+    lede: "Sea-facing weddings, red-carpet award nights, brand launches, and dome concerts across Mumbai's central luxury belt.",
+    bodyParagraphs: [
+      "Bandra, Worli, and Lower Parel form Mumbai's epicenter for luxury hospitality, media launches, and grand celebrations. Pan Eventz produces events across Taj Lands End, The St. Regis Mumbai, Four Seasons Worli, NSCI Dome, and Mahalaxmi Racecourse.",
+      "Whether it is a 2,000-guest sangeet by the Sea Link or a televised award ceremony at St. Regis, our production house handles scenic build, lighting, sound, and show direction."
+    ],
+    venues: [
+      "Taj Lands End, Bandra West",
+      "The St. Regis Mumbai, Lower Parel",
+      "Four Seasons Hotel, Worli",
+      "NSCI Dome (SVP Stadium), Worli",
+      "Mahalaxmi Racecourse & Turf Club",
+      "Mehboob Studio & Famous Studios"
+    ],
+    deliverables: [
+      "Sea-facing wedding mandaps & sangeet stages",
+      "Red-carpet award shows & media launches",
+      "Dome concerts & arena lighting rigs",
+      "Studio experiential sets & brand activations",
+      "Celebrity & VIP hospitality management",
+      "End-to-end show-calling & AV direction"
+    ],
+    faqs: [
+      {
+        question: "Do you handle both weddings at Taj Lands End/St. Regis and large shows at NSCI Dome?",
+        answer:
+          "Yes. We produce luxury weddings at Taj Lands End, St. Regis, and Four Seasons as well as large-scale concerts and award nights at NSCI Dome and Mahalaxmi Racecourse."
+      }
+    ]
+  },
+  {
+    slug: "event-planner-juhu-andheri-mumbai",
+    city: "Juhu & Andheri",
+    serviceSlug: "live-entertainment",
+    cue: "Mumbai · Juhu, Andheri & Airport",
+    metaTitle: "Event Planner in Juhu & Andheri Mumbai | Pan Eventz",
+    metaDescription:
+      "Top event & wedding planner in Juhu and Andheri, Mumbai — JW Marriott Juhu, Novotel, Sahara Star, The Lalit Sahar, and studio film-city productions.",
+    h1: "Event & Wedding Planner in Juhu & Andheri",
+    subtitle: "JW Marriott Juhu · Sahara Star · Airport Hotels",
+    lede: "Beachfront weddings, celebrity sangeets, airport dealer conferences, and studio productions across Juhu, Andheri, and Sahar.",
+    bodyParagraphs: [
+      "Juhu and Andheri combine beachfront luxury hotels with Mumbai's airport hospitality corridor and film studios. Pan Eventz produces sea-facing weddings at JW Marriott Juhu and Novotel, grand dealer meets at Sahara Star and JW Marriott Sahar, and live shows across Andheri.",
+      "Our proximity to Western Suburbs production houses ensures fast turnaround, competitive logistics, and round-the-clock on-site support."
+    ],
+    venues: [
+      "JW Marriott Mumbai Juhu",
+      "Hotel Sahara Star, Vile Parle / Airport",
+      "JW Marriott Mumbai Sahar",
+      "Novotel Mumbai Juhu Beach",
+      "The Lalit Mumbai, Andheri East",
+      "Mumbai Football Arena & Andheri Sports Complex"
+    ],
+    deliverables: [
+      "Beachfront wedding decor & sangeet production",
+      "Airport-convenient corporate & dealer conferences",
+      "Film-studio brand shoots & live showcases",
+      "Sports leagues & celebrity charity matches",
+      "Delegate airport transfers & rooming desks",
+      "Concert-grade sound, lighting & LED walls"
+    ],
+    faqs: [
+      {
+        question: "Why host a corporate conference or wedding in Juhu & Sahar?",
+        answer:
+          "Juhu and Sahar offer beachfront resorts and immediate airport access for outstation guests. Pan Eventz manages airport pickups, hotel check-ins, and full event production."
+      }
+    ]
+  },
+  {
+    slug: "event-management-goregaon-powai-mumbai",
+    city: "Goregaon & Powai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Goregaon, Malad & Powai",
+    metaTitle: "Exhibition, Conference & Event Management in Goregaon & Powai | Pan Eventz",
+    metaDescription:
+      "Corporate event, trade exhibition, and conference organizer in Goregaon & Powai, Mumbai — NESCO Bombay Exhibition Centre, The Westin Powai Lake, and Film City.",
+    h1: "Exhibitions & Events in Goregaon & Powai",
+    subtitle: "NESCO Exhibition Centre · Powai Lake · Film City",
+    lede: "Large-scale trade expos, corporate offsites, lakeside weddings, and studio productions across Goregaon, Malad, and Powai.",
+    bodyParagraphs: [
+      "Goregaon's NESCO Bombay Exhibition Centre and Powai's lakeside convention resorts anchor Mumbai's largest B2B trade shows, corporate townhalls, and suburban weddings. Pan Eventz delivers custom exhibition pavilions, plenary stages, and lakeside celebrations.",
+      "From multi-hall expos at NESCO to leadership retreats at The Westin Mumbai Powai Lake, we manage fabrication, AV, registration, and hospitality."
+    ],
+    venues: [
+      "NESCO Bombay Exhibition Centre, Goregaon East",
+      "The Westin Mumbai Powai Lake",
+      "Lakeside Chalet / Marriott Executive Apartments, Powai",
+      "The Westin Mumbai Garden City, Goregaon",
+      "Dadasaheb Phalke Chitranagari (Film City), Goregaon",
+      "Oberoi Mall & Mindspace Corporate Zones"
+    ],
+    deliverables: [
+      "NESCO exhibition booths & pavilion fabrication",
+      "Multi-thousand delegate conference & townhall AV",
+      "Powai lakeside corporate offsites & weddings",
+      "Film City large-format stage & shoot production",
+      "QR registration, lead capture & expo ops",
+      "Complete logistics, power & safety compliance"
+    ],
+    faqs: [
+      {
+        question: "Does Pan Eventz build custom exhibition stalls and stages at NESCO Goregaon?",
+        answer:
+          "Yes. We design and fabricate custom exhibition pavilions, plenary conference stages, LED backdrops, and registration zones at NESCO Bombay Exhibition Centre."
+      }
+    ]
+  },
+  {
+    slug: "event-planner-alibaug-navi-mumbai",
+    city: "Alibaug & Navi Mumbai",
+    serviceSlug: "wedding",
+    cue: "Mumbai Metro · Alibaug & Navi Mumbai",
+    metaTitle: "Alibaug Villa Wedding & Navi Mumbai Event Planner | Pan Eventz",
+    metaDescription:
+      "Luxury private villa wedding planner in Alibaug and large-scale corporate/stadium event management in Navi Mumbai (DY Patil Stadium, CIDCO Vashi, Radisson Blu Alibaug).",
+    h1: "Alibaug Weddings & Navi Mumbai Events",
+    subtitle: "Alibaug Private Villas · DY Patil Stadium · Vashi",
+    lede: "Speedboat-access coastal villa weddings in Alibaug and stadium-scale concerts, sports leagues, and expos in Navi Mumbai.",
+    bodyParagraphs: [
+      "Just across the harbour via Ro-Ro ferry or speedboat from South Mumbai, Alibaug has become Mumbai's favorite weekend destination for intimate luxury weddings and milestone parties. Meanwhile, Navi Mumbai's DY Patil Stadium and Vashi convention centres host mega concerts and corporate expos.",
+      "Pan Eventz bridges Mumbai logistics with Alibaug and Navi Mumbai venues — managing ferry/jetty guest transfers, villa power & weather structures, and stadium-scale production."
+    ],
+    venues: [
+      "Private Luxury Villas in Alibaug & Mandwa",
+      "Radisson Blu Resort & Spa, Alibaug",
+      "DY Patil Stadium, Nerul (Navi Mumbai)",
+      "CIDCO Exhibition & Convention Centre, Vashi",
+      "Four Points by Sheraton & Marriott, Navi Mumbai",
+      "Kharghar & Panvel Destination Resorts"
+    ],
+    deliverables: [
+      "Alibaug villa decor, glasshouses & power backup",
+      "Gateway–Mandwa speedboat & Ro-Ro guest logistics",
+      "DY Patil stadium concert & sports production",
+      "Navi Mumbai corporate expos & dealer meets",
+      "Sundowner pool parties & acoustic live acts",
+      "End-to-end hospitality & local permissions"
+    ],
+    faqs: [
+      {
+        question: "How does Pan Eventz handle guest transport and setup for Alibaug villa weddings?",
+        answer:
+          "We coordinate Mandwa jetty speedboats, Ro-Ro vehicle ferries for decor/AV trucks, villa generator backups, and on-site hospitality teams from Mumbai."
+      }
+    ]
+  }
+];
+
+export const ALL_CITY_PAGES: CityLandingConfig[] = [...MUMBAI_CITY_PAGES, ...MUMBAI_LOCATION_PAGES];
 
 export function findMumbaiPage(slug: string) {
   return ALL_CITY_PAGES.find((p) => p.slug === slug);

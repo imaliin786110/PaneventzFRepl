@@ -3,7 +3,7 @@ import { MessageCircle, Phone } from "lucide-react";
 import { WhatsAppGlyph } from "./FloatingWhatsApp";
 import { CONTACT, NAV, whatsappLink } from "@/lib/site";
 import { eventServices } from "@/lib/archive";
-import { MUMBAI_CITY_PAGES } from "@/data/city-pages";
+import { MUMBAI_CITY_PAGES, MUMBAI_LOCATION_PAGES } from "@/data/city-pages";
 import StageLights from "@/components/site/StageLights";
 
 /** Contact roster: +91 98213 37523 (default call and WhatsApp) and +91 80820 24787. */
@@ -73,7 +73,7 @@ export default function Footer() {
                     </Link>
                   </li>
                 ))}
-                {MUMBAI_CITY_PAGES.map((c) => (
+                {[...MUMBAI_CITY_PAGES, ...MUMBAI_LOCATION_PAGES].map((c) => (
                   <li key={c.slug}>
                     <Link href={`/${c.slug}`} className="text-haze hover:text-tungsten">
                       {c.h1}

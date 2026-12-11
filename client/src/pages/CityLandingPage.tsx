@@ -7,7 +7,7 @@ import PageHero from "@/components/site/PageHero";
 import Photo from "@/components/site/Photo";
 import Lightbox from "@/components/site/Lightbox";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
-import { ALL_CITY_PAGES, MUMBAI_CITY_PAGES, type CityLandingConfig } from "@/data/city-pages";
+import { ALL_CITY_PAGES, MUMBAI_CITY_PAGES, MUMBAI_LOCATION_PAGES, type CityLandingConfig } from "@/data/city-pages";
 import { photosForService, serviceCover, photoTitle, photoCaption } from "@/lib/archive";
 import { whatsappLink } from "@/lib/site";
 
@@ -17,9 +17,8 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
   const items = photos.map((p) => ({ url: p.url, title: photoTitle(p), caption: photoCaption(p) }));
   const cover = serviceCover(config.serviceSlug).url;
   const city = config.city ?? "Mumbai";
-  const others = (city === "Mumbai" ? MUMBAI_CITY_PAGES : ALL_CITY_PAGES.filter((p) => p.city !== "Mumbai")).filter(
-    (p) => p.slug !== config.slug
-  );
+  const isLocation = MUMBAI_LOCATION_PAGES.some((p) => p.slug === config.slug);
+  const others = (isLocation ? MUMBAI_CITY_PAGES : ALL_CITY_PAGES).filter((p) => p.slug !== config.slug);
   const canonicalPath = `/${config.slug}`;
   const fullUrl = `https://paneventz.com${canonicalPath}`;
 
@@ -165,7 +164,9 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
           </dl>
 
           <div className="mt-12">
-            <h3 className="text-sm font-semibold uppercase tracking-widest text-haze">More {city === "Mumbai" ? "Mumbai" : "Destination"} Services</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-widest text-haze">
+              {isLocation ? "Mumbai Event Services" : "More Mumbai Services & Locations"}
+            </h3>
             <div className="mt-4 flex flex-wrap gap-3">
               {others.map((o) => (
                 <Link key={o.slug} href={`/${o.slug}`} className="chip px-4 py-2 text-sm text-spot hover:text-tungsten">
