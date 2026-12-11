@@ -143,6 +143,38 @@ const ROUTES = [
     type: "Article",
     h1: "Annual Corporate Summit Case Study",
   },
+  {
+    path: "/corporate-event-management-mumbai",
+    title: "Corporate Event Management Company in Mumbai | Pan Eventz",
+    description:
+      "Leading corporate event management company in Mumbai for annual summits, leadership conferences, dealer meets, and enterprise galas at Jio World, NESCO, and Taj.",
+    type: "Service",
+    h1: "Corporate Event Management in Mumbai",
+  },
+  {
+    path: "/luxury-wedding-planner-mumbai",
+    title: "Luxury Wedding Planner in Mumbai | Pan Eventz",
+    description:
+      "Bespoke luxury wedding planner in Mumbai for palatial mandaps, sangeet production, celebrity entertainment, and destination weddings in Alibaug, Udaipur, and Goa.",
+    type: "Service",
+    h1: "Luxury Wedding Planner in Mumbai",
+  },
+  {
+    path: "/live-concert-production-mumbai",
+    title: "Live Concert & Arena Production Company in Mumbai | Pan Eventz",
+    description:
+      "Arena-scale live concert production in Mumbai: stage rigging, timecoded intelligent lighting, line-array audio, and festival logistics at MMRDA, NSCI Dome, and Jio World.",
+    type: "Service",
+    h1: "Live Concert & Arena Production in Mumbai",
+  },
+  {
+    path: "/brand-launch-agency-mumbai",
+    title: "Brand Launch & Award Show Production Agency in Mumbai | Pan Eventz",
+    description:
+      "Experiential brand launch and award show production agency in Mumbai. Media reveals, kinetic stages, and red-carpet ceremonies across BKC, Worli, and South Mumbai.",
+    type: "Service",
+    h1: "Brand Launches & Award Shows in Mumbai",
+  },
 ];
 
 function escapeHtml(str) {

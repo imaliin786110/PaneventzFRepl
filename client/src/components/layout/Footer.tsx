@@ -3,6 +3,7 @@ import { MessageCircle, Phone } from "lucide-react";
 import { WhatsAppGlyph } from "./FloatingWhatsApp";
 import { CONTACT, NAV, whatsappLink } from "@/lib/site";
 import { eventServices } from "@/lib/archive";
+import { MUMBAI_CITY_PAGES } from "@/data/city-pages";
 import StageLights from "@/components/site/StageLights";
 
 /** Contact roster: +91 98213 37523 (default call and WhatsApp) and +91 80820 24787. */
@@ -63,12 +64,19 @@ export default function Footer() {
             </div>
 
             <div>
-              <h3 className="mb-4 font-sans text-sm font-semibold text-haze">Services</h3>
+              <h3 className="mb-4 font-sans text-sm font-semibold text-haze">Services & Mumbai</h3>
               <ul className="space-y-2 text-[0.95rem]">
                 {eventServices.map((s) => (
                   <li key={s.slug}>
                     <Link href={`/services/${s.slug}`} className="text-spot hover:text-tungsten">
                       {s.title}
+                    </Link>
+                  </li>
+                ))}
+                {MUMBAI_CITY_PAGES.map((c) => (
+                  <li key={c.slug}>
+                    <Link href={`/${c.slug}`} className="text-haze hover:text-tungsten">
+                      {c.h1}
                     </Link>
                   </li>
                 ))}
