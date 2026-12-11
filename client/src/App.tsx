@@ -7,7 +7,7 @@ import ContentSpot from "@/components/site/ContentSpot";
 import LightCue from "@/components/site/LightCue";
 
 // Public pages
-const HomePage = lazy(() => import("@/pages/HomePage"));
+import HomePage from "@/pages/HomePage";
 const ServicePage = lazy(() => import("@/pages/ServicePage"));
 const MediaPage = lazy(() => import("@/pages/MediaPage"));
 const EventDetailPage = lazy(() => import("@/pages/EventDetailPage"));
