@@ -2,6 +2,8 @@ import { lazy, Suspense, useMemo, useState } from "react";
 import { Link } from "wouter";
 import { ArrowDown } from "lucide-react";
 import { eventPhotos, featuredEventPhotos, photoTitle, photoCaption } from "@/lib/archive";
+import Photo from "@/components/site/Photo";
+import { useIdleMount } from "@/hooks/useIdleMount";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 
 const WA = "https://wa.me/919821337523?text=" + encodeURIComponent("Hi Pan Eventz, I would like to discuss an event.");
@@ -24,6 +26,7 @@ export default function HeroSlider() {
 
   const [current, setCurrent] = useState(0);
   const [ready, setReady] = useState(false);
+  const showWall = useIdleMount(1800);
   const slide = wallPhotos[current] ?? wallPhotos[0];
 
   return (
@@ -31,9 +34,20 @@ export default function HeroSlider() {
       aria-label="Pan Eventz showreel"
       className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-ink"
     >
-      <Suspense fallback={null}>
-        <StageWall photos={wallPhotos} onCenter={setCurrent} onReady={() => setReady(true)} className="absolute inset-0" />
-      </Suspense>
+      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+        <Photo
+          src={slides[0]?.url ?? wallPhotos[0].url}
+          priority
+          sizes="100vw"
+          alt=""
+          className="h-full w-full object-cover opacity-55"
+        />
+      </div>
+      {showWall && (
+        <Suspense fallback={null}>
+          <StageWall photos={wallPhotos} onCenter={setCurrent} onReady={() => setReady(true)} className="absolute inset-0" />
+        </Suspense>
+      )}
 
       {/* stage light falloff so type always reads */}
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#050505_30%,rgba(5,5,5,0.72)_50%,rgba(5,5,5,0)_64%)] sm:bg-[linear-gradient(to_top,#050505_3%,rgba(5,5,5,0.62)_26%,rgba(5,5,5,0)_48%)]" />

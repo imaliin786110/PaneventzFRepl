@@ -2,6 +2,7 @@ import { lazy, Suspense, useMemo, type ReactNode } from "react";
 import { Link } from "wouter";
 import Photo from "./Photo";
 import { eventPhotos, featuredEventPhotos } from "@/lib/archive";
+import { useIdleMount } from "@/hooks/useIdleMount";
 
 const StageWall = lazy(() => import("@/components/site/StageWall"));
 
@@ -19,6 +20,7 @@ type Props = {
 
 /** Interior page opener: shares HomePage's 3D StageWall backdrop with mobile-first stage falloff. */
 export default function PageHero({ title, subtitle, lede, photo, crumbs, children }: Props) {
+  const showWall = useIdleMount(1800);
   const wallPhotos = useMemo(() => {
     const landscape = eventPhotos.filter((p) => p.orientation === "landscape");
     const base = [...featuredEventPhotos, ...landscape.filter((p) => !featuredEventPhotos.some((f) => f.id === p.id))];
@@ -27,19 +29,20 @@ export default function PageHero({ title, subtitle, lede, photo, crumbs, childre
     return match ? [match, ...base.filter((p) => p.id !== match.id)] : base;
   }, [photo]);
 
+  const fallbackUrl = photo ?? wallPhotos[0]?.url;
+
   return (
     <section className="relative isolate flex min-h-[70svh] flex-col justify-end overflow-hidden bg-ink pt-[72px] sm:min-h-[74svh]">
-      <Suspense
-        fallback={
-          photo ? (
-            <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-              <Photo src={photo} priority sizes="100vw" alt="" className="h-full w-full object-cover opacity-50" />
-            </div>
-          ) : null
-        }
-      >
-        <StageWall photos={wallPhotos} className="absolute inset-0" />
-      </Suspense>
+      {fallbackUrl && (
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <Photo src={fallbackUrl} priority sizes="100vw" alt="" className="h-full w-full object-cover opacity-50" />
+        </div>
+      )}
+      {showWall && (
+        <Suspense fallback={null}>
+          <StageWall photos={wallPhotos} className="absolute inset-0" />
+        </Suspense>
+      )}
 
       <div
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,#050505_24%,rgba(5,5,5,0.72)_54%,rgba(5,5,5,0.35)_100%)] sm:bg-[linear-gradient(to_top,#050505_10%,rgba(5,5,5,0.62)_38%,rgba(5,5,5,0.28)_100%)]"
