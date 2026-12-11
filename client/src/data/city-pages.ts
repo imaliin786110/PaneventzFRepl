@@ -699,6 +699,240 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
           "Yes! Both divisions operate under Pan Eventz in Mumbai, so booking planning + photography/videography together gives you one unified production timeline and lighting-friendly stage design."
       }
     ]
+  },
+  {
+    slug: "dj-sound-lighting-package-mumbai",
+    city: "Mumbai",
+    serviceSlug: "live-entertainment",
+    cue: "Mumbai · DJ, Sound & Party Lights",
+    metaTitle: "DJ, Sound System & Party Lighting Package in Mumbai | Pan Eventz",
+    metaDescription:
+      "Complete DJ, sound system, and party lighting packages in Mumbai for sangeets, cocktail nights, corporate after-parties, and private celebrations across South Mumbai, Bandra, Juhu & Powai.",
+    h1: "DJ, Sound & Lighting Packages in Mumbai",
+    subtitle: "Pro DJs · Pioneer Consoles · Club Lighting",
+    lede: "Turnkey DJ, sound system, and dance-floor lighting packages in Mumbai — calibrated for sangeet nights, cocktail receptions, corporate mixers, and private parties.",
+    bodyParagraphs: [
+      "Whether you want a Bollywood/commercial club DJ for a Juhu sangeet or a chill deep-house sunset set in South Mumbai or Alibaug, Pan Eventz bundles Pioneer DJ consoles, punchy sub-bass PA systems, and moving-head dance-floor lighting.",
+      "Sound-only setups start at ₹15,000 + transportation, with custom DJ + subwoofer + lighting + cold-spark SFX bundles tailored to your guest count and Mumbai venue acoustics."
+    ],
+    venues: [
+      "Banquets & Ballrooms in Bandra, Juhu & Andheri",
+      "South Mumbai Clubs, Colaba & Nariman Point",
+      "Corporate After-Parties in BKC & Lower Parel",
+      "Powai Lakeside Resorts & Rooftops",
+      "Private Bungalows, Penthouses & Alibaug Villas",
+      "College Nights & Gymkhana Lawns"
+    ],
+    deliverables: [
+      "Experienced Mumbai Bollywood, EDM & house DJs",
+      "Pioneer CDJ / controller console & pro audio mixer",
+      "Powered tops, deep subwoofers & wireless mics",
+      "Moving-head beams, LED pars, haze & cold sparks",
+      "On-site sound & lighting technicians",
+      "Decibel-compliant setup for Mumbai hotels & lawns"
+    ],
+    faqs: [
+      {
+        question: "Do you provide both the DJ and the sound + lighting equipment in Mumbai?",
+        answer:
+          "Yes. We provide complete DJ + sound + dance-floor lighting packages across Mumbai, or equipment-only sound rentals starting from ₹15,000 + transportation."
+      }
+    ]
+  },
+  {
+    slug: "truss-rigging-pandal-setup-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · German Hangers & Trussing",
+    metaTitle: "German Hanger, Waterproof Pandal & Truss Setup in Mumbai | Pan Eventz",
+    metaDescription:
+      "Heavy-duty aluminum box trussing, monsoon-proof German hangers, clear-span glasshouse tents, and outdoor pandal structures on rent in Mumbai for weddings, expos & concerts.",
+    h1: "German Hanger, Pandal & Truss Setup in Mumbai",
+    subtitle: "Clear-Span Hangers · Glasshouses · Box Trussing",
+    lede: "Monsoon-proof German hangers, luxury clear-span glasshouse structures, and certified aluminum box trussing engineered for outdoor Mumbai grounds.",
+    bodyParagraphs: [
+      "Mumbai's coastal winds and monsoon showers require engineered outdoor structures. Pan Eventz supplies clear-span German hangers, transparent AC glasshouse domes, wooden deck flooring, and heavy-duty aluminum box truss roofs.",
+      "From multi-acre corporate expos at MMRDA and NESCO lawns to sea-facing wedding pavilions in Bandra, Juhu, and Alibaug, every structure is wind-rated and safety-certified."
+    ],
+    venues: [
+      "MMRDA Grounds & Jio World Garden, BKC",
+      "Mahalaxmi Racecourse & Turf Club Lawns",
+      "NESCO & Suburban Exhibition Grounds",
+      "Sea-Facing Wedding Lawns in Juhu & Bandra",
+      "Alibaug Coastal Estates & Farmhouses",
+      "Navi Mumbai & Thane Open Grounds"
+    ],
+    deliverables: [
+      "Clear-span German hangers & waterproof pagodas",
+      "AC glasshouse wedding pavilions & wooden flooring",
+      "Heavy-duty aluminum box trussing & stage roofs",
+      "Industrial tower ACs, silent DGs & carpet finish",
+      "Wind-load ballasting & structural stability certs",
+      "Rapid multi-crew erection & dismantling"
+    ],
+    faqs: [
+      {
+        question: "Are your German hangers and glasshouses suitable for Mumbai monsoon events?",
+        answer:
+          "Yes. Our clear-span German hangers and glasshouse structures feature waterproof PVC/glass roofing, raised wooden decking, and heavy ballasting built for Mumbai weather."
+      }
+    ]
+  },
+  {
+    slug: "live-streaming-broadcast-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Live Streaming & Broadcast",
+    metaTitle: "Multi-Cam Live Streaming & Event Broadcast Production in Mumbai | Pan Eventz",
+    metaDescription:
+      "Professional multi-camera 4K live streaming, Zoom/Teams/YouTube webinar production, and hybrid corporate townhall broadcast services in Mumbai.",
+    h1: "Multi-Cam Live Streaming & Broadcast in Mumbai",
+    subtitle: "4K Multi-Cam · Hybrid Townhalls · Live Switching",
+    lede: "Broadcast-grade multi-camera live streaming for Mumbai corporate townhalls, AGM meetings, product launches, and global wedding streams.",
+    bodyParagraphs: [
+      "When national teams, investors, or overseas family members cannot attend in person, your live stream must look like a television broadcast. Pan Eventz deploys 4K cinema cameras, SDI/ATEM vision mixers, lower-thirds graphics, and redundant bonded-internet encoders across Mumbai.",
+      "We integrate seamlessly with Zoom Events, Microsoft Teams, YouTube Live, LinkedIn Live, and custom enterprise portals."
+    ],
+    venues: [
+      "Corporate Boardrooms & Townhalls in BKC & Worli",
+      "Jio World Convention Centre & NESCO, Goregaon",
+      "The Taj Mahal Palace, St. Regis & Four Seasons",
+      "Medical, FinTech & Investor Summits across Mumbai",
+      "Wedding Mandaps in South Mumbai, Juhu & Alibaug",
+      "Studios & Hybrid Launch Stages in Andheri"
+    ],
+    deliverables: [
+      "3-to-8 camera 4K/HD broadcast & gimbal setup",
+      "ATEM / vMix live switching & lower-third titles",
+      "Clean direct-from-mixer broadcast audio feed",
+      "Dual-ISP / bonded 5G redundant stream encoders",
+      "Zoom, Teams, YouTube & LinkedIn Live integration",
+      "Instant full-HD recording & highlight cutdowns"
+    ],
+    faqs: [
+      {
+        question: "How do you prevent internet dropouts during live corporate streams in Mumbai?",
+        answer:
+          "We run dual-SIM/5G bonded encoders alongside venue fiber LAN, plus local ISO recording on every camera as a zero-loss backup."
+      }
+    ]
+  },
+  {
+    slug: "fashion-show-production-mumbai",
+    city: "Mumbai",
+    serviceSlug: "awards-launches",
+    cue: "Mumbai · Fashion & Runway",
+    metaTitle: "Fashion Show & Runway Production Company in Mumbai | Pan Eventz",
+    metaDescription:
+      "Turnkey fashion show production in Mumbai: glossy runway ramps, CRI-95 photography lighting, backstage quick-change bays, front-row seating & sound design.",
+    h1: "Fashion Show & Runway Production in Mumbai",
+    subtitle: "Runways · Couture Showcases · Designer Launches",
+    lede: "Mirror-finish fashion runways, high-CRI camera-true lighting, and tightly choreographed backstage ops for Mumbai designer showcases and brand weeks.",
+    bodyParagraphs: [
+      "Mumbai is India's fashion capital, and runway shows leave zero margin for uneven lighting or shaky ramps. Pan Eventz engineers seamless gloss/acrylic catwalks, pit-camera risers, CRI-95+ front/back wash lighting, and organized backstage dressing bays.",
+      "Our show-callers synchronize soundtrack cues, LED lookbook visuals, and walk pacing for couture designers, jewellery houses, and retail brands."
+    ],
+    venues: [
+      "Jio World Convention Centre & Garden, BKC",
+      "The St. Regis Mumbai & Four Seasons, Worli",
+      "The Taj Mahal Palace, Colaba",
+      "Famous Studios & Mehboob Studio, Bandra",
+      "Ballard Estate Heritage Courtyards",
+      "High-Street Flagship Stores & Luxury Malls"
+    ],
+    deliverables: [
+      "Custom gloss, LED-edged & acrylic runway ramps",
+      "High-CRI broadcast & press photography lighting",
+      "Backstage quick-change racks, mirrors & steaming",
+      "Media camera riser, step-and-repeat & front row",
+      "Custom runway soundtrack & live show-calling",
+      "VIP, celebrity & fashion press hospitality"
+    ],
+    faqs: [
+      {
+        question: "Do you build custom runway ramps and backstage setups for Mumbai fashion shows?",
+        answer:
+          "Yes. We fabricate custom-height gloss/matte runways, photographer risers, backstage garment bays, and high-CRI lighting grids across Mumbai."
+      }
+    ]
+  },
+  {
+    slug: "annual-day-corporate-gala-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Annual Days & Townhalls",
+    metaTitle: "Corporate Annual Day, Townhall & Employee Gala Organizer in Mumbai | Pan Eventz",
+    metaDescription:
+      "End-to-end corporate annual day, R&R award night, townhall, and employee gala planner in Mumbai — stage, AV, team engagement, emcees, and live entertainment.",
+    h1: "Corporate Annual Days & Employee Galas in Mumbai",
+    subtitle: "Townhalls · R&R Nights · Team Celebrations",
+    lede: "Memorable corporate annual days, leadership townhalls, and R&R gala nights in Mumbai — uniting crisp stage AV, engaging emcees, and high-energy entertainment.",
+    bodyParagraphs: [
+      "From 200-person office offsites in Lower Parel to 4,000-employee annual celebrations at NESCO or Jio World, Pan Eventz turns corporate annual days into culture-defining nights.",
+      "We manage theme concepting, employee performance rehearsals, R&R trophy moments, live bands or DJs, photo booths, and end-to-end hospitality."
+    ],
+    venues: [
+      "NESCO Bombay Exhibition Centre, Goregaon",
+      "Jio World Convention Centre, BKC",
+      "The Westin Powai Lake & Renaissance",
+      "JW Marriott Sahar & Sahara Star",
+      "The St. Regis, Taj Lands End & ITC Maratha",
+      "Corporate Campuses in BKC, Lower Parel & Airoli"
+    ],
+    deliverables: [
+      "Theme design, 3D stage & wide LED backdrop",
+      "R&R award show-calling & script direction",
+      "Emcees, live bands, stand-up & DJ acts",
+      "Interactive photo booths & engagement zones",
+      "Employee registration, hampers & hospitality",
+      "Complete sound, lighting & multi-cam capture"
+    ],
+    faqs: [
+      {
+        question: "Can Pan Eventz manage entertainment, emcees, and AV together for a Mumbai Annual Day?",
+        answer:
+          "Yes. We provide a turnkey Annual Day package covering stage, LED wall, sound, lighting, emcee/artist booking, and complete show direction."
+      }
+    ]
+  },
+  {
+    slug: "exhibition-stall-design-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Exhibition Booths",
+    metaTitle: "Exhibition Stall Design & Trade Show Booth Fabricator in Mumbai | Pan Eventz",
+    metaDescription:
+      "Custom 3D exhibition stall design, modular trade show booth fabrication, LED kiosks, and pavilion setup at NESCO Goregaon, Jio World BKC, and CIDCO Vashi, Mumbai.",
+    h1: "Exhibition Stall Design & Fabrication in Mumbai",
+    subtitle: "NESCO Goregaon · Jio World BKC · Trade Expos",
+    lede: "Stand-out custom exhibition stalls, double-decker brand pavilions, and interactive demo booths fabricated in Mumbai for NESCO, Jio World, and B2B expos.",
+    bodyParagraphs: [
+      "At crowded Mumbai trade shows, your booth has three seconds to stop footfall. Pan Eventz's 3D designers and Mumbai carpentry/metal workshop build custom island stalls, double-decker pavilions, backlit tension-fabric walls, and integrated LED touchpoints.",
+      "We handle NESCO/Jio World exhibitor guidelines, power & rigging approvals, overnight installation, and post-expo dismantling."
+    ],
+    venues: [
+      "NESCO Bombay Exhibition Centre, Goregaon",
+      "Jio World Convention Centre, BKC",
+      "CIDCO Exhibition Centre, Vashi (Navi Mumbai)",
+      "World Trade Centre, Cuffe Parade",
+      "Sahara Star & Hotel Convention Expos",
+      "B2B Trade Fairs across Mumbai Metro"
+    ],
+    deliverables: [
+      "3D booth concept renders & structural drawings",
+      "Custom wood, metal, acrylic & backlit fabrication",
+      "Integrated P2.6 LED screens & product plinths",
+      "VIP meeting lounges, storage & reception counters",
+      "NESCO / Jio World exhibitor guideline compliance",
+      "On-site setup, electricals & post-show dismantle"
+    ],
+    faqs: [
+      {
+        question: "Do you handle both 3D stall design and on-site fabrication at NESCO Goregaon?",
+        answer:
+          "Yes. Our Mumbai team designs the 3D booth, fabricates it in-house, handles NESCO/Jio World approvals, and installs it before exhibitor possession."
+      }
+    ]
   }
 ];
 
@@ -934,6 +1168,84 @@ export const MUMBAI_LOCATION_PAGES: CityLandingConfig[] = [
         question: "How does Pan Eventz handle guest transport and setup for Alibaug villa weddings?",
         answer:
           "We coordinate Mandwa jetty speedboats, Ro-Ro vehicle ferries for decor/AV trucks, villa generator backups, and on-site hospitality teams from Mumbai."
+      }
+    ]
+  },
+  {
+    slug: "event-planner-thane-central-mumbai",
+    city: "Thane & Central Suburbs",
+    serviceSlug: "wedding",
+    cue: "Mumbai Metro · Thane, Mulund & Ghatkopar",
+    metaTitle: "Event & Wedding Planner in Thane, Mulund & Ghatkopar | Pan Eventz",
+    metaDescription:
+      "Full-service event management, corporate gala, and luxury wedding planner in Thane, Mulund, Powai & Ghatkopar — lawns, convention halls, sound, stage & decor.",
+    h1: "Event & Wedding Planner in Thane & Central Suburbs",
+    subtitle: "Thane · Mulund · Ghatkopar · Powai",
+    lede: "Grand lawn weddings, corporate dealer meets, and live shows across Thane, Mulund, Vikhroli, and Ghatkopar.",
+    bodyParagraphs: [
+      "Thane and Mumbai's Central Suburbs feature expansive wedding lawns, corporate IT parks, and upscale convention banquets. Pan Eventz brings South Mumbai/BKC production standards directly to Thane, Mulund, and Ghatkopar.",
+      "From glasshouse wedding mandaps and sangeet concerts to corporate townhalls in Vikhroli and Thane West, our crews deliver turnkey execution."
+    ],
+    venues: [
+      "Upvan & Yeoor Hills Luxury Lawns, Thane",
+      "Viviana & Korum Banquet / Convention Spaces",
+      "Fortune Park Lake City & Planet Hollywood, Thane",
+      "Vikhroli & Powai Corporate Campuses",
+      "Mulund & Ghatkopar Grand Wedding Lawns",
+      "Kalidas & Gadkari Rangayatan Auditoriums"
+    ],
+    deliverables: [
+      "Grand lawn mandaps, glasshouses & decor",
+      "Corporate townhalls, dealer meets & R&R nights",
+      "Sound systems (₹15,000+), LED walls & lighting",
+      "Live bands, DJs & celebrity sangeet acts",
+      "Guest hospitality, valet & permissions",
+      "Complete stage & AV production"
+    ],
+    faqs: [
+      {
+        question: "Does Pan Eventz cover weddings and corporate events in Thane and Mulund?",
+        answer:
+          "Yes. Our Mumbai production crews regularly execute lawn weddings, corporate annual days, and AV rentals across Thane, Mulund, Vikhroli, and Ghatkopar."
+      }
+    ]
+  },
+  {
+    slug: "event-planner-chembur-dadar-matunga-mumbai",
+    city: "Dadar, Matunga & Chembur",
+    serviceSlug: "wedding",
+    cue: "Mumbai · Dadar, Matunga, Sion & Chembur",
+    metaTitle: "Event & Wedding Planner in Dadar, Matunga & Chembur Mumbai | Pan Eventz",
+    metaDescription:
+      "Trusted event management, cultural gala, and wedding planner in Dadar, Matunga, Sion & Chembur, Mumbai — Shanmukhananda, Acres Club, Chembur Gymkhana & Shivaji Park.",
+    h1: "Event & Wedding Planner in Dadar, Matunga & Chembur",
+    subtitle: "Dadar · Matunga · Sion · Chembur",
+    lede: "Cultural concerts, gymkhana weddings, community galas, and corporate milestones across Central Mumbai and the Harbour belt.",
+    bodyParagraphs: [
+      "Dadar, Matunga, Sion, and Chembur blend iconic cultural auditoriums with heritage gymkhanas and private clubs. Pan Eventz produces traditional and contemporary weddings, corporate milestones, and live concerts across this central corridor.",
+      "From Shanmukhananda Auditorium shows to Chembur Gymkhana and Acres Club celebrations, our team handles decor, sound, lighting, and hospitality."
+    ],
+    venues: [
+      "Shanmukhananda Hall, Sion / King's Circle",
+      "The Acres Club & Chembur Gymkhana",
+      "Dadar Club & Shivaji Park Heritage Venues",
+      "Matunga & Wadala Banquet Lawns",
+      "Club Emerald, Chembur",
+      "BKC-Adjacent Corporate & Banquet Spaces"
+    ],
+    deliverables: [
+      "Gymkhana & auditorium stage, sound & lighting",
+      "Traditional & contemporary wedding mandaps",
+      "Cultural concerts, Rotary & community galas",
+      "Corporate milestones & private anniversaries",
+      "Pro wireless mics, mixer & LED screen rentals",
+      "End-to-end event coordination"
+    ],
+    faqs: [
+      {
+        question: "Do you produce events at Shanmukhananda Hall, Acres Club, and Chembur Gymkhana?",
+        answer:
+          "Yes. We regularly manage stage, sound, lighting, decor, and live show production across Dadar, Matunga, Sion, and Chembur venues."
       }
     ]
   }

@@ -272,6 +272,70 @@ const ROUTES = [
     h1: "Wedding Photography & Videography in Mumbai",
   },
   {
+    path: "/dj-sound-lighting-package-mumbai",
+    title: "DJ, Sound System & Party Lighting Package in Mumbai | Pan Eventz",
+    description:
+      "Complete DJ, sound system, and party lighting packages in Mumbai for sangeets, cocktail nights, corporate after-parties, and private celebrations across South Mumbai, Bandra, Juhu & Powai.",
+    type: "Service",
+    h1: "DJ, Sound & Lighting Packages in Mumbai",
+  },
+  {
+    path: "/truss-rigging-pandal-setup-mumbai",
+    title: "German Hanger, Waterproof Pandal & Truss Setup in Mumbai | Pan Eventz",
+    description:
+      "Heavy-duty aluminum box trussing, monsoon-proof German hangers, clear-span glasshouse tents, and outdoor pandal structures on rent in Mumbai for weddings, expos & concerts.",
+    type: "Service",
+    h1: "German Hanger, Pandal & Truss Setup in Mumbai",
+  },
+  {
+    path: "/live-streaming-broadcast-mumbai",
+    title: "Multi-Cam Live Streaming & Event Broadcast Production in Mumbai | Pan Eventz",
+    description:
+      "Professional multi-camera 4K live streaming, Zoom/Teams/YouTube webinar production, and hybrid corporate townhall broadcast services in Mumbai.",
+    type: "Service",
+    h1: "Multi-Cam Live Streaming & Broadcast in Mumbai",
+  },
+  {
+    path: "/fashion-show-production-mumbai",
+    title: "Fashion Show & Runway Production Company in Mumbai | Pan Eventz",
+    description:
+      "Turnkey fashion show production in Mumbai: glossy runway ramps, CRI-95 photography lighting, backstage quick-change bays, front-row seating & sound design.",
+    type: "Service",
+    h1: "Fashion Show & Runway Production in Mumbai",
+  },
+  {
+    path: "/annual-day-corporate-gala-mumbai",
+    title: "Corporate Annual Day, Townhall & Employee Gala Organizer in Mumbai | Pan Eventz",
+    description:
+      "End-to-end corporate annual day, R&R award night, townhall, and employee gala planner in Mumbai — stage, AV, team engagement, emcees, and live entertainment.",
+    type: "Service",
+    h1: "Corporate Annual Days & Employee Galas in Mumbai",
+  },
+  {
+    path: "/exhibition-stall-design-mumbai",
+    title: "Exhibition Stall Design & Trade Show Booth Fabricator in Mumbai | Pan Eventz",
+    description:
+      "Custom 3D exhibition stall design, modular trade show booth fabrication, LED kiosks, and pavilion setup at NESCO Goregaon, Jio World BKC, and CIDCO Vashi, Mumbai.",
+    type: "Service",
+    h1: "Exhibition Stall Design & Fabrication in Mumbai",
+  },
+  {
+    path: "/event-planner-thane-central-mumbai",
+    title: "Event & Wedding Planner in Thane, Mulund & Ghatkopar | Pan Eventz",
+    description:
+      "Full-service event management, corporate gala, and luxury wedding planner in Thane, Mulund, Powai & Ghatkopar — lawns, convention halls, sound, stage & decor.",
+    type: "Service",
+    h1: "Event & Wedding Planner in Thane & Central Suburbs",
+  },
+  {
+    path: "/event-planner-chembur-dadar-matunga-mumbai",
+    title: "Event & Wedding Planner in Dadar, Matunga & Chembur Mumbai | Pan Eventz",
+    description:
+      "Trusted event management, cultural gala, and wedding planner in Dadar, Matunga, Sion & Chembur, Mumbai — Shanmukhananda, Acres Club, Chembur Gymkhana & Shivaji Park.",
+    type: "Service",
+    h1: "Event & Wedding Planner in Dadar, Matunga & Chembur",
+  },
+  {
     path: "/event-management-bkc-mumbai",
     title: "Event Management Company in BKC Mumbai | Pan Eventz",
     description:
