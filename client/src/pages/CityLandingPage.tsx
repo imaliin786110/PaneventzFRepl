@@ -6,6 +6,7 @@ import SEO from "@/components/seo/SEO";
 import PageHero from "@/components/site/PageHero";
 import Photo from "@/components/site/Photo";
 import Lightbox from "@/components/site/Lightbox";
+import MumbaiQuoteEstimator from "@/components/seo/MumbaiQuoteEstimator";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 import { MUMBAI_CITY_PAGES, type CityLandingConfig } from "@/data/city-pages";
 import { photosForService, serviceCover, photoTitle, photoCaption, photoForKey, landscape } from "@/lib/archive";
@@ -152,6 +153,8 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
           </aside>
         </div>
       </section>
+
+      <MumbaiQuoteEstimator defaultSlug={config.slug} />
 
       {photos.length > 0 && (
         <section className="border-t border-spot/10 bg-ink py-16 sm:py-20" aria-label="Mumbai production gallery">

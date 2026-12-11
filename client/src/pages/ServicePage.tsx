@@ -10,6 +10,7 @@ import FeaturedTechnologies from "@/components/home/FeaturedTechnologies";
 import ProcessSection from "@/components/home/ProcessSection";
 import { eventServices, findService, photosForService, serviceCover, photoTitle, photoCaption, type Service } from "@/lib/archive";
 import MumbaiDirectorySection from "@/components/seo/MumbaiDirectorySection";
+import MumbaiQuoteEstimator from "@/components/seo/MumbaiQuoteEstimator";
 import { whatsappLink } from "@/lib/site";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
 
@@ -62,6 +63,8 @@ function ServiceIndex() {
       </section>
 
       <MumbaiDirectorySection />
+
+      <MumbaiQuoteEstimator />
 
       <FeaturedTechnologies />
       <ProcessSection />
