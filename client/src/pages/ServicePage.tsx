@@ -120,6 +120,21 @@ function ServiceDetail({ service }: { service: Service }) {
           <a href={whatsappLink(`Hi Pan Eventz, I'd like to discuss ${service.title.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" className="btn wa-glass">
             <WhatsAppGlyph className="h-5 w-5" /> WhatsApp us
           </a>
+          {service.slug === "wedding" && (
+            <>
+              <Link href="/wedding-photography-videography-mumbai" className="btn-ghost">
+                Mumbai Wedding Photography &amp; Video
+              </Link>
+              <a
+                href="https://paneventz.in/wedding-photographer-mumbai"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost"
+              >
+                Paneventz.in Photography Studio
+              </a>
+            </>
+          )}
         </div>
       </PageHero>
 

@@ -264,6 +264,14 @@ const ROUTES = [
     h1: "Cultural Events & College Fests in Mumbai",
   },
   {
+    path: "/wedding-photography-videography-mumbai",
+    title: "Luxury Wedding Photography & Videography in Mumbai | Pan Eventz",
+    description:
+      "Editorial candid wedding photography, 4K cinematic wedding films, drone coverage, and pre-wedding shoots in Mumbai across Taj Mahal Palace, Taj Lands End, St. Regis & Alibaug — powered by Paneventz.in.",
+    type: "Service",
+    h1: "Wedding Photography & Videography in Mumbai",
+  },
+  {
     path: "/event-management-bkc-mumbai",
     title: "Event Management Company in BKC Mumbai | Pan Eventz",
     description:

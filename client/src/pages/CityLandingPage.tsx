@@ -73,6 +73,16 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
           <Link href={`/contact?service=${config.serviceSlug}`} className="btn-primary">
             Book a {city} consultation
           </Link>
+          {config.slug === "wedding-photography-videography-mumbai" && (
+            <a
+              href="https://paneventz.in/wedding-photographer-mumbai"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+            >
+              Visit Paneventz.in Wedding Studio
+            </a>
+          )}
           <a
             href={whatsappLink(`Hi Pan Eventz, I'm looking for ${config.h1} in ${city}.`)}
             target="_blank"

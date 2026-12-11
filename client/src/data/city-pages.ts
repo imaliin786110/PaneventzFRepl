@@ -655,6 +655,50 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
           "Yes. We provide complete production — stage, sound, lighting, LED screens, and artist management — for Mumbai college fests, cultural galas, and community celebrations."
       }
     ]
+  },
+  {
+    slug: "wedding-photography-videography-mumbai",
+    city: "Mumbai",
+    serviceSlug: "wedding",
+    cue: "Mumbai · Wedding Photography & Films",
+    metaTitle: "Luxury Wedding Photography & Videography in Mumbai | Pan Eventz",
+    metaDescription:
+      "Editorial candid wedding photography, 4K cinematic wedding films, drone coverage, and pre-wedding shoots in Mumbai across Taj Mahal Palace, Taj Lands End, St. Regis & Alibaug — powered by Paneventz.in.",
+    h1: "Wedding Photography & Videography in Mumbai",
+    subtitle: "Candid Photography · 4K Wedding Films · Pre-Wedding",
+    lede: "Timeless editorial wedding photography and cinema-grade 4K wedding films in Mumbai — explore our dedicated photography & film studio at Paneventz.in.",
+    bodyParagraphs: [
+      "Every sangeet, phera, and reception in Mumbai deserves storytelling that feels like cinema, not stock poses. Our dedicated wedding photography and film division — Paneventz.in — documents luxury weddings across The Taj Mahal Palace, Taj Lands End, The St. Regis, JW Marriott Juhu, and Alibaug coastal estates.",
+      "From documentary candid coverage and multi-cam 4K wedding trailers to same-day sangeet edits, drone aerials, and archival Italian heirloom albums, our Mumbai crew works seamlessly alongside your wedding planners."
+    ],
+    venues: [
+      "The Taj Mahal Palace, Colaba",
+      "Taj Lands End & Bandstand, Bandra",
+      "The St. Regis Mumbai & Four Seasons Worli",
+      "JW Marriott Juhu & Sahara Star",
+      "Alibaug Coastal Estates & Villas",
+      "South Mumbai Heritage Clubs & Lawns"
+    ],
+    deliverables: [
+      "Editorial candid & traditional wedding photography",
+      "4K cinema-grade wedding films & teasers",
+      "Pre-wedding shoots across Mumbai & Alibaug",
+      "Same-day edit (SDE) reels for reception screening",
+      "Licensed drone aerials & multi-cam sangeet coverage",
+      "Dedicated private client gallery on Paneventz.in"
+    ],
+    faqs: [
+      {
+        question: "Where can I see Pan Eventz's full wedding photography & film portfolio?",
+        answer:
+          "Visit our dedicated wedding photography and cinema studio at https://paneventz.in/wedding-photographer-mumbai and https://paneventz.in/galleries to view full wedding stories, 4K films, and packages."
+      },
+      {
+        question: "Can we book both wedding planning on PanEventz.com and photography/films on Paneventz.in together?",
+        answer:
+          "Yes! Both divisions operate under Pan Eventz in Mumbai, so booking planning + photography/videography together gives you one unified production timeline and lighting-friendly stage design."
+      }
+    ]
   }
 ];
 
