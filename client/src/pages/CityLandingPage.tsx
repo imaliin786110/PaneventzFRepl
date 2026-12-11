@@ -197,7 +197,7 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
             </h3>
             <div className="mt-4 flex flex-wrap gap-3">
               {others.map((o) => (
-                <Link key={o.slug} href={`/${o.slug}`} className="chip px-4 py-2 text-sm text-spot hover:text-tungsten">
+                <Link key={o.slug} href={`/${o.slug}`} className="chip inline-flex min-h-[44px] items-center px-4 py-2 text-sm text-spot hover:text-tungsten">
                   {o.h1}
                 </Link>
               ))}
