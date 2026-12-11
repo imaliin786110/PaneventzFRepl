@@ -401,16 +401,16 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
     slug: "sound-system-rental-mumbai",
     city: "Mumbai",
     serviceSlug: "live-entertainment",
-    cue: "Mumbai · Sound & AV Rental (₹15,000+)",
-    metaTitle: "Sound System Rental in Mumbai Starting ₹15,000 | Pro Mic & Mixer | Pan Eventz",
+    cue: "Mumbai · Sound & AV Rental (₹15,000 + Transport)",
+    metaTitle: "Sound System Rental in Mumbai Starting ₹15,000 + Transport | Pro Mic & Mixer | Pan Eventz",
     metaDescription:
-      "Professional sound system on rent in Mumbai starting from ₹15,000 with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across BKC, Bandra, Juhu, Andheri, and South Mumbai.",
-    h1: "Sound System Rental in Mumbai (Starting ₹15,000)",
+      "Professional sound system on rent in Mumbai starting from ₹15,000 + transportation, with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across Mumbai.",
+    h1: "Sound System Rental in Mumbai (₹15,000 + Transport)",
     subtitle: "Pro Wireless Mics · Audio Mixer · On-Site Engineer",
-    lede: "Crystal-clear PA sound systems on rent in Mumbai starting at ₹15,000 — complete with professional wireless microphones, multi-channel mixer, and a dedicated sound technician.",
+    lede: "Crystal-clear PA sound systems on rent in Mumbai starting at ₹15,000 + transportation — complete with professional wireless microphones, multi-channel mixer, and a dedicated sound technician.",
     bodyParagraphs: [
-      "Whether you are hosting a corporate townhall in BKC, a sangeet or mehendi in Juhu, a product launch in Lower Parel, or a private house party in South Mumbai, Pan Eventz provides reliable, distortion-free sound system rentals starting from ₹15,000.",
-      "Every ₹15,000+ package includes powered top speakers, a professional multi-channel audio mixer, dual wireless handheld/lapel microphones, cabling, and a trained Mumbai sound engineer from setup to wrap — with upgrades available up to arena line-array rigs."
+      "Whether you are hosting a corporate townhall in BKC, a sangeet or mehendi in Juhu, a product launch in Lower Parel, or a private house party in South Mumbai, Pan Eventz provides reliable, distortion-free sound system rentals starting from ₹15,000 + transportation.",
+      "Every ₹15,000+ package includes powered top speakers, a professional multi-channel audio mixer, dual wireless handheld/lapel microphones, cabling, and a trained Mumbai sound engineer from setup to wrap — with upgrades available up to arena line-array rigs. Transportation is billed separately based on your Mumbai venue location."
     ],
     venues: [
       "Corporate Offices & Townhalls in BKC & Lower Parel",
@@ -421,7 +421,7 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
       "Outdoor Lawns, Rooftops & Exhibitions across Mumbai"
     ],
     deliverables: [
-      "Packages starting at ₹15,000 (setup & wrap included)",
+      "Packages starting at ₹15,000 + transportation",
       "Professional wireless handheld & lapel microphones",
       "Multi-channel digital / analog audio mixer",
       "Powered PA speakers & optional deep subwoofers",
@@ -430,9 +430,9 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
     ],
     faqs: [
       {
-        question: "What is included in the ₹15,000 sound system rental package in Mumbai?",
+        question: "What is included in the ₹15,000 + transportation sound system package in Mumbai?",
         answer:
-          "Our ₹15,000 starter sound package includes 2 powered PA speakers on stands, a professional multi-channel mixer, 2 wireless microphones, all audio cabling, Mumbai delivery/setup, and an on-site sound technician."
+          "Our ₹15,000 + transportation starter sound package includes 2 powered PA speakers on stands, a professional multi-channel mixer, 2 wireless microphones, all audio cabling, on-site setup, and a sound technician. Transportation is charged as per your Mumbai venue distance."
       },
       {
         question: "Can we add extra wireless mics, subwoofers, or DJ gear?",

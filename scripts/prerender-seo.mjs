@@ -217,11 +217,11 @@ const ROUTES = [
   },
   {
     path: "/sound-system-rental-mumbai",
-    title: "Sound System Rental in Mumbai Starting ₹15,000 | Pro Mic & Mixer | Pan Eventz",
+    title: "Sound System Rental in Mumbai Starting ₹15,000 + Transport | Pro Mic & Mixer | Pan Eventz",
     description:
-      "Professional sound system on rent in Mumbai starting from ₹15,000 with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across BKC, Bandra, Juhu, Andheri, and South Mumbai.",
+      "Professional sound system on rent in Mumbai starting from ₹15,000 + transportation, with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across Mumbai.",
     type: "Service",
-    h1: "Sound System Rental in Mumbai (Starting ₹15,000)",
+    h1: "Sound System Rental in Mumbai (₹15,000 + Transport)",
   },
   {
     path: "/event-management-bkc-mumbai",
