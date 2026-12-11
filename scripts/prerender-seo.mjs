@@ -136,6 +136,20 @@ const ROUTES = [
     h1: "Sports Event Management Guide",
   },
   {
+    "path": "/blog/mumbai-event-production-permissions-checklist",
+    "title": "Mumbai Event Production, Sound & Permissions Checklist (2026 Guide) | Pan Eventz",
+    "description": "A practical Mumbai checklist covering venue load-in windows at Jio World and NESCO, BMC/Fire NOCs, PPL/IPRS music licenses, and sound system planning.",
+    "type": "Article",
+    "h1": "Mumbai Event Production, Sound & Permissions Checklist (2026 Guide)"
+  },
+  {
+    "path": "/blog/corporate-event-sound-led-stage-cost-mumbai",
+    "title": "Corporate Event Stage, Sound & LED Wall Cost Guide in Mumbai (2026) | Pan Eventz",
+    "description": "How Mumbai corporate teams budget for PA sound systems (starting ₹15,000 + transport), P2.6/P3.9 LED walls, intelligent lighting, and custom 3D stages.",
+    "type": "Article",
+    "h1": "Corporate Event Stage, Sound & LED Wall Cost Guide in Mumbai (2026)"
+  },
+  {
     path: "/event/annual-corporate-summit-2023",
     title: "Annual Corporate Summit Case Study | Pan Eventz",
     description:

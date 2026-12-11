@@ -58,5 +58,47 @@
       "romance"
     ],
     "status": "published"
+  },
+  {
+    "id": 4,
+    "title": "Mumbai Event Production, Sound & Permissions Checklist (2026 Guide)",
+    "slug": "mumbai-event-production-permissions-checklist",
+    "excerpt": "A practical Mumbai checklist covering venue load-in windows at Jio World and NESCO, BMC/Fire NOCs, PPL/IPRS music licenses, and sound system planning.",
+    "content": "Producing an event in Mumbai — whether a corporate summit in BKC, a trade expo at NESCO Goregaon, or a sangeet in South Mumbai — requires tight coordination across engineering and local compliance. First, lock venue load-in slots early: 5-star ballrooms like Taj Lands End, St. Regis, and The Taj Mahal Palace typically allow overnight decor and truss rigging between 11 PM and 7 AM. Second, confirm statutory clearances: Fire NOC, structural stability certification for aluminum box trussing or German hangers, and PPL/IPRS licenses for live DJs or bands. Third, match your audio rig to room acoustics: smaller townhalls and private functions work cleanly with powered PA tops, wireless mics, and a mixer (starting from ₹15,000 + transportation), while arenas like NSCI Dome or MMRDA Grounds require German line-array rigs and silent DG power backup. Finally, schedule a full technical rehearsal with timecoded DMX lighting and P2.6/P3.9 LED wall checks at least 3 hours before doors open.",
+    "author": "Imran Mirza",
+    "authorTitle": "Founder & CEO",
+    "authorImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&h=100&q=80",
+    "publishDate": "2026-12-11",
+    "category": "Production Guides",
+    "image": "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972657/11_imp_cover_page_umrvw4.jpg",
+    "tags": [
+      "mumbai",
+      "permissions",
+      "production",
+      "sound",
+      "checklist"
+    ],
+    "status": "published"
+  },
+  {
+    "id": 5,
+    "title": "Corporate Event Stage, Sound & LED Wall Cost Guide in Mumbai (2026)",
+    "slug": "corporate-event-sound-led-stage-cost-mumbai",
+    "excerpt": "How Mumbai corporate teams budget for PA sound systems (starting ₹15,000 + transport), P2.6/P3.9 LED walls, intelligent lighting, and custom 3D stages.",
+    "content": "Budgeting technical production in Mumbai depends on four variables: venue scale, rigging complexity, AV resolution, and overnight crew hours. For compact corporate townhalls, product demos, or private celebrations, a professional PA sound system with 2 powered speakers, multi-channel mixer, wireless microphones, and an on-site sound technician starts at ₹15,000 + transportation. As you scale to 300–3,000 delegates at Jio World Convention Centre or NESCO, budgets expand to include P2.6 fine-pitch indoor LED walls (camera-ready without moire), CRI-95 warm key lighting for speakers, custom 3D carpentry backdrops, and multi-cam live streaming. Working with a single Mumbai production house like Pan Eventz eliminates overlapping vendor transport and rigging fees.",
+    "author": "Imran Mirza",
+    "authorTitle": "Founder & CEO",
+    "authorImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&h=100&q=80",
+    "publishDate": "2026-12-11",
+    "category": "Corporate Events",
+    "image": "https://res.cloudinary.com/dhxetyrkb/image/upload/v1749972657/11_imp_cover_page_umrvw4.jpg",
+    "tags": [
+      "mumbai",
+      "cost-guide",
+      "sound-system",
+      "led-wall",
+      "stage"
+    ],
+    "status": "published"
   }
 ]

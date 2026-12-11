@@ -126,6 +126,19 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://paneventz.com/blog/mumbai-event-production-permissions-checklist</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://paneventz.com/blog/corporate-event-sound-led-stage-cost-mumbai</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Case Studies -->
   <url>
     <loc>https://paneventz.com/event/annual-corporate-summit-2023</loc>
