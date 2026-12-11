@@ -158,6 +158,30 @@ const ROUTES = [
     h1: "Annual Corporate Summit Case Study",
   },
   {
+    path: "/event/reliance-40-years-anniversary-mumbai",
+    title: "Reliance 40 Years Anniversary Production Case Study | Pan Eventz",
+    description:
+      "Case study: landmark 40-year corporate anniversary celebration in Mumbai with arena-scale staging, intelligent lighting, and German line-array sound.",
+    type: "Article",
+    h1: "Reliance 40 Years Anniversary Production",
+  },
+  {
+    path: "/event/reliance-jio-launch-mumbai",
+    title: "Reliance Jio Launch Showcase Case Study | Pan Eventz",
+    description:
+      "Case study: flagship brand and technology launch production in Mumbai with synchronized AV reveals and CRI-95 broadcast lighting.",
+    type: "Article",
+    h1: "Reliance Jio Launch Showcase",
+  },
+  {
+    path: "/event/topspin-spinnathon-mumbai",
+    title: "Topspin Spinnathon Mumbai Case Study | Pan Eventz",
+    description:
+      "Case study: endurance sports and fitness festival production in Mumbai with outdoor PA sound, trussing, and athlete zone operations.",
+    type: "Article",
+    h1: "Topspin Spinnathon Mumbai",
+  },
+  {
     "path": "/mumbai",
     "title": "Event Management Company in Mumbai | Pan Eventz",
     "description": "Pan Eventz is a Mumbai-headquartered event management & technical production company (30+ years, 2,500+ shows) for corporate summits, luxury weddings, live concerts, and AV rentals.",

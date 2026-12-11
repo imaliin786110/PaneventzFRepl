@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import testimonialsJson from "../../../data/testimonials.json";
 import blogJson from "../../../data/blogPosts.json";
+import eventsJson from "../../../data/events.json";
 
 /**
  * paneventz.com is deployed as static files (GitHub Actions to Hostinger), so
@@ -25,6 +26,7 @@ export function useApiOrBundled<T>(url: string, bundled: T) {
 
 export const bundledTestimonials = testimonialsJson as unknown[];
 export const bundledBlog = blogJson as unknown[];
+export const bundledEvents = eventsJson as unknown[];
 
 /** True when the API answers with JSON (local server). False on the static live site. */
 export async function apiAvailable() {

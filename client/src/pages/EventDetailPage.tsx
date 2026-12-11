@@ -8,6 +8,7 @@ import PageHero from "@/components/site/PageHero";
 import Photo from "@/components/site/Photo";
 import Lightbox from "@/components/site/Lightbox";
 import { findService, photoCaption, photoForKey, photosForService, photoTitle, eventPhotos } from "@/lib/archive";
+import { bundledEvents } from "@/lib/content";
 
 type EventRecord = {
   id: number | string;
@@ -33,7 +34,22 @@ const isOwnPhoto = (url?: string) => !!url && url.includes("res.cloudinary.com/d
 /** Event dossier with Overview, Highlights and Gallery tabs; photos open in the lightbox. */
 export default function EventDetailPage() {
   const { slug } = useParams<{ slug: string }>();
-  const { data: event, isLoading, isError } = useQuery<EventRecord>({ queryKey: [`/api/events/${slug}`] });
+  const bundledMatch = (bundledEvents as EventRecord[]).find((e) => e.slug === slug);
+  const { data: event, isLoading, isError } = useQuery<EventRecord>({
+    queryKey: [`/api/events/${slug}`],
+    queryFn: async () => {
+      try {
+        const r = await fetch(`/api/events/${slug}`, { credentials: "include" });
+        const type = r.headers.get("content-type") ?? "";
+        if (r.ok && type.includes("application/json")) return (await r.json()) as EventRecord;
+      } catch {
+        // Static Hostinger build falls back to bundled case studies
+      }
+      if (bundledMatch) return bundledMatch;
+      throw new Error("Event not found");
+    },
+    initialData: bundledMatch,
+  });
   const [selectedPhoto, setSelectedPhoto] = useState<number | null>(null);
 
   if (isLoading) {

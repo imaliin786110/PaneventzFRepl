@@ -9,6 +9,7 @@
     "start": "NODE_ENV=production node dist/index.js",
     "check": "tsc",
     "push:live": "node scripts/deploy-github.cjs",
+    "seo:indexnow": "node scripts/ping-indexnow.mjs",
     "db:push": "drizzle-kit push --force --config=./drizzle.config.ts",
     "db:seed": "tsx db/seed.ts"
   },
