@@ -5,7 +5,7 @@ export interface CityFaq {
 
 export interface CityLandingConfig {
   slug: string;
-  serviceSlug: "corporate" | "wedding" | "live-entertainment" | "awards-launches";
+  serviceSlug: "corporate" | "wedding" | "live-entertainment" | "awards-launches" | "private-experiences";
   cue: string;
   metaTitle: string;
   metaDescription: string;
@@ -19,6 +19,49 @@ export interface CityLandingConfig {
 }
 
 export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
+  {
+    slug: "mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai HQ · All Services",
+    metaTitle: "Event Management Company in Mumbai | Pan Eventz",
+    metaDescription:
+      "Pan Eventz is Mumbai's premier event management & production company for corporate summits, luxury weddings, live concerts, award shows, sports events, and private galas.",
+    h1: "Event Management Company in Mumbai",
+    subtitle: "Corporate · Weddings · Live Concerts · Launches",
+    lede: "Headquartered in Mumbai with 30+ years of production leadership under Imran Mirza — turnkey creative, stage engineering, and execution across every venue in the city.",
+    bodyParagraphs: [
+      "As a full-service event management company in Mumbai, Pan Eventz designs, fabricates, and executes high-stakes experiences under one roof — from Jio World Convention Centre and NESCO to The Taj Mahal Palace, NSCI Dome, and Alibaug coastal estates.",
+      "Explore our dedicated Mumbai service divisions below to see venue expertise, production deliverables, and past work tailored to your event format."
+    ],
+    venues: [
+      "Jio World Convention Centre & Garden, BKC",
+      "The Taj Mahal Palace, Colaba",
+      "The St. Regis Mumbai, Lower Parel",
+      "NESCO Bombay Exhibition Centre, Goregaon",
+      "NSCI Dome & Mahalaxmi Racecourse, Worli",
+      "Taj Lands End & JW Marriott Juhu"
+    ],
+    deliverables: [
+      "Corporate summits, conferences & dealer meets",
+      "Luxury & royal weddings in Mumbai & Alibaug",
+      "Arena concerts, festivals & sports production",
+      "Brand launches, red carpets & award ceremonies",
+      "Discreet private galas & milestone celebrations",
+      "In-house 3D stage, AV, lighting & permissions"
+    ],
+    faqs: [
+      {
+        question: "Why choose Pan Eventz as your event management company in Mumbai?",
+        answer:
+          "Pan Eventz combines 30+ years of founder Imran Mirza's live production experience with in-house stage design, German line-array audio, intelligent lighting, and deep relationships across every major 5-star hotel and convention centre in Mumbai."
+      },
+      {
+        question: "What types of events does Pan Eventz manage in Mumbai?",
+        answer:
+          "We produce corporate summits and dealer meets, luxury weddings and sangeets, arena live concerts, brand product launches, televised award shows, sports tournaments, and private milestone celebrations."
+      }
+    ]
+  },
   {
     slug: "corporate-event-management-mumbai",
     serviceSlug: "corporate",
@@ -193,6 +236,163 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
         question: "Can you build custom reveal mechanics and interactive brand installations?",
         answer:
           "Yes. Our Mumbai fabrication and technical teams engineer motorized reveals, projection mapping, interactive LED tunnels, and custom scenic builds."
+      }
+    ]
+  },
+  {
+    slug: "private-party-planner-mumbai",
+    serviceSlug: "private-experiences",
+    cue: "Mumbai · Private Experiences",
+    metaTitle: "Luxury Private Party & Milestone Planner in Mumbai | Pan Eventz",
+    metaDescription:
+      "Discreet luxury private party planner in Mumbai for milestone birthdays, 25th/50th anniversaries, yacht soirees, and private estate dinners in South Mumbai, Bandra, and Alibaug.",
+    h1: "Private Party & Milestone Planner in Mumbai",
+    subtitle: "Private Soirees · Anniversaries · Yachts & Estates",
+    lede: "Bespoke, high-discretion private celebrations, curated culinary staging, and intimate live performances across South Mumbai, Juhu, Bandra, and Alibaug.",
+    bodyParagraphs: [
+      "Milestone birthdays, silver and golden anniversaries, and private family soirees require warmth, taste, and complete privacy. Pan Eventz produces bespoke private experiences at heritage South Mumbai residences, sea-facing penthouses, private yachts, and Alibaug villas.",
+      "From acoustic jazz ensembles and Michelin-inspired table styling to ambient architectural lighting and valet security, every detail is handled quietly behind the scenes."
+    ],
+    venues: [
+      "Private Residences in Malabar Hill, Worli & Bandra",
+      "Alibaug Coastal Villas & Private Estates",
+      "The Taj Mahal Palace Chambers & Private Salons",
+      "Soho House Mumbai, Juhu",
+      "Luxury Yacht Charters off Gateway of India",
+      "Four Seasons Private Dining & Rooftops"
+    ],
+    deliverables: [
+      "Bespoke theme, florals & bespoke table architecture",
+      "Intimate live musicians, acoustic acts & DJs",
+      "Curated bar, sommelier & fine-dining coordination",
+      "Discreet guest list, security & valet management",
+      "Warm architectural & candlelit event lighting",
+      "Turnkey setup and zero-trace post-event wrap"
+    ],
+    faqs: [
+      {
+        question: "Does Pan Eventz organize private parties at home or private estates in Mumbai?",
+        answer:
+          "Yes. We regularly transform private bungalows, penthouses, yachts, and Alibaug estates into bespoke celebration spaces with full sound, lighting, decor, and hospitality."
+      },
+      {
+        question: "How do you ensure privacy for high-profile Mumbai hosts?",
+        answer:
+          "We operate with strict NDA-ready vendor teams, controlled guest accreditation, discreet security, and zero unauthorized social media posting."
+      }
+    ]
+  },
+  {
+    slug: "award-show-production-mumbai",
+    serviceSlug: "awards-launches",
+    cue: "Mumbai · Award Shows",
+    metaTitle: "Award Show Production Company in Mumbai | Pan Eventz",
+    metaDescription:
+      "End-to-end award show production company in Mumbai: red-carpet staging, broadcast lighting, LED scenic design, celebrity hospitality, and show-calling.",
+    h1: "Award Show Production Company in Mumbai",
+    subtitle: "Red Carpets · Broadcast Stage · Show Direction",
+    lede: "Televised and corporate award ceremonies in Mumbai engineered with multi-camera lighting, dramatic winner reveals, and seamless stage choreography.",
+    bodyParagraphs: [
+      "An award night succeeds on pacing, visual grandeur, and flawless cueing. Pan Eventz produces industry awards, corporate excellence nights, and televised red-carpet galas across Mumbai's premier ballrooms and convention halls.",
+      "Our show-callers, lighting directors, and hospitality managers synchronize VIP arrivals, media walls, presenter scripts, trophy logistics, and live entertainment acts to the second."
+    ],
+    venues: [
+      "Jio World Convention Centre, BKC",
+      "The St. Regis Mumbai Grand Ballroom",
+      "Dome SVP Stadium, Worli",
+      "JW Marriott Sahar & Juhu",
+      "Taj Lands End Ballroom, Bandra",
+      "NESCO Hall, Goregaon"
+    ],
+    deliverables: [
+      "Broadcast-lit red carpet & press interview bays",
+      "Layered LED scenic stage & timecoded winner cues",
+      "Show direction, scripting & teleprompter ops",
+      "Celebrity, jury & VIP green-room hospitality",
+      "Live entertainment acts & house-band audio",
+      "Multi-cam OB/live stream & highlight edits"
+    ],
+    faqs: [
+      {
+        question: "Can Pan Eventz handle both corporate R&R nights and large televised award shows in Mumbai?",
+        answer:
+          "Yes. We produce everything from 300-guest annual corporate excellence awards at 5-star ballrooms to 3,000+ seat televised industry award ceremonies."
+      }
+    ]
+  },
+  {
+    slug: "sports-event-management-mumbai",
+    serviceSlug: "live-entertainment",
+    cue: "Mumbai · Sports Production",
+    metaTitle: "Sports Event Management & Tournament Production in Mumbai | Pan Eventz",
+    metaDescription:
+      "Turnkey sports event management in Mumbai for corporate cricket leagues, marathons, stadium ceremonies, and fan-zone activations at Wankhede, Brabourne, and DY Patil.",
+    h1: "Sports Event Management in Mumbai",
+    subtitle: "Tournaments · Stadiums · Corporate Leagues",
+    lede: "Stadium opening ceremonies, corporate cricket and football leagues, marathon route production, and sponsor fan zones across Mumbai.",
+    bodyParagraphs: [
+      "Sports events combine strict match schedules with high-energy crowd engagement. Pan Eventz manages tournament logistics, stadium branding, dugout and pitch-side production, broadcast-ready lighting, and opening/closing ceremonies across Mumbai.",
+      "Whether it is an inter-corporate cricket league, a city marathon, or an arena spectacle, our team delivers sponsor visibility, athlete hospitality, and crowd safety."
+    ],
+    venues: [
+      "Wankhede Stadium & Brabourne Stadium (CCI)",
+      "DY Patil Stadium, Navi Mumbai",
+      "MMRDA Grounds & Jio World Garden, BKC",
+      "Mahalaxmi Racecourse",
+      "Mumbai Football Arena, Andheri",
+      "Marine Drive & BKC Marathon Corridors"
+    ],
+    deliverables: [
+      "Opening & closing ceremony stage, pyro & AV",
+      "Perimeter LED branding, dugouts & fan zones",
+      "Corporate cricket, football & pickleball league ops",
+      "Athlete accreditation, kits & medical/safety desks",
+      "Live commentary PA & scoreboard integration",
+      "Civic, traffic & stadium compliance"
+    ],
+    faqs: [
+      {
+        question: "Do you organize corporate sports leagues and tournaments in Mumbai?",
+        answer:
+          "Yes. We manage end-to-end corporate cricket, football, and multi-sport tournaments in Mumbai — including turf/stadium booking, branding, umpires, commentary, hospitality, and trophy ceremonies."
+      }
+    ]
+  },
+  {
+    slug: "conference-dealer-meet-mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Conferences & Dealer Meets",
+    metaTitle: "Conference, Exhibition & Dealer Meet Organizer in Mumbai | Pan Eventz",
+    metaDescription:
+      "Expert conference, trade exhibition, and dealer meet organizer in Mumbai. Custom booths, keynote stages, breakout rooms, and delegate logistics at NESCO and Jio World.",
+    h1: "Conferences & Dealer Meets in Mumbai",
+    subtitle: "Exhibitions · Trade Shows · Channel Partner Meets",
+    lede: "Multi-track conferences, exhibition pavilions, and national dealer meets in Mumbai built for high engagement, smooth check-ins, and brand authority.",
+    bodyParagraphs: [
+      "When hundreds of channel partners, distributors, or industry delegates fly into Mumbai, every hour counts. Pan Eventz manages hotel room blocks, airport transfers, QR badge check-ins, exhibition booths, and high-impact evening gala dinners.",
+      "Our technical team engineers multi-room breakout AV, simultaneous translation, sponsor booths, and interactive product demo zones at NESCO and Jio World."
+    ],
+    venues: [
+      "NESCO Bombay Exhibition Centre, Goregaon",
+      "Jio World Convention Centre, BKC",
+      "Sahara Star & JW Marriott Sahar (Airport)",
+      "Renaissance / Westin Powai Lake",
+      "CIDCO Exhibition Centre, Vashi",
+      "The Lalit Mumbai, Andheri"
+    ],
+    deliverables: [
+      "Exhibition pavilion & custom brand booth fabrication",
+      "Plenary stage + multi-track breakout room AV",
+      "Delegate registration, QR badges & hotel transfers",
+      "Dealer reward ceremonies & gala dinner production",
+      "Lead-capture kiosks & interactive product zones",
+      "Complete show-calling & on-site hospitality"
+    ],
+    faqs: [
+      {
+        question: "Can Pan Eventz manage airport hotel stays and transfers for outstation dealers?",
+        answer:
+          "Yes. We handle end-to-end delegate travel desks, airport transfers, hotel rooming lists near BKC/Sahar/Powai, conference sessions, and evening entertainment."
       }
     ]
   }

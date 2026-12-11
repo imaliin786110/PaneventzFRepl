@@ -175,6 +175,46 @@ const ROUTES = [
     type: "Service",
     h1: "Brand Launches & Award Shows in Mumbai",
   },
+  {
+    path: "/mumbai",
+    title: "Event Management Company in Mumbai | Pan Eventz",
+    description:
+      "Pan Eventz is Mumbai's premier event management & production company for corporate summits, luxury weddings, live concerts, award shows, sports events, and private galas.",
+    type: "Service",
+    h1: "Event Management Company in Mumbai",
+  },
+  {
+    path: "/private-party-planner-mumbai",
+    title: "Luxury Private Party & Milestone Planner in Mumbai | Pan Eventz",
+    description:
+      "Discreet luxury private party planner in Mumbai for milestone birthdays, 25th/50th anniversaries, yacht soirees, and private estate dinners in South Mumbai, Bandra, and Alibaug.",
+    type: "Service",
+    h1: "Private Party & Milestone Planner in Mumbai",
+  },
+  {
+    path: "/award-show-production-mumbai",
+    title: "Award Show Production Company in Mumbai | Pan Eventz",
+    description:
+      "End-to-end award show production company in Mumbai: red-carpet staging, broadcast lighting, LED scenic design, celebrity hospitality, and show-calling.",
+    type: "Service",
+    h1: "Award Show Production Company in Mumbai",
+  },
+  {
+    path: "/sports-event-management-mumbai",
+    title: "Sports Event Management & Tournament Production in Mumbai | Pan Eventz",
+    description:
+      "Turnkey sports event management in Mumbai for corporate cricket leagues, marathons, stadium ceremonies, and fan-zone activations at Wankhede, Brabourne, and DY Patil.",
+    type: "Service",
+    h1: "Sports Event Management in Mumbai",
+  },
+  {
+    path: "/conference-dealer-meet-mumbai",
+    title: "Conference, Exhibition & Dealer Meet Organizer in Mumbai | Pan Eventz",
+    description:
+      "Expert conference, trade exhibition, and dealer meet organizer in Mumbai. Custom booths, keynote stages, breakout rooms, and delegate logistics at NESCO and Jio World.",
+    type: "Service",
+    h1: "Conferences & Dealer Meets in Mumbai",
+  },
 ];
 
 function escapeHtml(str) {
