@@ -144,245 +144,96 @@ const ROUTES = [
     h1: "Annual Corporate Summit Case Study",
   },
   {
-    path: "/corporate-event-management-mumbai",
-    title: "Corporate Event Management Company in Mumbai | Pan Eventz",
-    description:
-      "Leading corporate event management company in Mumbai for annual summits, leadership conferences, dealer meets, and enterprise galas at Jio World, NESCO, and Taj.",
-    type: "Service",
-    h1: "Corporate Event Management in Mumbai",
+    "path": "/mumbai",
+    "title": "Event Management Company in Mumbai | Pan Eventz",
+    "description": "Pan Eventz is a Mumbai-headquartered event management & technical production company (30+ years, 2,500+ shows) for corporate summits, luxury weddings, live concerts, and AV rentals.",
+    "type": "Service",
+    "h1": "Event Management Company in Mumbai"
   },
   {
-    path: "/luxury-wedding-planner-mumbai",
-    title: "Luxury Wedding Planner in Mumbai | Pan Eventz",
-    description:
-      "Bespoke luxury wedding planner in Mumbai for palatial mandaps, sangeet production, celebrity entertainment, and destination weddings in Alibaug, Udaipur, and Goa.",
-    type: "Service",
-    h1: "Luxury Wedding Planner in Mumbai",
+    "path": "/corporate-event-management-mumbai",
+    "title": "Corporate Event Management Company in Mumbai | Pan Eventz",
+    "description": "Turnkey corporate event management in Mumbai for leadership summits, annual days, R&R award nights, and townhalls at Jio World BKC, NESCO, Taj, and St. Regis.",
+    "type": "Service",
+    "h1": "Corporate Event Management in Mumbai"
   },
   {
-    path: "/live-concert-production-mumbai",
-    title: "Live Concert & Arena Production Company in Mumbai | Pan Eventz",
-    description:
-      "Arena-scale live concert production in Mumbai: stage rigging, timecoded intelligent lighting, line-array audio, and festival logistics at MMRDA, NSCI Dome, and Jio World.",
-    type: "Service",
-    h1: "Live Concert & Arena Production in Mumbai",
+    "path": "/conference-dealer-meet-mumbai",
+    "title": "Conference, Exhibition Stall & Dealer Meet Organizer in Mumbai | Pan Eventz",
+    "description": "Expert conference, trade exhibition booth fabrication, and dealer meet organizer in Mumbai at NESCO Goregaon, Jio World BKC, and CIDCO Vashi.",
+    "type": "Service",
+    "h1": "Conferences, Expos & Dealer Meets in Mumbai"
   },
   {
-    path: "/brand-launch-agency-mumbai",
-    title: "Brand Launch & Award Show Production Agency in Mumbai | Pan Eventz",
-    description:
-      "Experiential brand launch and award show production agency in Mumbai. Media reveals, kinetic stages, and red-carpet ceremonies across BKC, Worli, and South Mumbai.",
-    type: "Service",
-    h1: "Brand Launches & Award Shows in Mumbai",
+    "path": "/luxury-wedding-planner-mumbai",
+    "title": "Luxury Wedding Planner in Mumbai & Alibaug | Pan Eventz",
+    "description": "Bespoke luxury wedding planner in Mumbai and Alibaug for palatial mandaps, concert-grade sangeet nights, celebrity artists, and warm guest hospitality.",
+    "type": "Service",
+    "h1": "Luxury Wedding Planner in Mumbai & Alibaug"
   },
   {
-    path: "/mumbai",
-    title: "Event Management Company in Mumbai | Pan Eventz",
-    description:
-      "Pan Eventz is Mumbai's premier event management & production company for corporate summits, luxury weddings, live concerts, award shows, sports events, and private galas.",
-    type: "Service",
-    h1: "Event Management Company in Mumbai",
+    "path": "/wedding-photography-videography-mumbai",
+    "title": "Luxury Wedding Photography & Videography in Mumbai | Pan Eventz",
+    "description": "Editorial candid wedding photography, 4K cinematic wedding films, drone coverage, and pre-wedding shoots in Mumbai — powered by our dedicated studio Paneventz.in.",
+    "type": "Service",
+    "h1": "Wedding Photography & Videography in Mumbai"
   },
   {
-    path: "/private-party-planner-mumbai",
-    title: "Luxury Private Party & Milestone Planner in Mumbai | Pan Eventz",
-    description:
-      "Discreet luxury private party planner in Mumbai for milestone birthdays, 25th/50th anniversaries, yacht soirees, and private estate dinners in South Mumbai, Bandra, and Alibaug.",
-    type: "Service",
-    h1: "Private Party & Milestone Planner in Mumbai",
+    "path": "/live-concert-production-mumbai",
+    "title": "Live Concert, College Fest & Sports Event Production in Mumbai | Pan Eventz",
+    "description": "Arena-scale live concert, college festival, and sports tournament production in Mumbai at MMRDA, NSCI Dome, Jio World Garden, Wankhede, and DY Patil Stadium.",
+    "type": "Service",
+    "h1": "Live Concerts, College Fests & Sports in Mumbai"
   },
   {
-    path: "/award-show-production-mumbai",
-    title: "Award Show Production Company in Mumbai | Pan Eventz",
-    description:
-      "End-to-end award show production company in Mumbai: red-carpet staging, broadcast lighting, LED scenic design, celebrity hospitality, and show-calling.",
-    type: "Service",
-    h1: "Award Show Production Company in Mumbai",
+    "path": "/brand-launch-agency-mumbai",
+    "title": "Brand Launch, Fashion Show & Award Show Agency in Mumbai | Pan Eventz",
+    "description": "Experiential brand launches, fashion runway production, and televised red-carpet award ceremonies in Mumbai across Jio World, St. Regis, Famous Studios & Ballard Estate.",
+    "type": "Service",
+    "h1": "Brand Launches, Fashion & Award Shows in Mumbai"
   },
   {
-    path: "/sports-event-management-mumbai",
-    title: "Sports Event Management & Tournament Production in Mumbai | Pan Eventz",
-    description:
-      "Turnkey sports event management in Mumbai for corporate cricket leagues, marathons, stadium ceremonies, and fan-zone activations at Wankhede, Brabourne, and DY Patil.",
-    type: "Service",
-    h1: "Sports Event Management in Mumbai",
+    "path": "/private-party-planner-mumbai",
+    "title": "Luxury Private Party & Milestone Planner in Mumbai | Pan Eventz",
+    "description": "Discreet luxury private party planner in Mumbai for milestone birthdays, 25th/50th anniversaries, yacht soirees, and estate dinners in South Mumbai, Bandra, Juhu & Alibaug.",
+    "type": "Service",
+    "h1": "Private Party & Milestone Planner in Mumbai"
   },
   {
-    path: "/conference-dealer-meet-mumbai",
-    title: "Conference, Exhibition & Dealer Meet Organizer in Mumbai | Pan Eventz",
-    description:
-      "Expert conference, trade exhibition, and dealer meet organizer in Mumbai. Custom booths, keynote stages, breakout rooms, and delegate logistics at NESCO and Jio World.",
-    type: "Service",
-    h1: "Conferences & Dealer Meets in Mumbai",
+    "path": "/sound-system-rental-mumbai",
+    "title": "Sound System Rental in Mumbai Starting ₹15,000 + Transport | Pro Mic & Mixer | Pan Eventz",
+    "description": "Professional sound system on rent in Mumbai starting from ₹15,000 + transportation with wireless mics, multi-channel mixer, powered PA speakers, DJs, and on-site audio engineer.",
+    "type": "Service",
+    "h1": "Sound System Rental in Mumbai (₹15,000 + Transport)"
   },
   {
-    path: "/sound-system-rental-mumbai",
-    title: "Sound System Rental in Mumbai Starting ₹15,000 + Transport | Pro Mic & Mixer | Pan Eventz",
-    description:
-      "Professional sound system on rent in Mumbai starting from ₹15,000 + transportation, with wireless mics, digital mixer, powered PA speakers, and on-site audio engineer across Mumbai.",
-    type: "Service",
-    h1: "Sound System Rental in Mumbai (₹15,000 + Transport)",
+    "path": "/stage-setup-fabrication-mumbai",
+    "title": "Stage Setup, Truss, German Hanger & Fabrication in Mumbai | Pan Eventz",
+    "description": "Custom 3D stage setup, aluminum box trussing, monsoon-proof German hangers, glasshouses, fashion ramps, and wedding mandap fabrication in Mumbai.",
+    "type": "Service",
+    "h1": "Stage Setup, Truss & Fabrication in Mumbai"
   },
   {
-    path: "/stage-setup-fabrication-mumbai",
-    title: "Stage Setup, Truss & Custom Fabrication in Mumbai | Pan Eventz",
-    description:
-      "Custom 3D stage setup, aluminum box trussing, fashion ramps, corporate backdrops, and luxury wedding mandap fabrication in Mumbai across BKC, Goregaon, Bandra, and South Mumbai.",
-    type: "Service",
-    h1: "Stage Setup & Custom Fabrication in Mumbai",
+    "path": "/event-lighting-rental-mumbai",
+    "title": "Event, Stage, Wedding & Concert Lighting Rental in Mumbai | Pan Eventz",
+    "description": "Professional event lighting rental in Mumbai: Sharpy beams, moving heads, CRI-95 runway/keynote lights, architectural uplighting, fairy canopies, and DMX operators.",
+    "type": "Service",
+    "h1": "Event & Stage Lighting Rental in Mumbai"
   },
   {
-    path: "/event-lighting-rental-mumbai",
-    title: "Event, Stage & Concert Lighting Rental in Mumbai | Pan Eventz",
-    description:
-      "Professional event lighting rental in Mumbai: Sharpy beams, moving heads, wash/profile lights, architectural uplighting, DMX/timecoded concert rigs, and wedding lighting.",
-    type: "Service",
-    h1: "Event & Stage Lighting Rental in Mumbai",
+    "path": "/led-wall-rental-mumbai",
+    "title": "LED Wall & Multi-Cam Live Streaming Rental in Mumbai | P2.6 & P3.9 | Pan Eventz",
+    "description": "P2.6 indoor and P3.9 outdoor LED wall rental plus 4K multi-camera live streaming in Mumbai — Novastar processors, Watchout media servers, and ATEM live switching.",
+    "type": "Service",
+    "h1": "LED Wall & Live Streaming Rental in Mumbai"
   },
   {
-    path: "/event-production-company-mumbai",
-    title: "Event Production Company in Mumbai | LED, AV, Stage & Rigging | Pan Eventz",
-    description:
-      "Turnkey technical event production house in Mumbai: P2/P3 LED walls, line-array sound, intelligent lighting, stage fabrication, show-calling, and live streaming.",
-    type: "Service",
-    h1: "Event Production Company in Mumbai",
-  },
-  {
-    path: "/led-wall-rental-mumbai",
-    title: "LED Wall & Video Screen Rental in Mumbai | P2.6 & P3.9 | Pan Eventz",
-    description:
-      "High-brightness P2.6 indoor and P3.9 outdoor LED wall rental in Mumbai with Novastar processors, curved LED setups, Watchout media servers, and on-site video technicians.",
-    type: "Service",
-    h1: "LED Wall & AV Screen Rental in Mumbai",
-  },
-  {
-    path: "/cultural-festival-event-organizer-mumbai",
-    title: "Cultural Event, College Fest & Community Gala Organizer in Mumbai | Pan Eventz",
-    description:
-      "Experienced cultural festival, college fest, Rotary/community gala, and heritage concert organizer in Mumbai — stage, sound, lighting, artist booking & crowd management.",
-    type: "Service",
-    h1: "Cultural Events & College Fests in Mumbai",
-  },
-  {
-    path: "/wedding-photography-videography-mumbai",
-    title: "Luxury Wedding Photography & Videography in Mumbai | Pan Eventz",
-    description:
-      "Editorial candid wedding photography, 4K cinematic wedding films, drone coverage, and pre-wedding shoots in Mumbai across Taj Mahal Palace, Taj Lands End, St. Regis & Alibaug — powered by Paneventz.in.",
-    type: "Service",
-    h1: "Wedding Photography & Videography in Mumbai",
-  },
-  {
-    path: "/dj-sound-lighting-package-mumbai",
-    title: "DJ, Sound System & Party Lighting Package in Mumbai | Pan Eventz",
-    description:
-      "Complete DJ, sound system, and party lighting packages in Mumbai for sangeets, cocktail nights, corporate after-parties, and private celebrations across South Mumbai, Bandra, Juhu & Powai.",
-    type: "Service",
-    h1: "DJ, Sound & Lighting Packages in Mumbai",
-  },
-  {
-    path: "/truss-rigging-pandal-setup-mumbai",
-    title: "German Hanger, Waterproof Pandal & Truss Setup in Mumbai | Pan Eventz",
-    description:
-      "Heavy-duty aluminum box trussing, monsoon-proof German hangers, clear-span glasshouse tents, and outdoor pandal structures on rent in Mumbai for weddings, expos & concerts.",
-    type: "Service",
-    h1: "German Hanger, Pandal & Truss Setup in Mumbai",
-  },
-  {
-    path: "/live-streaming-broadcast-mumbai",
-    title: "Multi-Cam Live Streaming & Event Broadcast Production in Mumbai | Pan Eventz",
-    description:
-      "Professional multi-camera 4K live streaming, Zoom/Teams/YouTube webinar production, and hybrid corporate townhall broadcast services in Mumbai.",
-    type: "Service",
-    h1: "Multi-Cam Live Streaming & Broadcast in Mumbai",
-  },
-  {
-    path: "/fashion-show-production-mumbai",
-    title: "Fashion Show & Runway Production Company in Mumbai | Pan Eventz",
-    description:
-      "Turnkey fashion show production in Mumbai: glossy runway ramps, CRI-95 photography lighting, backstage quick-change bays, front-row seating & sound design.",
-    type: "Service",
-    h1: "Fashion Show & Runway Production in Mumbai",
-  },
-  {
-    path: "/annual-day-corporate-gala-mumbai",
-    title: "Corporate Annual Day, Townhall & Employee Gala Organizer in Mumbai | Pan Eventz",
-    description:
-      "End-to-end corporate annual day, R&R award night, townhall, and employee gala planner in Mumbai — stage, AV, team engagement, emcees, and live entertainment.",
-    type: "Service",
-    h1: "Corporate Annual Days & Employee Galas in Mumbai",
-  },
-  {
-    path: "/exhibition-stall-design-mumbai",
-    title: "Exhibition Stall Design & Trade Show Booth Fabricator in Mumbai | Pan Eventz",
-    description:
-      "Custom 3D exhibition stall design, modular trade show booth fabrication, LED kiosks, and pavilion setup at NESCO Goregaon, Jio World BKC, and CIDCO Vashi, Mumbai.",
-    type: "Service",
-    h1: "Exhibition Stall Design & Fabrication in Mumbai",
-  },
-  {
-    path: "/event-planner-thane-central-mumbai",
-    title: "Event & Wedding Planner in Thane, Mulund & Ghatkopar | Pan Eventz",
-    description:
-      "Full-service event management, corporate gala, and luxury wedding planner in Thane, Mulund, Powai & Ghatkopar — lawns, convention halls, sound, stage & decor.",
-    type: "Service",
-    h1: "Event & Wedding Planner in Thane & Central Suburbs",
-  },
-  {
-    path: "/event-planner-chembur-dadar-matunga-mumbai",
-    title: "Event & Wedding Planner in Dadar, Matunga & Chembur Mumbai | Pan Eventz",
-    description:
-      "Trusted event management, cultural gala, and wedding planner in Dadar, Matunga, Sion & Chembur, Mumbai — Shanmukhananda, Acres Club, Chembur Gymkhana & Shivaji Park.",
-    type: "Service",
-    h1: "Event & Wedding Planner in Dadar, Matunga & Chembur",
-  },
-  {
-    path: "/event-management-bkc-mumbai",
-    title: "Event Management Company in BKC Mumbai | Pan Eventz",
-    description:
-      "Turnkey event management & production in BKC (Bandra Kurla Complex), Mumbai — Jio World Convention Centre, Jio World Garden, MMRDA Grounds, Trident & Sofitel BKC.",
-    type: "Service",
-    h1: "Event Management in BKC, Mumbai",
-  },
-  {
-    path: "/event-planner-south-mumbai",
-    title: "Luxury Event & Wedding Planner in South Mumbai | Pan Eventz",
-    description:
-      "Premier luxury event & wedding planner in South Mumbai (Colaba, Nariman Point, Cuffe Parade, Ballard Estate) — Taj Mahal Palace, Oberoi, Trident, and NCPA.",
-    type: "Service",
-    h1: "Event & Wedding Planner in South Mumbai",
-  },
-  {
-    path: "/event-planner-bandra-worli-mumbai",
-    title: "Event & Wedding Production in Bandra, Worli & Lower Parel | Pan Eventz",
-    description:
-      "Full-service event production in Bandra, Worli & Lower Parel — Taj Lands End, Four Seasons Worli, The St. Regis Mumbai, NSCI Dome, and Mahalaxmi Racecourse.",
-    type: "Service",
-    h1: "Event Production in Bandra, Worli & Lower Parel",
-  },
-  {
-    path: "/event-planner-juhu-andheri-mumbai",
-    title: "Event Planner in Juhu & Andheri Mumbai | Pan Eventz",
-    description:
-      "Top event & wedding planner in Juhu and Andheri, Mumbai — JW Marriott Juhu, Novotel, Sahara Star, The Lalit Sahar, and studio film-city productions.",
-    type: "Service",
-    h1: "Event & Wedding Planner in Juhu & Andheri",
-  },
-  {
-    path: "/event-management-goregaon-powai-mumbai",
-    title: "Exhibition, Conference & Event Management in Goregaon & Powai | Pan Eventz",
-    description:
-      "Corporate event, trade exhibition, and conference organizer in Goregaon & Powai, Mumbai — NESCO Bombay Exhibition Centre, The Westin Powai Lake, and Film City.",
-    type: "Service",
-    h1: "Exhibitions & Events in Goregaon & Powai",
-  },
-  {
-    path: "/event-planner-alibaug-navi-mumbai",
-    title: "Alibaug Villa Wedding & Navi Mumbai Event Planner | Pan Eventz",
-    description:
-      "Luxury private villa wedding planner in Alibaug and large-scale corporate/stadium event management in Navi Mumbai (DY Patil Stadium, CIDCO Vashi, Radisson Blu Alibaug).",
-    type: "Service",
-    h1: "Alibaug Weddings & Navi Mumbai Events",
-  },
+    "path": "/event-production-company-mumbai",
+    "title": "Event Production Company in Mumbai | LED, AV, Stage & Rigging | Pan Eventz",
+    "description": "Turnkey technical event production house in Mumbai: stage fabrication, P2/P3 LED walls, line-array sound, intelligent lighting, show-calling, and silent DG power.",
+    "type": "Service",
+    "h1": "Event Production Company in Mumbai"
+  }
 ];
 
 function escapeHtml(str) {

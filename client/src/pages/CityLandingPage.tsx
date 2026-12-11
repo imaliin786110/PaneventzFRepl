@@ -7,18 +7,19 @@ import PageHero from "@/components/site/PageHero";
 import Photo from "@/components/site/Photo";
 import Lightbox from "@/components/site/Lightbox";
 import { WhatsAppGlyph } from "@/components/layout/FloatingWhatsApp";
-import { ALL_CITY_PAGES, MUMBAI_CITY_PAGES, MUMBAI_LOCATION_PAGES, type CityLandingConfig } from "@/data/city-pages";
-import { photosForService, serviceCover, photoTitle, photoCaption } from "@/lib/archive";
+import { MUMBAI_CITY_PAGES, type CityLandingConfig } from "@/data/city-pages";
+import { photosForService, serviceCover, photoTitle, photoCaption, photoForKey, landscape } from "@/lib/archive";
 import { whatsappLink } from "@/lib/site";
 
 export default function CityLandingPage({ config }: { config: CityLandingConfig }) {
   const [open, setOpen] = useState<number | null>(null);
-  const photos = photosForService(config.serviceSlug, 6);
+  const servicePhotos = photosForService(config.serviceSlug, 12);
+  const offset = config.slug.length % Math.max(1, servicePhotos.length - 5);
+  const photos = servicePhotos.slice(offset, offset + 6);
   const items = photos.map((p) => ({ url: p.url, title: photoTitle(p), caption: photoCaption(p) }));
-  const cover = serviceCover(config.serviceSlug).url;
+  const cover = (photoForKey(config.slug, landscape(servicePhotos)) ?? serviceCover(config.serviceSlug)).url;
+  const others = MUMBAI_CITY_PAGES.filter((p) => p.slug !== config.slug);
   const city = config.city ?? "Mumbai";
-  const isLocation = MUMBAI_LOCATION_PAGES.some((p) => p.slug === config.slug);
-  const others = (isLocation ? MUMBAI_CITY_PAGES : ALL_CITY_PAGES).filter((p) => p.slug !== config.slug);
   const canonicalPath = `/${config.slug}`;
   const fullUrl = `https://paneventz.com${canonicalPath}`;
 
@@ -97,7 +98,10 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
       <section className="bg-ink py-16 sm:py-24">
         <div className="wrap grid gap-12 lg:grid-cols-12">
           <div className="space-y-6 lg:col-span-7">
-            <h2 className="t-2 text-spot">Designed in Mumbai. Executed in {city}.</h2>
+            <h2 className="t-2 text-spot">{config.sectionHeading}</h2>
+            <p className="rounded-[14px] border border-tungsten/25 bg-tungsten/[0.06] px-5 py-3.5 text-[0.94rem] text-spot/90">
+              {config.proofNote}
+            </p>
             {config.bodyParagraphs.map((para, i) => (
               <p key={i} className="text-[1.04rem] leading-relaxed text-haze">
                 {para}
@@ -189,7 +193,7 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
 
           <div className="mt-12">
             <h3 className="text-sm font-semibold uppercase tracking-widest text-haze">
-              {isLocation ? "Mumbai Event Services" : "More Mumbai Services & Locations"}
+              More Mumbai Services &amp; Production Rentals
             </h3>
             <div className="mt-4 flex flex-wrap gap-3">
               {others.map((o) => (
