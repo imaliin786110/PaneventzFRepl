@@ -93,6 +93,20 @@ export default function CityLandingPage({ config }: { config: CityLandingConfig 
                 {para}
               </p>
             ))}
+            {config.serviceSlug === "wedding" && (
+              <p className="rounded-[14px] border border-spot/10 bg-spot/[0.03] px-5 py-4 text-[0.95rem] text-haze">
+                Looking for luxury wedding photography &amp; 4K cinema in Mumbai? Visit our sister photography studio at{" "}
+                <a
+                  href="https://paneventz.in/wedding-photographer-mumbai"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-tungsten underline underline-offset-4"
+                >
+                  paneventz.in/wedding-photographer-mumbai
+                </a>
+                .
+              </p>
+            )}
 
             <div className="pt-4">
               <h3 className="font-display text-2xl font-bold text-spot">What Pan Eventz delivers</h3>
