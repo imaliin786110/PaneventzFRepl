@@ -8,7 +8,7 @@ import PageHero from "@/components/site/PageHero";
 import Photo from "@/components/site/Photo";
 import { featuredEventPhotos } from "@/lib/archive";
 import { postCover, readingTime, type BlogPost } from "@/lib/blog";
-import { MUMBAI_CITY_PAGES } from "@/data/city-pages";
+import MumbaiDirectorySection from "@/components/seo/MumbaiDirectorySection";
 import { whatsappLink } from "@/lib/site";
 
 export default function BlogPage() {
@@ -131,19 +131,7 @@ export default function BlogPage() {
           </div>
         </div>
       </section>
-      <section className="border-t border-spot/10 bg-ink py-14 sm:py-16" aria-label="Mumbai event services directory">
-        <div className="wrap">
-          <p className="text-xs font-semibold uppercase tracking-widest text-tungsten">Pan Eventz Mumbai</p>
-          <h2 className="t-2 mt-2 text-spot">Explore Mumbai Services &amp; Rentals</h2>
-          <div className="mt-6 flex flex-wrap gap-2.5">
-            {MUMBAI_CITY_PAGES.map((p) => (
-              <Link key={p.slug} href={`/${p.slug}`} className="chip px-4 py-2 text-sm text-spot hover:text-tungsten">
-                {p.h1}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <MumbaiDirectorySection />
     </PageLayout>
   );
 }
