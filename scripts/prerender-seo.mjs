@@ -224,6 +224,46 @@ const ROUTES = [
     h1: "Sound System Rental in Mumbai (₹15,000 + Transport)",
   },
   {
+    path: "/stage-setup-fabrication-mumbai",
+    title: "Stage Setup, Truss & Custom Fabrication in Mumbai | Pan Eventz",
+    description:
+      "Custom 3D stage setup, aluminum box trussing, fashion ramps, corporate backdrops, and luxury wedding mandap fabrication in Mumbai across BKC, Goregaon, Bandra, and South Mumbai.",
+    type: "Service",
+    h1: "Stage Setup & Custom Fabrication in Mumbai",
+  },
+  {
+    path: "/event-lighting-rental-mumbai",
+    title: "Event, Stage & Concert Lighting Rental in Mumbai | Pan Eventz",
+    description:
+      "Professional event lighting rental in Mumbai: Sharpy beams, moving heads, wash/profile lights, architectural uplighting, DMX/timecoded concert rigs, and wedding lighting.",
+    type: "Service",
+    h1: "Event & Stage Lighting Rental in Mumbai",
+  },
+  {
+    path: "/event-production-company-mumbai",
+    title: "Event Production Company in Mumbai | LED, AV, Stage & Rigging | Pan Eventz",
+    description:
+      "Turnkey technical event production house in Mumbai: P2/P3 LED walls, line-array sound, intelligent lighting, stage fabrication, show-calling, and live streaming.",
+    type: "Service",
+    h1: "Event Production Company in Mumbai",
+  },
+  {
+    path: "/led-wall-rental-mumbai",
+    title: "LED Wall & Video Screen Rental in Mumbai | P2.6 & P3.9 | Pan Eventz",
+    description:
+      "High-brightness P2.6 indoor and P3.9 outdoor LED wall rental in Mumbai with Novastar processors, curved LED setups, Watchout media servers, and on-site video technicians.",
+    type: "Service",
+    h1: "LED Wall & AV Screen Rental in Mumbai",
+  },
+  {
+    path: "/cultural-festival-event-organizer-mumbai",
+    title: "Cultural Event, College Fest & Community Gala Organizer in Mumbai | Pan Eventz",
+    description:
+      "Experienced cultural festival, college fest, Rotary/community gala, and heritage concert organizer in Mumbai — stage, sound, lighting, artist booking & crowd management.",
+    type: "Service",
+    h1: "Cultural Events & College Fests in Mumbai",
+  },
+  {
     path: "/event-management-bkc-mumbai",
     title: "Event Management Company in BKC Mumbai | Pan Eventz",
     description:

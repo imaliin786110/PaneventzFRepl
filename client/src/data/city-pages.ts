@@ -445,6 +445,216 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
           "We deliver and operate across South Mumbai, Colaba, Worli, Lower Parel, Bandra, BKC, Juhu, Andheri, Goregaon, Powai, Thane, and Navi Mumbai."
       }
     ]
+  },
+  {
+    slug: "stage-setup-fabrication-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Stage & Fabrication",
+    metaTitle: "Stage Setup, Truss & Custom Fabrication in Mumbai | Pan Eventz",
+    metaDescription:
+      "Custom 3D stage setup, aluminum box trussing, fashion ramps, corporate backdrops, and luxury wedding mandap fabrication in Mumbai across BKC, Goregaon, Bandra, and South Mumbai.",
+    h1: "Stage Setup & Custom Fabrication in Mumbai",
+    subtitle: "3D Stage Design · Aluminum Trussing · Ramps & Sets",
+    lede: "In-house 3D stage design, precision carpentry, aluminum box trussing, and structural rigging built for Mumbai conferences, concerts, fashion shows, and weddings.",
+    bodyParagraphs: [
+      "Great events start with rock-solid staging. Pan Eventz's Mumbai fabrication workshop engineers custom wooden and steel platforms, curved LED stage facades, fashion runways, exhibition pavilions, and heavy-duty box truss roofs.",
+      "Every stage build is load-tested, finished with clean masking and carpet/vinyl decking, and delivered with rapid overnight load-in across Jio World, NESCO, Taj properties, and outdoor Mumbai grounds."
+    ],
+    venues: [
+      "Jio World Convention Centre & Garden, BKC",
+      "NESCO Bombay Exhibition Centre, Goregaon",
+      "MMRDA Grounds & NSCI Dome, Worli",
+      "The Taj Mahal Palace, St. Regis & Taj Lands End",
+      "JW Marriott Juhu, Sahara Star & Powai Resorts",
+      "Outdoor Lawns, Turf Grounds & Film Studios"
+    ],
+    deliverables: [
+      "3D CAD stage renders & structural elevation plans",
+      "Custom CNC carpentry, acrylic & scenic fabrication",
+      "Heavy-duty aluminum box trussing & goalposts",
+      "Modular stage risers, ramps, catwalks & steps",
+      "Clean stage masking, vinyl flooring & branding",
+      "Structural stability certification & overnight load-in"
+    ],
+    faqs: [
+      {
+        question: "Do you build custom branded stages and LED backdrops in Mumbai?",
+        answer:
+          "Yes. Our Mumbai workshop fabricates custom 3D corporate stages, curved LED surrounds, product reveal plinths, and fashion runways tailored to your venue dimensions."
+      },
+      {
+        question: "Can you supply stage setup and trussing on short notice in Mumbai?",
+        answer:
+          "Yes. For standard modular stages, risers, and aluminum trussing, we can deploy within 24 to 48 hours across Mumbai."
+      }
+    ]
+  },
+  {
+    slug: "event-lighting-rental-mumbai",
+    city: "Mumbai",
+    serviceSlug: "live-entertainment",
+    cue: "Mumbai · Intelligent Lighting",
+    metaTitle: "Event, Stage & Concert Lighting Rental in Mumbai | Pan Eventz",
+    metaDescription:
+      "Professional event lighting rental in Mumbai: Sharpy beams, moving heads, wash/profile lights, architectural uplighting, DMX/timecoded concert rigs, and wedding lighting.",
+    h1: "Event & Stage Lighting Rental in Mumbai",
+    subtitle: "Moving Heads · Timecoded Shows · Architectural Glow",
+    lede: "Touring-grade intelligent stage lighting, warm architectural uplighting, and GrandMA / DMX show programming for Mumbai concerts, weddings, launches, and galas.",
+    bodyParagraphs: [
+      "Lighting defines how a room feels in person and how it looks on camera. Pan Eventz supplies intelligent moving-head beams, LED washes, profile spots for keynote speakers, fairy-light canopies, and architectural facade uplighting across Mumbai.",
+      "Our lighting directors program timecoded cues for concerts, sangeet performances, and product reveals so every beat and speech lands in the right light."
+    ],
+    venues: [
+      "Concerts & Arenas: MMRDA, NSCI Dome & Jio World Garden",
+      "Corporate Ballrooms: St. Regis, Taj & JW Marriott",
+      "Wedding Lawns & Palaces across South Mumbai & Bandra",
+      "Fashion Runways, Brand Launches & Studios",
+      "Private Bungalows, Rooftops & Alibaug Villas",
+      "Exhibitions & Trade Pavilions at NESCO Goregaon"
+    ],
+    deliverables: [
+      "Sharpy beams, spot/wash moving heads & blinders",
+      "Broadcast-friendly warm key lighting for speakers",
+      "Architectural uplighting, pin-spots & fairy canopies",
+      "DMX / timecoded lighting console & operator",
+      "Haze, fog, cold-spark & CO2 atmospheric SFX",
+      "Power distribution, cabling & silent DG coordination"
+    ],
+    faqs: [
+      {
+        question: "Do your Mumbai lighting rentals include a lighting designer and DMX operator?",
+        answer:
+          "Yes. Every stage or concert lighting package comes with rigging crew and an experienced DMX lighting operator to run live cues throughout your event."
+      },
+      {
+        question: "Do you provide warm wedding and architectural lighting for private venues?",
+        answer:
+          "Yes. Alongside concert rigs, we design warm tungsten/amber pin-spotting, tree uplighting, and fairy-light canopies for weddings and private parties in Mumbai."
+      }
+    ]
+  },
+  {
+    slug: "event-production-company-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · Full Technical Production",
+    metaTitle: "Event Production Company in Mumbai | LED, AV, Stage & Rigging | Pan Eventz",
+    metaDescription:
+      "Turnkey technical event production house in Mumbai: P2/P3 LED walls, line-array sound, intelligent lighting, stage fabrication, show-calling, and live streaming.",
+    h1: "Event Production Company in Mumbai",
+    subtitle: "LED Walls · Line-Array Audio · Lighting · Show-Calling",
+    lede: "Single-vendor technical production in Mumbai — uniting LED walls, pro sound, intelligent lighting, custom stage fabrication, and veteran show-callers under one roof.",
+    bodyParagraphs: [
+      "Coordinating separate vendors for stage, LED, sound, and lights creates delays and finger-pointing on show day. Pan Eventz operates as a unified Mumbai technical production house with 30+ years of live show discipline.",
+      "From P2.6 fine-pitch LED walls and Watchout/Resolume media servers to line-array PA, DMX lighting, and multi-cam live streaming, one production director owns the entire technical stack."
+    ],
+    venues: [
+      "Jio World Convention Centre, BKC",
+      "NESCO Bombay Exhibition Centre, Goregaon",
+      "NSCI Dome & Mahalaxmi Racecourse",
+      "The Taj Mahal Palace, St. Regis & Four Seasons",
+      "JW Marriott Juhu, Sahar & Westin Powai",
+      "DY Patil Stadium & CIDCO Vashi, Navi Mumbai"
+    ],
+    deliverables: [
+      "Fine-pitch P2.6 / P3.9 indoor & outdoor LED walls",
+      "Stage fabrication, trussing & rigging certification",
+      "Line-array sound, wireless mics & digital mixing",
+      "Intelligent concert & broadcast lighting rigs",
+      "Show-calling, media server ops & teleprompters",
+      "Silent DG power backup, permissions & safety"
+    ],
+    faqs: [
+      {
+        question: "What is the advantage of hiring Pan Eventz as a single production house in Mumbai?",
+        answer:
+          "One technical director oversees your stage, LED walls, sound, lighting, power, and show-calling — eliminating vendor gaps, saving load-in time, and guaranteeing show-day reliability."
+      },
+      {
+        question: "Do you work with corporate agencies and wedding planners as a technical production partner?",
+        answer:
+          "Yes. In addition to direct clients, we partner with corporate teams, creative agencies, and wedding planners across Mumbai for turnkey stage, LED, sound, and lighting execution."
+      }
+    ]
+  },
+  {
+    slug: "led-wall-rental-mumbai",
+    city: "Mumbai",
+    serviceSlug: "corporate",
+    cue: "Mumbai · LED Walls & AV",
+    metaTitle: "LED Wall & Video Screen Rental in Mumbai | P2.6 & P3.9 | Pan Eventz",
+    metaDescription:
+      "High-brightness P2.6 indoor and P3.9 outdoor LED wall rental in Mumbai with Novastar processors, curved LED setups, Watchout media servers, and on-site video technicians.",
+    h1: "LED Wall & AV Screen Rental in Mumbai",
+    subtitle: "P2.6 Indoor · P3.9 Outdoor · Curved & Wide-Format",
+    lede: "Razor-sharp P2.6 indoor and IP65 outdoor LED video walls on rent in Mumbai, backed by Novastar processors, Watchout media servers, and live camera switching.",
+    bodyParagraphs: [
+      "From wide-screen corporate keynotes in BKC to curved concert backdrops at NSCI Dome and weatherproof outdoor screens at MMRDA Grounds, Pan Eventz supplies calibrated, flicker-free LED walls across Mumbai.",
+      "Every LED wall rental includes structural truss/ground-stack support, Novastar/Brompton processing, seamless multi-input switching, and dedicated video engineers."
+    ],
+    venues: [
+      "Jio World Convention Centre & NESCO Goregaon",
+      "Taj Mahal Palace, St. Regis & JW Marriott Ballrooms",
+      "MMRDA Grounds, Jio World Garden & NSCI Dome",
+      "Outdoor Wedding Lawns & Sangeet Stages",
+      "Trade Show Booths & Retail Brand Activations",
+      "Auditoriums & College Festivals across Mumbai"
+    ],
+    deliverables: [
+      "P2.6 fine-pitch indoor LED walls (camera-ready)",
+      "P3.9 high-nit IP65 outdoor waterproof LED screens",
+      "Curved, split-screen & custom scenic LED layouts",
+      "Novastar processors, Watchout & Resolume servers",
+      "Multi-camera IMAG live feed & HDMI/SDI switching",
+      "Ground-stacking, truss rigging & on-site LED tech"
+    ],
+    faqs: [
+      {
+        question: "What LED wall pixel pitches do you offer on rent in Mumbai?",
+        answer:
+          "We supply P2.6 fine-pitch indoor LED walls for conferences, ballrooms, and exhibitions, and high-brightness P3.9 outdoor IP65 LED screens for concerts, lawns, and daytime events."
+      }
+    ]
+  },
+  {
+    slug: "cultural-festival-event-organizer-mumbai",
+    city: "Mumbai",
+    serviceSlug: "awards-launches",
+    cue: "Mumbai · Cultural & College Fests",
+    metaTitle: "Cultural Event, College Fest & Community Gala Organizer in Mumbai | Pan Eventz",
+    metaDescription:
+      "Experienced cultural festival, college fest, Rotary/community gala, and heritage concert organizer in Mumbai — stage, sound, lighting, artist booking & crowd management.",
+    h1: "Cultural Events & College Fests in Mumbai",
+    subtitle: "Cultural Galas · College Fests · Community Shows",
+    lede: "High-energy college festivals, cultural music & dance galas, and community celebrations across Mumbai with celebrity artist management and full stage production.",
+    bodyParagraphs: [
+      "Pan Eventz has decades of experience producing iconic Mumbai college festivals, Rotary & community galas, and cultural showcases — including celebrity appearances and multi-act live concerts.",
+      "We handle stage, German line-array sound, intelligent lighting, artist riders, barricade safety, and sponsor branding so organizing committees can focus on their guests."
+    ],
+    venues: [
+      "Mumbai University & Premier College Campuses",
+      "Shanmukhananda Auditorium & NCPA",
+      "MMRDA Grounds & Jio World Garden, BKC",
+      "NSCI Dome, Worli & Rangsharda, Bandra",
+      "Gymkhanas & Community Lawns across Mumbai",
+      "Suburban Grounds in Andheri, Goregaon & Thane"
+    ],
+    deliverables: [
+      "Concert stage, trussing, sound & intelligent lighting",
+      "Celebrity, Bollywood & indie artist booking & riders",
+      "Sponsor booths, branding gates & student zones",
+      "Crowd barricading, security & backstage ops",
+      "Multi-cam LED IMAG & live social highlights",
+      "Civic, sound & campus safety compliance"
+    ],
+    faqs: [
+      {
+        question: "Does Pan Eventz produce college festivals and cultural nights in Mumbai?",
+        answer:
+          "Yes. We provide complete production — stage, sound, lighting, LED screens, and artist management — for Mumbai college fests, cultural galas, and community celebrations."
+      }
+    ]
   }
 ];
 
