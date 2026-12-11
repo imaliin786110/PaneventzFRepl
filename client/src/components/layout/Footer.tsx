@@ -78,7 +78,7 @@ export default function Footer() {
             <div>
               <h3 className="mb-4 font-sans text-sm font-semibold text-haze">Explore</h3>
               <ul className="space-y-2 text-[0.95rem]">
-                {NAV.filter((n) => n.href !== "/").map((n) => (
+                {NAV.map((n) => (
                   <li key={n.href}>
                     <Link href={n.href} className="text-spot hover:text-tungsten">
                       {n.label}

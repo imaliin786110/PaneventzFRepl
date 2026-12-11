@@ -49,7 +49,7 @@ export default function Header() {
 
           <nav aria-label="Main" className="hidden lg:block">
             <ul className="glass-panel flex items-center gap-0.5 rounded-full p-1.5">
-              {NAV.filter((n) => n.href !== "/").map((item) => (
+              {NAV.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
