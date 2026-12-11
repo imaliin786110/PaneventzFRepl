@@ -5,6 +5,7 @@ export interface CityFaq {
 
 export interface CityLandingConfig {
   slug: string;
+  city?: string;
   serviceSlug: "corporate" | "wedding" | "live-entertainment" | "awards-launches" | "private-experiences";
   cue: string;
   metaTitle: string;
@@ -398,6 +399,250 @@ export const MUMBAI_CITY_PAGES: CityLandingConfig[] = [
   }
 ];
 
+export const OTHER_CITY_PAGES: CityLandingConfig[] = [
+  {
+    slug: "corporate-event-management-delhi-ncr",
+    city: "Delhi NCR",
+    serviceSlug: "corporate",
+    cue: "Delhi NCR · Corporate",
+    metaTitle: "Corporate Event Management Company in Delhi NCR | Pan Eventz",
+    metaDescription:
+      "Premier corporate event management company in Delhi NCR for summits, conferences, government & enterprise galas at Bharat Mandapam, Yashobhoomi, Aerocity, and Gurugram.",
+    h1: "Corporate Event Management in Delhi NCR",
+    subtitle: "New Delhi · Gurugram · Noida · Aerocity",
+    lede: "Large-scale corporate summits, policy conclaves, dealer meets, and enterprise launches across Bharat Mandapam, Yashobhoomi, Aerocity, and DLF CyberCity.",
+    bodyParagraphs: [
+      "Pan Eventz produces flagship corporate conferences, diplomatic summits, and national dealer meets across New Delhi, Gurugram, and Noida. Our production crews coordinate seamlessly with Bharat Mandapam, Yashobhoomi, and Aerocity hospitality properties.",
+      "From wide-format LED stage engineering and simultaneous interpretation to VIP security protocols and gala entertainment, we deliver zero-friction execution across the NCR."
+    ],
+    venues: [
+      "Bharat Mandapam (Pragati Maidan), New Delhi",
+      "Yashobhoomi (IICC), Dwarka",
+      "JW Marriott & Pullman, Aerocity",
+      "The Taj Palace & ITC Maurya, Chanakyapuri",
+      "The Leela Ambience, Gurugram",
+      "India Expo Mart, Greater Noida"
+    ],
+    deliverables: [
+      "Turnkey plenary stage & exhibition fabrication",
+      "Multi-track breakout AV & live broadcast",
+      "VIP, CXO & diplomatic protocol hospitality",
+      "Aerocity & Gurugram hotel room-block logistics",
+      "Gala dinner entertainment & celebrity acts",
+      "Complete show-calling and technical direction"
+    ],
+    faqs: [
+      {
+        question: "Does Pan Eventz produce conferences at Bharat Mandapam and Yashobhoomi?",
+        answer:
+          "Yes. We execute corporate summits, trade expos, and enterprise conferences at Bharat Mandapam, Yashobhoomi, Aerocity hotels, and Gurugram convention venues."
+      },
+      {
+        question: "Do you handle full logistics for multi-city teams flying into Delhi NCR?",
+        answer:
+          "Yes, including Aerocity/Gurugram hotel blocks, airport transfers, QR badge registration, conference production, and evening galas."
+      }
+    ]
+  },
+  {
+    slug: "corporate-event-management-bengaluru",
+    city: "Bengaluru",
+    serviceSlug: "corporate",
+    cue: "Bengaluru · Tech & Corporate",
+    metaTitle: "Corporate Event & Tech Launch Agency in Bengaluru | Pan Eventz",
+    metaDescription:
+      "Corporate event management and tech product launch agency in Bengaluru. Developer conferences, leadership summits, and annual galas at BIEC, Taj West End, and Ritz-Carlton.",
+    h1: "Corporate Event Management in Bengaluru",
+    subtitle: "Tech Summits · Developer Cons · Launches",
+    lede: "High-precision tech conferences, developer summits, annual kickoffs, and leadership offsites across Bengaluru's premier business districts and convention centres.",
+    bodyParagraphs: [
+      "Bengaluru's technology and enterprise ecosystem demands sharp visual storytelling, rock-solid live streaming, and zero-latency AV. Pan Eventz produces developer conferences, SaaS summits, R&D showcases, and annual townhalls across the city.",
+      "Whether hosting 5,000 attendees at BIEC or an executive board offsite at Taj West End, our technical directors handle staging, lighting, hybrid streaming, and hospitality."
+    ],
+    venues: [
+      "Bangalore International Exhibition Centre (BIEC)",
+      "Taj West End, Race Course Road",
+      "The Ritz-Carlton, Residency Road",
+      "ITC Gardenia & ITC Windsor",
+      "Sheraton Grand Bengaluru Whitefield",
+      "KTPO Trade Centre, Whitefield"
+    ],
+    deliverables: [
+      "Keynote stage engineering & ultra-wide LEDs",
+      "Hybrid live streaming & multi-track breakout AV",
+      "Interactive product demo & developer zones",
+      "Executive offsite & leadership hospitality",
+      "Annual R&R nights, awards & live bands",
+      "Turnkey fabrication & show direction"
+    ],
+    faqs: [
+      {
+        question: "What corporate events does Pan Eventz produce in Bengaluru?",
+        answer:
+          "We produce tech summits, developer conferences, product launches, sales kickoffs, and annual R&R award nights across Whitefield, CBD, and BIEC."
+      }
+    ]
+  },
+  {
+    slug: "destination-wedding-planner-udaipur",
+    city: "Udaipur",
+    serviceSlug: "wedding",
+    cue: "Udaipur · Royal Weddings",
+    metaTitle: "Royal Destination Wedding Planner in Udaipur | Pan Eventz",
+    metaDescription:
+      "Luxury destination wedding planner in Udaipur for palatial weddings at Taj Lake Palace, Oberoi Udaivilas, City Palace, and Leela Palace. Bespoke decor, logistics & entertainment.",
+    h1: "Destination Wedding Planner in Udaipur",
+    subtitle: "Palace Weddings · Lake Pichola · Hospitality",
+    lede: "Regal palace weddings, floating lakefront mandaps, folk-to-Bollywood sangeet nights, and seamless Udaipur guest hospitality.",
+    bodyParagraphs: [
+      "Udaipur's heritage palaces require sensitive architectural staging, strict boat and barge logistics, and deep familiarity with Mewar hospitality. Pan Eventz designs multi-day royal weddings across Taj Lake Palace, The Oberoi Udaivilas, The Leela Palace, and City Palace.",
+      "From dabok airport welcomes and vintage car processions to concert-grade sangeet production and royal dining, our Mumbai and Rajasthan teams coordinate every detail."
+    ],
+    venues: [
+      "Taj Lake Palace, Lake Pichola",
+      "The Oberoi Udaivilas",
+      "The Leela Palace Udaipur",
+      "City Palace & Jagmandir Island Palace",
+      "Raffles Udaipur, Udai Sagar Lake",
+      "Chunda Palace & Taj Aravali Resort"
+    ],
+    deliverables: [
+      "Palatial mandap & heritage-safe scenic decor",
+      "Lake barge, boat & vintage baraat logistics",
+      "Sangeet stage, sound, lighting & celebrity artists",
+      "Dabok Airport transfers & 24/7 guest concierge",
+      "Traditional folk troupes & curated royal dining",
+      "Full timeline & vendor production management"
+    ],
+    faqs: [
+      {
+        question: "How does Pan Eventz manage logistics for island palace weddings in Udaipur?",
+        answer:
+          "Our production crew coordinates pre-scheduled boat/barge load-ins for decor and AV gear, heritage venue permissions, and staggered guest ferry schedules."
+      }
+    ]
+  },
+  {
+    slug: "destination-wedding-planner-goa",
+    city: "Goa",
+    serviceSlug: "wedding",
+    cue: "Goa · Beach Weddings",
+    metaTitle: "Luxury Beach Destination Wedding Planner in Goa | Pan Eventz",
+    metaDescription:
+      "Luxury destination wedding planner in Goa for sunset beach mandaps, sundowner pool parties, and resort buyouts at Taj Fort Aguada, W Goa, ITC Grand Goa, and Alila Diwa.",
+    h1: "Destination Wedding Planner in Goa",
+    subtitle: "Sunset Mandaps · Resort Buyouts · Sundowners",
+    lede: "Bespoke coastal mandaps, tropical-luxury sangeet stages, and effortless resort buyouts across North and South Goa.",
+    bodyParagraphs: [
+      "Goa weddings blend laid-back coastal charm with high-energy nightlife. Pan Eventz produces sunset beach pheras, poolside mehendi brunches, and concert-grade sangeet after-parties across Goa's finest luxury resorts.",
+      "We manage weather-backup glasshouse pavilions, coastal wind-rated rigging, Mopa/Dabolim airport transfers, and local sound regulations."
+    ],
+    venues: [
+      "Taj Fort Aguada & Taj Holiday Village, Sinquerim",
+      "W Goa, Vagator",
+      "ITC Grand Goa Resort & Spa, Arossim",
+      "The St. Regis Goa Resort, Cavelossim",
+      "Alila Diwa Goa, Majorda",
+      "Grand Hyatt Goa, Bambolim"
+    ],
+    deliverables: [
+      "Coastal wind-rated mandaps & weather-backup tents",
+      "Sundowner pool party & beach stage production",
+      "Live DJs, percussionists & headline entertainment",
+      "Mopa & Dabolim airport fleet & resort check-ins",
+      "Goa sound compliance & resort coordination",
+      "Curated welcome hampers & guest concierge"
+    ],
+    faqs: [
+      {
+        question: "Do you provide weather-backup structures for Goa beach weddings?",
+        answer:
+          "Yes. We design clear-span glasshouse marquees and wind-rated coastal structures so celebrations stay seamless regardless of sea breeze or unexpected rain."
+      }
+    ]
+  },
+  {
+    slug: "destination-wedding-planner-jaipur",
+    city: "Jaipur",
+    serviceSlug: "wedding",
+    cue: "Jaipur · Heritage Weddings",
+    metaTitle: "Royal Destination Wedding Planner in Jaipur | Pan Eventz",
+    metaDescription:
+      "Luxury destination wedding planner in Jaipur for fort & palace weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and Samode.",
+    h1: "Destination Wedding Planner in Jaipur",
+    subtitle: "Forts · Palaces · Royal Baraats",
+    lede: "Grand Rajputana palace weddings, illuminated fort courtyards, and seamless multi-day celebrations across Jaipur.",
+    bodyParagraphs: [
+      "Jaipur offers unmatched scale for royal baraats, courtyard mehendis, and grand reception galas. Pan Eventz produces luxury weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and heritage forts across the Pink City.",
+      "Our production directors blend traditional Rajasthani craft with contemporary architectural lighting and concert-grade sound."
+    ],
+    venues: [
+      "Rambagh Palace, Jaipur",
+      "Fairmont Jaipur, Kukas",
+      "Jai Mahal Palace",
+      "The Leela Palace Jaipur",
+      "Samode Palace & Chomu Palace",
+      "Raffles Jaipur"
+    ],
+    deliverables: [
+      "Courtyard mandap & fort illumination design",
+      "Royal baraat processions & folk ensembles",
+      "Grand sangeet & reception stage production",
+      "Guest rooming, airport & hospitality desks",
+      "Curated culinary & bar experiences",
+      "End-to-end vendor & timeline direction"
+    ],
+    faqs: [
+      {
+        question: "Which Jaipur palaces and resorts does Pan Eventz work with?",
+        answer:
+          "We plan and produce weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, The Leela Palace Jaipur, Raffles Jaipur, and heritage fort venues."
+      }
+    ]
+  },
+  {
+    slug: "event-management-company-dubai-uae",
+    city: "Dubai & UAE",
+    serviceSlug: "corporate",
+    cue: "Dubai & UAE · International",
+    metaTitle: "Indian Event Management & Wedding Company in Dubai UAE | Pan Eventz",
+    metaDescription:
+      "Pan Eventz produces luxury Indian destination weddings, corporate summits, and live shows in Dubai & Abu Dhabi at Atlantis The Palm, Madinat Jumeirah, and Armani Hotel.",
+    h1: "Event Management & Weddings in Dubai & UAE",
+    subtitle: "Dubai · Abu Dhabi · Ras Al Khaimah",
+    lede: "Cross-border Indian corporate summits, brand launches, and luxury destination weddings across Dubai, Abu Dhabi, and Ras Al Khaimah.",
+    bodyParagraphs: [
+      "For Indian enterprises hosting global dealer meets in Dubai or families celebrating a destination wedding in the UAE, Pan Eventz bridges Mumbai creative direction with vetted UAE technical and hospitality partners.",
+      "From Atlantis The Palm and Madinat Jumeirah to Emirates Palace Abu Dhabi, we deliver full production, artist logistics, and white-glove guest care."
+    ],
+    venues: [
+      "Atlantis The Palm & Atlantis The Royal, Dubai",
+      "Madinat Jumeirah, Dubai",
+      "Armani Hotel, Burj Khalifa",
+      "Dubai World Trade Centre (DWTC)",
+      "Emirates Palace Mandarin Oriental, Abu Dhabi",
+      "Waldorf Astoria Ras Al Khaimah"
+    ],
+    deliverables: [
+      "Cross-border creative direction from Mumbai",
+      "Corporate summits, dealer meets & gala dinners",
+      "Luxury Indian destination weddings in UAE",
+      "Bollywood & international artist bookings",
+      "DTCM / UAE venue compliance & local AV crews",
+      "Airport VIP meet-and-greet & hotel concierge"
+    ],
+    faqs: [
+      {
+        question: "Can Pan Eventz manage both corporate offsites and Indian weddings in Dubai?",
+        answer:
+          "Yes. We handle everything from creative design in Mumbai to on-ground UAE production, artist visas/riders, and luxury hotel coordination."
+      }
+    ]
+  }
+];
+
+export const ALL_CITY_PAGES: CityLandingConfig[] = [...MUMBAI_CITY_PAGES, ...OTHER_CITY_PAGES];
+
 export function findMumbaiPage(slug: string) {
-  return MUMBAI_CITY_PAGES.find((p) => p.slug === slug);
+  return ALL_CITY_PAGES.find((p) => p.slug === slug);
 }

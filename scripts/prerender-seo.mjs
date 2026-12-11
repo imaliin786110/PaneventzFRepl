@@ -215,6 +215,54 @@ const ROUTES = [
     type: "Service",
     h1: "Conferences & Dealer Meets in Mumbai",
   },
+  {
+    path: "/corporate-event-management-delhi-ncr",
+    title: "Corporate Event Management Company in Delhi NCR | Pan Eventz",
+    description:
+      "Premier corporate event management company in Delhi NCR for summits, conferences, government & enterprise galas at Bharat Mandapam, Yashobhoomi, Aerocity, and Gurugram.",
+    type: "Service",
+    h1: "Corporate Event Management in Delhi NCR",
+  },
+  {
+    path: "/corporate-event-management-bengaluru",
+    title: "Corporate Event & Tech Launch Agency in Bengaluru | Pan Eventz",
+    description:
+      "Corporate event management and tech product launch agency in Bengaluru. Developer conferences, leadership summits, and annual galas at BIEC, Taj West End, and Ritz-Carlton.",
+    type: "Service",
+    h1: "Corporate Event Management in Bengaluru",
+  },
+  {
+    path: "/destination-wedding-planner-udaipur",
+    title: "Royal Destination Wedding Planner in Udaipur | Pan Eventz",
+    description:
+      "Luxury destination wedding planner in Udaipur for palatial weddings at Taj Lake Palace, Oberoi Udaivilas, City Palace, and Leela Palace. Bespoke decor, logistics & entertainment.",
+    type: "Service",
+    h1: "Destination Wedding Planner in Udaipur",
+  },
+  {
+    path: "/destination-wedding-planner-goa",
+    title: "Luxury Beach Destination Wedding Planner in Goa | Pan Eventz",
+    description:
+      "Luxury destination wedding planner in Goa for sunset beach mandaps, sundowner pool parties, and resort buyouts at Taj Fort Aguada, W Goa, ITC Grand Goa, and Alila Diwa.",
+    type: "Service",
+    h1: "Destination Wedding Planner in Goa",
+  },
+  {
+    path: "/destination-wedding-planner-jaipur",
+    title: "Royal Destination Wedding Planner in Jaipur | Pan Eventz",
+    description:
+      "Luxury destination wedding planner in Jaipur for fort & palace weddings at Rambagh Palace, Fairmont Jaipur, Jai Mahal Palace, and Samode.",
+    type: "Service",
+    h1: "Destination Wedding Planner in Jaipur",
+  },
+  {
+    path: "/event-management-company-dubai-uae",
+    title: "Indian Event Management & Wedding Company in Dubai UAE | Pan Eventz",
+    description:
+      "Pan Eventz produces luxury Indian destination weddings, corporate summits, and live shows in Dubai & Abu Dhabi at Atlantis The Palm, Madinat Jumeirah, and Armani Hotel.",
+    type: "Service",
+    h1: "Event Management & Weddings in Dubai & UAE",
+  },
 ];
 
 function escapeHtml(str) {
@@ -325,7 +373,12 @@ function main() {
     fs.writeFileSync(path.join(outDir, "index.html"), html, "utf8");
   }
 
-  console.log(`Prerendered SEO metadata for ${ROUTES.length} routes.`);
+  const notFoundHtml = template
+    .replace(/<title>[^<]*<\/title>/, "<title>Page Not Found | Pan Eventz</title>")
+    .replace("</head>", '    <meta name="robots" content="noindex, nofollow" />\n  </head>');
+  fs.writeFileSync(path.join(DIST_DIR, "404.html"), notFoundHtml, "utf8");
+
+  console.log(`Prerendered SEO metadata for ${ROUTES.length} routes + 404.html.`);
 }
 
 main();

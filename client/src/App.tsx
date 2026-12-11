@@ -17,7 +17,7 @@ const BlogDetailPage = lazy(() => import("@/pages/BlogDetailPage"));
 const ContactPage = lazy(() => import("@/pages/ContactPage"));
 const CityLandingPage = lazy(() => import("@/pages/CityLandingPage"));
 const NotFound = lazy(() => import("@/pages/not-found"));
-import { MUMBAI_CITY_PAGES } from "@/data/city-pages";
+import { ALL_CITY_PAGES } from "@/data/city-pages";
 
 // Admin pages (unchanged)
 const AdminLogin = lazy(() => import("@/pages/admin/AdminLogin"));
@@ -55,7 +55,7 @@ function Router() {
         <Route path="/blog" component={BlogPage} />
         <Route path="/blog/:slug" component={BlogDetailPage} />
         <Route path="/contact" component={ContactPage} />
-        {MUMBAI_CITY_PAGES.map((cityPage) => (
+        {ALL_CITY_PAGES.map((cityPage) => (
           <Route key={cityPage.slug} path={`/${cityPage.slug}`}>
             {() => <CityLandingPage config={cityPage} />}
           </Route>
